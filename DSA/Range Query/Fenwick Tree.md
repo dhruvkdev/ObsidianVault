@@ -72,3 +72,23 @@ public:
     }
 };
 ```
+
+
+
+## QUESTIONS
+
+### 1). Counting Inversions
+
+![[Pasted image 20260522130934.png]]
+
+For every number, we can look above the current number and sum it up, to get the correct answer each time.
+
+For getting the answer each time, we'll call the answer for max value (query(7)), and then id (query(5)). This will give us  the no. of set bits ahead of 5, which is exactly what we want.
+
+
+### 2). Find $K^{th}$ tallest
+
+![[Pasted image 20260522131642.png]]
+
+
+
