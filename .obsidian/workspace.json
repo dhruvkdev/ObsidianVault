@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Range Query/Binary Lifting in Fenwick Tree..md",
+                "file": "DSA/Important Problems/Count Number of Teams.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Binary Lifting in Fenwick Tree."
+              "title": "Count Number of Teams"
             }
           }
         ],
@@ -226,8 +226,9 @@
   },
   "active": "b680ebb1615eb644",
   "lastOpenFiles": [
-    "DSA/Range Query/Fenwick Tree.md",
     "DSA/Range Query/Binary Lifting in Fenwick Tree..md",
+    "DSA/Important Problems/Count Number of Teams.md",
+    "DSA/Range Query/Fenwick Tree.md",
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
