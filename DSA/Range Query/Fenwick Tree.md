@@ -90,5 +90,46 @@ For getting the answer each time, we'll call the answer for max value (query(7))
 
 ![[Pasted image 20260522131642.png]]
 
+#### Idea 1.
+We can use $Binary \space Search$ to find check if we are in the correct range, and then use fenwick tree to verify, if we are at the correct index or not. 
+- Time Complexity = $O(log^2 \space (n))$
+- Space Complexity = $O(n)$
 
+#### Idea 2.
+
+Making the Fenwick Tree.
+
+![[Pasted image 20260522132650.png]]
+
+![[Pasted image 20260522132739.png]]
+
+
+![[Pasted image 20260522132809.png]]
+
+
+
+Final BIT:
+
+![[Pasted image 20260522132858.png]]
+
+Let's say we are looking for 121.
+Now firstly, I'll look at bit 10000 = 123, now, I'll look at bit 1000 = 123,
+bit 100 = 120 ( < 121 ), So, I'll retain this Bit and now search for 121-120 = 1.
+bit 110 = 3,
+bit 101 = 1. 
+
+- Time Complexity = $O( log \space n)$  => Due to Binary Walking.
+- Space Complexity = $O(n)$
+
+
+
+# Backward BIT (Range Update, Point Query)
+
+- Range Update (a, b) {inclusive}
+
+arr => 1 2 4 3 2 4
+Now, we want to update the range from index 2 to index 4 by 1 (0-indexed)
+We, can place 1 at the start of range "a", and place -1 after the range ends "b+1"
+
+![[Pasted image 20260522134656.png]]
 
