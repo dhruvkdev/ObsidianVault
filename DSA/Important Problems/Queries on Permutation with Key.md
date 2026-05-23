@@ -28,4 +28,63 @@ You might think that the original problem statement mentions the m <= 1e3, so br
 You should think of some sort of Fenwick Tree, how can we implement that??
 
 #### HINT: 
+If you know the fenwick tree, the hardest thing is to find an idea to create a tree with a length of 2n.
+
+### IDEA
+
+We can have a [[Fenwick Tree]] of size 2m, and initially place all the values to the last half, then after processing each value, remove it from it's current place and place it in this half. This is the major idea of solving this problem (GEM of a problem indeed)
+
+### CODE
+```
+class FenwickTree{
+    int n;
+    vector<int> bit;
+    public:
+    FenwickTree(int n){
+        this->n = n;
+        bit.assign(n+1, 0);
+    }
+    void update(int id, int val){
+        id++;
+        while(id <= n){
+            bit[id] += val;
+            id += (id & -id);
+        }
+    }
+    int query(int id){
+        id++;
+        int ans = 0;
+        while(id > 0){
+            ans += bit[id];
+            id -= (id & -id);
+        }
+        return ans;
+    }
+};
+class Solution {
+public:
+    vector<int> processQueries(vector<int>& queries, int m) {
+        int n = queries.size();
+        FenwickTree* fw = new FenwickTree(2*m);
+        int dope = m-1; //since 1..m will make it 1-based indexed but I want it to be zero-indexed as I have handled it in the function.
+        for(int i=1; i<=m; i++){
+            fw->update(dope+i, 1);
+        }
+        vector<int> ans(n);
+        vector<int>pos(m+1);
+        for(int i=1; i<=m; i++){
+            pos[i] = dope+i;
+        }
+        for(int i=0; i<n; i++){
+            int x = queries[i];
+            ans[i] = fw->query(pos[x]-1);
+            fw->update(pos[x], -1);
+            pos[x] = dope-i;
+            fw->update(pos[x], 1);
+        }
+        return ans;
+    }
+};
+```
+
 

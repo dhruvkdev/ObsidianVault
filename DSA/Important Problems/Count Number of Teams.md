@@ -23,7 +23,8 @@ Now, to make a decreasing sequence, we can select from leftGreater and rightSmal
 
 To implement these leftGreater and rightGreater, we'll use two Fenwick Trees.
 
-## Code
+## Code [[Fenwick Tree]]
+
 
 ```
 class FenwickTree{

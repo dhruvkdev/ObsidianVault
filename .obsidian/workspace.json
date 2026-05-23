@@ -4,67 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "f82ce3ac7531f84e",
+        "id": "5a19e3040d8fadcc",
         "type": "tabs",
         "children": [
           {
-            "id": "2e0b3b8559fc0411",
+            "id": "12c51e0e1c6503d3",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Number Theory/Modular nCr.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Modular nCr"
-            }
-          },
-          {
-            "id": "aa95d6ff564cfaa5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Number Theory/Modular Inverse.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Modular Inverse"
-            }
-          },
-          {
-            "id": "7df724f800783d75",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Range Query/Fenwick Tree.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Fenwick Tree"
-            }
-          },
-          {
-            "id": "b680ebb1615eb644",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Important Problems/Queries on Permutation with Key.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Queries on Permutation with Key"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,12 +177,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "b680ebb1615eb644",
+  "active": "12c51e0e1c6503d3",
   "lastOpenFiles": [
     "DSA/Important Problems/Count Number of Teams.md",
-    "DSA/Important Problems/Queries on Permutation with Key.md",
-    "DSA/Range Query/Binary Lifting in Fenwick Tree..md",
     "DSA/Range Query/Fenwick Tree.md",
+    "DSA/Important Problems/Queries on Permutation with Key.md",
+    "DSA/Number Theory/Modular nCr.md",
+    "DSA/Number Theory/Modular Inverse.md",
+    "DSA/Range Query/Binary Lifting in Fenwick Tree..md",
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
@@ -241,8 +196,6 @@
     "DSA/Range Query",
     "Untitled.md",
     "DSA/Linked List",
-    "DSA/Number Theory/Modular Inverse.md",
-    "DSA/Number Theory/Modular nCr.md",
     "DSA/Important Problems/Jump Game IV.md",
     "DSA/Number Theory",
     "DSA/Recursion/Combination Sum II.md",
