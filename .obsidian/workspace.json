@@ -11,10 +11,14 @@
             "id": "12c51e0e1c6503d3",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Minimum Possible Integer After at Most K Adjacent Swaps On Digits"
             }
           }
         ]
@@ -179,6 +183,7 @@
   },
   "active": "12c51e0e1c6503d3",
   "lastOpenFiles": [
+    "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
     "DSA/Important Problems/Count Number of Teams.md",
     "DSA/Range Query/Fenwick Tree.md",
     "DSA/Important Problems/Queries on Permutation with Key.md",
