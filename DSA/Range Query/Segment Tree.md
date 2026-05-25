@@ -17,3 +17,22 @@ We can view these segments as forming a binary tree: the root of this tree is th
 
 Now, for construction of the segment tree, we start at the bottom level (the leaf vertices) and assign them their respective values. On the basis of these values, we can compute the values of the previous level, using the `merge` function. And on the basis of those, we can compute the values of the previous, and repeat the procedure until we reach the root vertex.
 
+
+### Sum Queries
+In other words, the calculation of the query is a traversal of the tree, which spreads through all necessary branches of the tree, and uses the precomputed sum values of the segments in the tree.
+
+Obviously we will start the traversal from the root vertex of the Segment Tree.
+
+The procedure is illustrated in the following image. Again the array  $a = [1, 3, -2, 8, -7]$  is used, and here we want to compute the sum  $\sum_{i=2}^4 a[i]$ . The colored vertices will be visited, and we will use the precomputed values of the green vertices. This gives us the result  $-2 + 1 = -1$ .
+
+### Update Queries (Point Update)
+Now we want to modify a specific element in the array, let's say we want to do the assignment  $a[i] = x$ . And we have to rebuild the Segment Tree, such that it corresponds to the new, modified array.
+
+This query is easier than the sum query. Each level of a Segment Tree forms a partition of the array. Therefore an element  $a[i]$  only contributes to one segment from each level. Thus only  $O(\log n)$  vertices need to be updated.
+
+
+## IMPLEMENTATION
+
+With 1-indexing, conveniently the left child of a vertex at index  $i$  is stored at index  $2i$ , and the right one at index  $2i + 1$ . Equivalently, the parent of a vertex at index  $i$  is stored at  $i/2$  (integer division).
+
+We need to make the array of size $4n$.
