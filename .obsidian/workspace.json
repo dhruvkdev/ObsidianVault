@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Range Query/Segment Tree.md",
+                "file": "DSA/Important Problems/Maximum Sum Queries.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Segment Tree"
+              "title": "Maximum Sum Queries"
             }
           }
         ]
@@ -183,9 +183,10 @@
   },
   "active": "12c51e0e1c6503d3",
   "lastOpenFiles": [
+    "DSA/Range Query/Segment Tree.md",
+    "DSA/Important Problems/Maximum Sum Queries.md",
     "Pasted image 20260525214705.png",
     "DSA/Important Problems/Implementing length of LIS for each index with Fenwick Tree.md",
-    "DSA/Range Query/Segment Tree.md",
     "DSA/Range Query/Segment Tree/Segment Tree.md",
     "DSA/Range Query/Segment Tree",
     "DSA/Range Query/Fenwick Tree.md",
