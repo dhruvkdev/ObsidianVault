@@ -1,4 +1,5 @@
-[Recommended Video Material]
+[Recommended Video Material](https://www.youtube.com/watch?v=SPvdnB4vBQ0)
+
 It is better than [[Fenwick Tree]] as Fenwick Tree can be used only if operation invertible, i.e. no min/max arbitary. 
 Segment Tree is super flexible for all Range Query operations.
 
