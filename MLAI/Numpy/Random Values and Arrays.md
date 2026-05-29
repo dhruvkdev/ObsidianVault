@@ -71,3 +71,39 @@ Output:
 ```
 [False False False False True True True True True True]
 ```
+
+### Array Combining
+- `np.concatenate`
+- `hstack: Adds Column`
+- `vstack: Adds Row`
+```
+arr1 = np.array([1, 2, 3])
+arr2 = np.array([5, 8, 6])
+print("Concatenated Array: ", np.concatenate((arr1, arr2)))
+
+Concatenated Array: [1 2 3 5 8 6]
+```
+
+```
+arr1 = np.array([[1,2], [3,4]])
+col = np.array([8,9])
+print("Row Concatenation:\n", np.vstack((arr1, col))) # Make sure to give the arguments in the vstack as tuple.
+
+
+Row Concatenation: [[1 2] [3 4] [8 9]]
+```
+
+
+### Array Deletion
+
+This `np.delete(array, index position)` function returns the modified array.
+
+```
+arr1 = np.array([1,2,7,3,4,5])
+dlt = np.delete(arr1, 2)
+print(dlt)
+
+
+[1 2 3 4 5]
+```
+
