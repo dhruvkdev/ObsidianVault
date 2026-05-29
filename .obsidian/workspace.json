@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Range Query/Segment Tree.md",
+                "file": "ProblemSetting/Count Triplets.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Segment Tree"
+              "title": "Count Triplets"
             }
           }
         ]
@@ -183,8 +183,10 @@
   },
   "active": "694d967dc5f7f6bb",
   "lastOpenFiles": [
-    "DSA/Important Problems/Maximum Sum Queries.md",
     "DSA/Range Query/Segment Tree.md",
+    "ProblemSetting/Count Triplets.md",
+    "ProblemSetting",
+    "DSA/Important Problems/Maximum Sum Queries.md",
     "Pasted image 20260525214705.png",
     "DSA/Important Problems/Implementing length of LIS for each index with Fenwick Tree.md",
     "DSA/Range Query/Segment Tree/Segment Tree.md",
@@ -224,9 +226,7 @@
     "DSA/Binary Search/Untitled",
     "Matrix Median.md",
     "DSA/Binary Search",
-    "DSA",
     "i3/CONFIGS.md",
-    "Welcome.md",
     "Untitled.canvas"
   ]
 }

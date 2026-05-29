@@ -1,0 +1,1 @@
+I have two arrays nums1 and nums2. You have to find the number of triplets such that in both the array if I take the indexes x < y < z, then nums1[x] < nums1[y] < nums1[z] and num2[x] < nums2[y] < nums2[z]. Count increasing subarrays sort of thing.
