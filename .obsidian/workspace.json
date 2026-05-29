@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MLAI/Numpy/Untitled.md",
+                "file": "MLAI/Numpy/Random Values and Arrays.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Random Values and Arrays"
             }
           }
         ]
@@ -184,7 +184,7 @@
   "active": "694d967dc5f7f6bb",
   "lastOpenFiles": [
     "DSA/Co-ordinate Compression..md",
-    "MLAI/Numpy/Untitled.md",
+    "MLAI/Numpy/Random Values and Arrays.md",
     "MLAI/Numpy",
     "Pasted image 20260529165547.png",
     "ProblemSetting/Count Triplets.md",
