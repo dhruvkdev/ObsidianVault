@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MLAI/Numpy/Random Values and Arrays.md",
+                "file": "MLAI/Linear Regression.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Random Values and Arrays"
+              "title": "Linear Regression"
             }
           }
         ]
@@ -183,8 +183,14 @@
   },
   "active": "694d967dc5f7f6bb",
   "lastOpenFiles": [
-    "DSA/Co-ordinate Compression..md",
+    "Pasted image 20260602163530.png",
+    "Pasted image 20260602163449.png",
+    "Pasted image 20260602160347.png",
+    "Pasted image 20260602154746.png",
+    "Pasted image 20260602153203.png",
     "MLAI/Numpy/Random Values and Arrays.md",
+    "MLAI/Linear Regression.md",
+    "DSA/Co-ordinate Compression..md",
     "MLAI/Numpy",
     "Pasted image 20260529165547.png",
     "ProblemSetting/Count Triplets.md",
@@ -207,9 +213,6 @@
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
     "Pasted image 20260522132739.png",
-    "Pasted image 20260522132650.png",
-    "Pasted image 20260522131642.png",
-    "Pasted image 20260522130934.png",
     "DSA/Linked List/Clone a LL with random and next pointer.md",
     "DSA/Range Query",
     "Untitled.md",
@@ -225,8 +228,6 @@
     "Deployment/CI CD Pipeline (Github).md",
     "Untitled 1.md",
     "Deployment",
-    "DSA/Binary Search/Rotated Sorted Array.md",
-    "DSA/Binary Search/Matrix Median.md",
     "DSA/Binary Search/Untitled",
     "Untitled.canvas"
   ]
