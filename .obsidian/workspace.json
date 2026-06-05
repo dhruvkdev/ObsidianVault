@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MLAI/Linear Regression.md",
+                "file": "DSA/Important Problems/Insert Interval.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linear Regression"
+              "title": "Insert Interval"
             }
           }
         ]
@@ -183,13 +183,14 @@
   },
   "active": "694d967dc5f7f6bb",
   "lastOpenFiles": [
+    "MLAI/Linear Regression.md",
+    "DSA/Important Problems/Insert Interval.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
     "Pasted image 20260602154746.png",
     "Pasted image 20260602153203.png",
     "MLAI/Numpy/Random Values and Arrays.md",
-    "MLAI/Linear Regression.md",
     "DSA/Co-ordinate Compression..md",
     "MLAI/Numpy",
     "Pasted image 20260529165547.png",
@@ -212,7 +213,6 @@
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
-    "Pasted image 20260522132739.png",
     "DSA/Linked List/Clone a LL with random and next pointer.md",
     "DSA/Range Query",
     "Untitled.md",
