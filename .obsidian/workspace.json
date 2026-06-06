@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "54c1b1073f3d0751",
+        "id": "d3bc8ada59d23986",
         "type": "tabs",
         "children": [
           {
-            "id": "cd86aca7d0e94918",
+            "id": "8b480e8e6d23e19b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Important Problems/Majority Elements.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Majority Elements"
+              "title": "New tab"
             }
           }
         ]
@@ -181,8 +177,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "cd86aca7d0e94918",
+  "active": "8b480e8e6d23e19b",
   "lastOpenFiles": [
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "Untitled.base",
+    "2026-06-06.md",
+    "Untitled.canvas",
     "DSA/Important Problems/Majority Elements.md",
     "Greedy.md",
     "DSA/Important Problems/Valid Paranthesis Checker.md",
@@ -224,11 +225,6 @@
     "DSA/Number Theory",
     "DSA/Recursion/Combination Sum II.md",
     "DSA/Important Problems",
-    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
-    "DSA/Recursion",
-    "Deployment/Cloud Run.md",
-    "Deployment",
-    "DSA/Binary Search/Untitled",
-    "Untitled.canvas"
+    "DSA/Recursion"
   ]
 }
