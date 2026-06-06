@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "d3bc8ada59d23986",
+        "id": "b33f82320b207328",
         "type": "tabs",
         "children": [
           {
-            "id": "8b480e8e6d23e19b",
+            "id": "267429e502741588",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -177,8 +177,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "8b480e8e6d23e19b",
+  "active": "267429e502741588",
   "lastOpenFiles": [
+    "DSA/Co-ordinate Compression..md",
+    "DSA/Important Problems/Valid Paranthesis Checker.md",
+    "DSA/Binary Search/Rotated Sorted Array.md",
+    "DSA/Binary Search/Matrix Median.md",
+    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
     "Untitled 2.base",
     "Untitled 1.base",
     "Untitled.base",
@@ -186,7 +191,6 @@
     "Untitled.canvas",
     "DSA/Important Problems/Majority Elements.md",
     "Greedy.md",
-    "DSA/Important Problems/Valid Paranthesis Checker.md",
     "DSA/Important Problems/Minimum number of platforms required for a railway.md",
     "DSA/Important Problems/Insert Interval.md",
     "MLAI/Linear Regression.md",
@@ -196,7 +200,6 @@
     "Pasted image 20260602154746.png",
     "Pasted image 20260602153203.png",
     "MLAI/Numpy/Random Values and Arrays.md",
-    "DSA/Co-ordinate Compression..md",
     "MLAI/Numpy",
     "Pasted image 20260529165547.png",
     "ProblemSetting/Count Triplets.md",
@@ -220,11 +223,8 @@
     "Pasted image 20260522132809.png",
     "DSA/Linked List/Clone a LL with random and next pointer.md",
     "DSA/Range Query",
-    "Untitled.md",
     "DSA/Linked List",
     "DSA/Number Theory",
-    "DSA/Recursion/Combination Sum II.md",
-    "DSA/Important Problems",
-    "DSA/Recursion"
+    "DSA/Important Problems"
   ]
 }
