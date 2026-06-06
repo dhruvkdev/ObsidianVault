@@ -4,35 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "489496acd9d9bb19",
+        "id": "54c1b1073f3d0751",
         "type": "tabs",
         "children": [
           {
-            "id": "694d967dc5f7f6bb",
+            "id": "cd86aca7d0e94918",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Valid Paranthesis Checker.md",
+                "file": "DSA/Important Problems/Majority Elements.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Valid Paranthesis Checker"
-            }
-          },
-          {
-            "id": "69d1e0bf41440cc8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Greedy.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Greedy"
+              "title": "Majority Elements"
             }
           }
         ]
@@ -195,12 +181,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "694d967dc5f7f6bb",
+  "active": "cd86aca7d0e94918",
   "lastOpenFiles": [
+    "DSA/Important Problems/Majority Elements.md",
+    "Greedy.md",
     "DSA/Important Problems/Valid Paranthesis Checker.md",
     "DSA/Important Problems/Minimum number of platforms required for a railway.md",
     "DSA/Important Problems/Insert Interval.md",
-    "Greedy.md",
     "MLAI/Linear Regression.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
@@ -240,7 +227,6 @@
     "DSA/Binary Search/Count of Smaller Numbers After Self.md",
     "DSA/Recursion",
     "Deployment/Cloud Run.md",
-    "Deployment/GCP Localization.md",
     "Deployment",
     "DSA/Binary Search/Untitled",
     "Untitled.canvas"
