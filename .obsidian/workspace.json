@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b33f82320b207328",
+        "id": "769a380f77b6e3f6",
         "type": "tabs",
         "children": [
           {
-            "id": "267429e502741588",
+            "id": "89e30f2111588521",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Merge k Sorted Arrays Using Min Heap.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Merge k Sorted Arrays Using Min Heap"
             }
           }
         ]
@@ -177,8 +181,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "267429e502741588",
+  "active": "89e30f2111588521",
   "lastOpenFiles": [
+    "DSA/Merge k Sorted Arrays Using Min Heap.md",
+    "Untitled 1.md",
     "DSA/Co-ordinate Compression..md",
     "DSA/Important Problems/Valid Paranthesis Checker.md",
     "DSA/Binary Search/Rotated Sorted Array.md",
@@ -217,11 +223,9 @@
     "DSA/Important Problems/Count Number of Teams.md",
     "DSA/Number Theory/Modular nCr.md",
     "DSA/Number Theory/Modular Inverse.md",
-    "DSA/Range Query/Binary Lifting in Fenwick Tree..md",
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
-    "DSA/Linked List/Clone a LL with random and next pointer.md",
     "DSA/Range Query",
     "DSA/Linked List",
     "DSA/Number Theory",
