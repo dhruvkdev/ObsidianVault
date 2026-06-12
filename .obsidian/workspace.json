@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "769a380f77b6e3f6",
+        "id": "18fcd0e1eca48167",
         "type": "tabs",
         "children": [
           {
-            "id": "89e30f2111588521",
+            "id": "48dd54ca7be63238",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Merge k Sorted Arrays Using Min Heap.md",
+                "file": "DSA/Important Problems/Maximum Total Subarray Value II.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Merge k Sorted Arrays Using Min Heap"
+              "title": "Maximum Total Subarray Value II"
             }
           }
         ]
@@ -181,9 +181,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "89e30f2111588521",
+  "active": "48dd54ca7be63238",
   "lastOpenFiles": [
     "DSA/Merge k Sorted Arrays Using Min Heap.md",
+    "DSA/Important Problems/Maximum Total Subarray Value II.md",
+    "Untitled 3.base",
+    "Interesting Algorithms.md",
     "Untitled 1.md",
     "DSA/Co-ordinate Compression..md",
     "DSA/Important Problems/Valid Paranthesis Checker.md",
@@ -221,14 +224,11 @@
     "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
     "DSA/Important Problems/Jump Game IV.md",
     "DSA/Important Problems/Count Number of Teams.md",
-    "DSA/Number Theory/Modular nCr.md",
-    "DSA/Number Theory/Modular Inverse.md",
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
     "DSA/Range Query",
     "DSA/Linked List",
-    "DSA/Number Theory",
-    "DSA/Important Problems"
+    "DSA/Number Theory"
   ]
 }

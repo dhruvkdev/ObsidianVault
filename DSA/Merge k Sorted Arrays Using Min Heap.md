@@ -1,3 +1,5 @@
+[GFG](https://www.geeksforgeeks.org/dsa/merge-k-sorted-arrays-set-2-different-sized-arrays/)
+[[Interesting Algorithms]]
 This is a very interesting algorithm which let's us merge $k$ sorted arrays in a larger sorted array in O(N log K). 
 
 #### Simplest solution
@@ -78,3 +80,10 @@ int main()
     return 0;
 }
 ```
+
+```
+OUTPUT:
+Merged array is 
+1 2 6 9 12 23 34 90 2000
+```
+
