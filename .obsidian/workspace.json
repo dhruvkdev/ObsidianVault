@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Maximum Total Subarray Value II.md",
+                "file": "DSA/Important Problems/Maximum Sum Queries.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Maximum Total Subarray Value II"
+              "title": "Maximum Sum Queries"
             }
           }
         ]
@@ -183,8 +183,16 @@
   },
   "active": "48dd54ca7be63238",
   "lastOpenFiles": [
-    "DSA/Merge k Sorted Arrays Using Min Heap.md",
+    "DSA/Important Problems/Maximum Sum Queries.md",
+    "DSA/Important Problems/Queries on Permutation with Key.md",
+    "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
+    "DSA/Important Problems/Minimum number of platforms required for a railway.md",
+    "DSA/Important Problems/Jump Game IV.md",
+    "DSA/Important Problems/Insert Interval.md",
+    "DSA/Important Problems/Implementing length of LIS for each index with Fenwick Tree.md",
+    "DSA/Important Problems/Count Number of Teams.md",
     "DSA/Important Problems/Maximum Total Subarray Value II.md",
+    "DSA/Merge k Sorted Arrays Using Min Heap.md",
     "Untitled 3.base",
     "Interesting Algorithms.md",
     "Untitled 1.md",
@@ -200,8 +208,6 @@
     "Untitled.canvas",
     "DSA/Important Problems/Majority Elements.md",
     "Greedy.md",
-    "DSA/Important Problems/Minimum number of platforms required for a railway.md",
-    "DSA/Important Problems/Insert Interval.md",
     "MLAI/Linear Regression.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
@@ -214,16 +220,10 @@
     "ProblemSetting/Count Triplets.md",
     "DSA/Range Query/Segment Tree.md",
     "ProblemSetting",
-    "DSA/Important Problems/Maximum Sum Queries.md",
     "Pasted image 20260525214705.png",
-    "DSA/Important Problems/Implementing length of LIS for each index with Fenwick Tree.md",
     "DSA/Range Query/Segment Tree/Segment Tree.md",
     "DSA/Range Query/Segment Tree",
     "DSA/Range Query/Fenwick Tree.md",
-    "DSA/Important Problems/Queries on Permutation with Key.md",
-    "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
-    "DSA/Important Problems/Jump Game IV.md",
-    "DSA/Important Problems/Count Number of Teams.md",
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png",
     "Pasted image 20260522132809.png",
