@@ -1,5 +1,6 @@
 [LeetCode](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/)[TUF+ Solution](https://takeuforward.org/plus/dsa/problems/number-of-substrings-containing-all-three-characters?subject=dsa&approach=optimal&tab=editorial)
 
+[[Sliding Window]]
 Given a string s , consisting only of characters 'a' , 'b' , 'c'.Find the **number** of substrings that contain at least **one** occurrence of all these characters 'a' , 'b' , 'c'.
 
 Example 1
