@@ -154,5 +154,35 @@ gives a valid answer candidate.
 ### Code
 
 ```cpp
-
+class Solution {
+public:
+    int longestSubstring(string s, int k) {
+        int n = s.length();
+        auto f = [&](int maxUnique){
+            unordered_map<int, int> mp;
+            int uniq = 0, cnt = 0;
+            int i=0, j=0, ans = 0;
+            while(j < n){
+                mp[s[j]]++;
+                if(mp[s[j]] == 1)uniq++;
+                if(mp[s[j]] == k)cnt++;
+                while(uniq > maxUnique){
+                    mp[s[i]]--;
+                    if(mp[s[i]] == 0)uniq--;
+                    if(mp[s[i]] == k-1)cnt--;
+                    i++;
+                }
+                if(uniq == cnt && uniq == maxUnique)ans = max(ans, j-i+1);
+                j++;
+            }
+            return ans;
+        };
+        int res = 0;
+        for(int i=1; i<=26; i++){
+            int curr = f(i);
+            res = max(res, curr);
+        }
+        return res;
+    }
+};
 ```
