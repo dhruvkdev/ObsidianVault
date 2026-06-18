@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Binary Subarrays With Sum.md",
+                "file": "DSA/Important Problems/Longest Substring with At Least K Repeating Characters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Binary Subarrays With Sum"
+              "title": "Longest Substring with At Least K Repeating Characters"
             }
           }
         ]
@@ -183,12 +183,13 @@
   },
   "active": "b8cfaf876a2c965e",
   "lastOpenFiles": [
+    "DSA/Important Problems/Binary Subarrays With Sum.md",
+    "DSA/Important Problems/Longest Substring with At Least K Repeating Characters.md",
     "DSA/Important Problems/Number of Substrings Containing All Three Characters.md",
     "Sliding Window.md",
     "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
     "DSA/Important Problems/Minimum number of platforms required for a railway.md",
     "DSA/Important Problems/Maximum Total Subarray Value II.md",
-    "DSA/Important Problems/Binary Subarrays With Sum.md",
     "().md",
     "DSA/Important Problems/Candy.md",
     "DSA/Important Problems/Maximum Sum Queries.md",
@@ -213,7 +214,6 @@
     "Untitled.canvas",
     "DSA/Important Problems/Majority Elements.md",
     "Greedy.md",
-    "MLAI/Linear Regression.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
