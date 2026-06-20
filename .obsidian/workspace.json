@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
+                "file": "Youtube/Channel Strategy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It."
+              "title": "Channel Strategy"
             }
           }
         ]
@@ -183,6 +183,7 @@
   },
   "active": "88e730229cbd4cc3",
   "lastOpenFiles": [
+    "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
     "Untitled.base",
     "Untitled.canvas",
     "Untitled 4.base",
@@ -193,7 +194,6 @@
     "Untitled 1.base",
     "Untitled.md",
     "Youtube/Channel Strategy.md",
-    "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
     "1 Year of LeetCode.md",
     "Youtube",
     "DSA/Important Problems/2454. Next Greater Element IV.md",
