@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Maximum Rectangles.md",
+                "file": "DSA/Important Problems/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Maximum Rectangles"
+              "title": "Untitled"
             }
           }
         ]
@@ -183,8 +183,9 @@
   },
   "active": "88e730229cbd4cc3",
   "lastOpenFiles": [
-    "Youtube/Channel Strategy.md",
     "DSA/Important Problems/Maximum Rectangles.md",
+    "DSA/Important Problems/Untitled.md",
+    "Youtube/Channel Strategy.md",
     "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
     "Untitled.base",
     "Untitled.canvas",
@@ -215,7 +216,6 @@
     "DSA/Important Problems/Insert Interval.md",
     "DSA/Important Problems/Implementing length of LIS for each index with Fenwick Tree.md",
     "DSA/Important Problems/Count Number of Teams.md",
-    "DSA/Merge k Sorted Arrays Using Min Heap.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
