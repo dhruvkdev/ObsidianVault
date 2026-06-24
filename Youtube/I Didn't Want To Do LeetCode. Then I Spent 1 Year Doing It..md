@@ -21,7 +21,12 @@ here I am.
 
 Being breastfed algorithms by the LeetCode gods.
 
-Okay, so when I was younger, I thought that LeetCode is just another rat race which is exactly the reason I hated it, but soon realized that I would shit my pampers if I didn't leetcode enough in interviews, so even though I hated it I kinda had to do it. I was a giga chad developer back then, life was much simpler. Wake up, center a div and call it a day. Oh myyy, I miss that. Anyways, I soon got introduced to CodeForces, which I liked a bit as it needed just maths and some brain to start and not insane god-level theory which LeetCode requires, so I started doing Codeforces, soon to realise that I'll have to learn the standard algo for climbing up the ladder there as well. I felt backstabbed but yeah that was when I started doing Leetcode a bit, ahemm-once-ahemm-a-ahemm-week. Sooner to just realise that even after learning standards I can't climb up the ladder as now we have a new competitor AI (ChatGPT, Gemini, and what not). So this frustrated ass finally took LeetCode seriously. I started LeetCode about a year ago, but for most of that time I treated it like a gym membership—show up once a week, feel good about myself, and disappear again. It's only been in the last two months that I've been doing it consistently.
+Okay, so when I was younger, I thought that LeetCode is just another rat race which is exactly the reason I hated it, but soon realized that I would shit my pampers if I didn't leetcode enough in interviews, so even though I hated it I kinda had to do it. I was a giga chad developer back then, life was much simpler. Wake up, center a div and call it a day. Oh myyy, I miss that. 
+
+Anyways, I soon got introduced to CodeForces, which I liked a bit as it needed just maths and some brain to start and not insane god-level theory which LeetCode requires, so I started doing Codeforces, soon to realise that I'll have to learn the standard algo for climbing up the ladder there as well. 
+
+I felt backstabbed but yeah that was when I started doing Leetcode a bit, ahemm-once-ahemm-a-ahemm-week. Sooner to just realise that even after learning standards I can't climb up the ladder as now we have a new competitor AI (ChatGPT, Gemini, and what not). So this frustrated ass finally took LeetCode seriously. I started LeetCode about a year ago, but for most of that time I treated it like a gym membership—show up once a week, feel good about myself, and disappear again. It's only been in the last two months that I've been doing it consistently.
+
 
 I remember the first time a Segment Tree finally clicked.
 
