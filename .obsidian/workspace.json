@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f454789014d8cf26",
+        "id": "2032a43d37adc3dc",
         "type": "tabs",
         "children": [
           {
-            "id": "4fa2a9b0696aa45a",
+            "id": "9008ad2e581fb296",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It."
+              "title": "New tab"
             }
           }
         ]
@@ -181,14 +177,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "4fa2a9b0696aa45a",
+  "active": "9008ad2e581fb296",
   "lastOpenFiles": [
+    "DSA/Morris Traversal.md",
+    "Binary Tree.md",
+    "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
     "DSA/Important Problems/Number of ZigZag Arrays I.md",
     "Pasted image 20260623181722.png",
     "DSA/Important Problems/LRU Cache.md",
     "DSA/Important Problems/Maximum Rectangles.md",
     "Youtube/Channel Strategy.md",
-    "Youtube/I Didn't Want To Do LeetCode. Then I Spent 1 Year Doing It..md",
     "Untitled.base",
     "Untitled.canvas",
     "Untitled 4.base",
@@ -215,7 +213,6 @@
     "DSA/Important Problems/Maximum Sum Queries.md",
     "DSA/Important Problems/Queries on Permutation with Key.md",
     "DSA/Important Problems/Jump Game IV.md",
-    "DSA/Important Problems/Insert Interval.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
