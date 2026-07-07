@@ -11,10 +11,14 @@
             "id": "416fd762c969f1cf",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Graph/Bipartite Graph.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Bipartite Graph"
             }
           }
         ]
@@ -179,6 +183,8 @@
   },
   "active": "416fd762c969f1cf",
   "lastOpenFiles": [
+    "DSA/Graph/Bipartite Graph.md",
+    "DSA/Graph",
     "CP Techniques/Sum of all unique k pair-sum..md",
     "DSA/Important Problems/Number of distinct islands.md",
     "CP Techniques",
@@ -214,7 +220,6 @@
     "DSA/Important Problems/2454. Next Greater Element IV.md",
     "Stack.md",
     "i3/CONFIGS.md",
-    "DSA/Important Problems/Longest Substring with At Least K Repeating Characters.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
@@ -222,7 +227,6 @@
     "Pasted image 20260602153203.png",
     "MLAI/Numpy",
     "Pasted image 20260529165547.png",
-    "ProblemSetting",
     "Pasted image 20260525214705.png",
     "Pasted image 20260522134656.png",
     "Pasted image 20260522132858.png"
