@@ -31,3 +31,9 @@ singles: a, b, c, d
 doubles: ab, ac, bc, ad, bd, gd
 triplets: a*b*c
 
+We can see a pattern, that is no. of new doubles can be found using previous multiplying singles and current alphabet, similarly, triplets can be found using previous pairs and current alphabet. 
+
+So, we can keep track of the sum of prev singles, doubles and trips, and finally return trips.
+
+
+
