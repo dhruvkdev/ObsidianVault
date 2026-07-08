@@ -76,4 +76,41 @@ public:
 
 
 ## BFS (Kahn's Algorithm)
-We'll maintain the `in-degree` for each node, and if the in-degree for that node is 0, that means we can process that node, then we can traverse to all it's children decreasing their in-degrees by 1, and if the in-degree of that node turns 0, that means we ca
+We'll maintain the `in-degree` for each node, and if the in-degree for that node is 0, that means we can process that node, then we can traverse to all it's children decreasing their in-degrees by 1, and if the in-degree of that node turns 0, that means we can now place that node in queue.
+
+
+
+The algorithm suggests that there will always be at least one node having in-degree as zero, which means all such nodes can be put before any other node in the ordering as there is no node pointing to any of these nodes.  
+  
+After such nodes are added to the ordering, the edges from these nodes can be removed, updating the in-degree of other nodes and exposing more nodes having an in-degree of zero. This process can be repeated till there are nodes left in the graph to get the required linear ordering.
+
+### Code:
+```cpp[]
+class Solution{
+public:
+    vector<int> topoSort(int V, vector<int> adj[]){
+        vector<int>ind(V, 0);
+        for(int i=0; i<V; i++){
+            for(auto& x: adj[i])ind[x]++;
+        }
+        queue<int>q;
+        for(int i=0; i<V; i++)if(ind[i] == 0){
+            q.push(i);
+        }
+        vector<int>vec;
+        vec.reserve(V);
+        while(!q.empty()){
+            int u = q.front();
+            q.pop();
+            vec.push_back(u);
+            for(auto& i: adj[u]){
+                if(ind[i] == 0)continue;
+                ind[i]--;
+                if(ind[i] == 0)q.push(i);
+            }
+        }
+        return vec;
+    }
+};
+
+```
