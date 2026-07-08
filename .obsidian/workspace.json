@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "da0adf0da3973d48",
+        "id": "6b458291e4047b40",
         "type": "tabs",
         "children": [
           {
-            "id": "416fd762c969f1cf",
+            "id": "696db7b8efdcef46",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Graph/Bipartite Graph.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Bipartite Graph"
+              "title": "New tab"
             }
           }
         ]
@@ -181,8 +177,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "416fd762c969f1cf",
+  "active": "696db7b8efdcef46",
   "lastOpenFiles": [
+    "DSA/Binary Search/Rotated Sorted Array.md",
+    "DSA/Binary Search/Matrix Median.md",
+    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
+    "Interesting Algorithms.md",
     "DSA/Graph/Bipartite Graph.md",
     "DSA/Graph",
     "CP Techniques/Sum of all unique k pair-sum..md",
@@ -195,8 +195,6 @@
     "DSA/Important Problems/Correct BST with two nodes swapped.md",
     "DSA/Binary Search Tree.md",
     "DSA/BST iterator.md",
-    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
-    "DSA/Binary Search/Matrix Median.md",
     "Hackathons/Lunar Ice Detection.md",
     "Hackathons",
     "DSA/Morris Traversal.md",
@@ -218,8 +216,6 @@
     "1 Year of LeetCode.md",
     "Youtube",
     "DSA/Important Problems/2454. Next Greater Element IV.md",
-    "Stack.md",
-    "i3/CONFIGS.md",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
