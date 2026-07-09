@@ -11,10 +11,14 @@
             "id": "600afc8a4bcbb6b8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Graph/Dijkstra Algorithm.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Dijkstra Algorithm"
             }
           }
         ]
@@ -179,6 +183,9 @@
   },
   "active": "600afc8a4bcbb6b8",
   "lastOpenFiles": [
+    "DSA/Graph/Floyd Warshall (all pairs).md",
+    "DSA/Graph/Dijkstra Algorithm.md",
+    "DSA/Graph/Bellman Ford.md",
     "2026-07-09.md",
     "Untitled 1.canvas",
     "DSA/Important Problems/Number of ways to arrive at destination.md",
@@ -207,8 +214,6 @@
     "CP Techniques",
     "Untitled.canvas",
     "Graphs.md",
-    "1, 1, 0, 0, 0], [1, 1, 0, 0, 0], [0, 0, 0, 1, 1],[0, 0, 0, 1, 1.md",
-    "DSA/Important Problems/Correct BST with two nodes swapped.md",
     "Hackathons",
     "Pasted image 20260623181722.png",
     "Untitled.base",
