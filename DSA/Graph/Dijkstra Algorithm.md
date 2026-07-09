@@ -256,224 +256,136 @@ Normal Dijkstra.
 
 ---
 
-## 2. Shortest Path
+## 2. Reconstructing Shortest Paths
 
-1) Maintain parent array.
+There are two common approaches.
 
-		```cpp[]
-		```
+### A. Parent Array (Standard Approach)
 
-	Reconstruct by backtracking.
+Maintain a `parent[]` array while relaxing edges.
 
----
-
-## 3. Count Number of Shortest Paths
-
-Maintain
-
-```
-ways[]
-```
-
-If shorter path found:
-
-```
-ways[v] = ways[u]
-```
-
-If equal distance:
-
-```
-ways[v] += ways[u]
-```
-
-(Mod if required.)
-
----
-
-## 4. Multi Source Dijkstra
-
-Push all sources initially.
-
-```
-for(auto s : sources){
-
-    dist[s]=0;
-    pq.push({0,s});
-
-}
-```
-
-Everything else remains identical.
-
----
-
-## 5. Grid Dijkstra
-
-Treat every cell as a node.
-
-Directions:
-
-```
-up
-down
-left
-right
-```
-
-Common problems:
-
-- Minimum Effort Path
-- Swim in Rising Water
-- Path With Minimum Cost
-
----
-
-## 6. State Dijkstra
-
-Sometimes node alone isn't enough.
-
-State may include:
-
-```
-(node, fuel)
-
-(node, mask)
-
-(node, stops)
-
-(node, color)
-
-(node, direction)
-```
-
-Distance becomes multidimensional.
-
----
-
-# Recognizing Dijkstra
-
-Ask:
-
-Is graph weighted?
-
-↓
-
-Need minimum cost?
-
-↓
-
-Weights non-negative?
-
-↓
-
-Use Dijkstra.
-
----
-
-# Common Mistakes
-
-❌ Using BFS on weighted graph
-
----
-
-❌ Forgetting
-
-```
-if(d > dist[node])
-continue;
-```
-
----
-
-❌ Wrong PQ ordering
-
-Should be
-
-```
-(distance,node)
-```
-
----
-
-❌ Using max heap
-
-Need
-
-```
-greater<pair<int,int>>
-```
-
----
-
-❌ Overflow
-
-Sometimes use
+Whenever a shorter path is found,
 
 ```cpp
-long long
+parent[v] = u;
 ```
 
-instead of int.
+After Dijkstra finishes, start from the destination and keep following the parent until the source is reached.
+
+**Pros**
+- Simple to implement.
+- Efficient.
+- Reconstructs one shortest path.
+
+**Cons**
+- Cannot recover all shortest paths.
+- Stores only one predecessor for each node.
 
 ---
 
-❌ Negative weights
+### B. Using Only the Distance Array (Preferred)
 
-Dijkstra becomes incorrect.
+The `dist[]` array implicitly defines the **Shortest Path DAG**.
 
----
+For any node `v`, every neighbor `u` satisfying
 
-# Difference
+```cpp
+dist[u] + weight(u, v) == dist[v]
+```
 
-| Algorithm | Weights | Complexity |
-|-----------|----------|------------|
-| BFS | Equal | O(V+E) |
-| Dijkstra | Non-negative | O((V+E) log V) |
-| Bellman Ford | Negative allowed | O(VE) |
-| Floyd Warshall | All pairs | O(V³) |
+is a valid predecessor of `v` on **some shortest path**.
 
----
+Instead of storing parents during Dijkstra, we can reconstruct paths afterwards by traversing only these valid predecessor edges.
 
-# Interview Checklist
+This keeps Dijkstra focused on computing shortest distances, while all path-related operations are handled separately.
 
-Before coding:
-
-- Source node?
-- Weighted graph?
-- Negative edges?
-- Directed or undirected?
-- Need only distance?
-- Need actual path?
-- Need number of shortest paths?
-- Large weights? Use long long.
-- Grid or graph?
-- Single source or multi-source?
+**Pros**
+- No extra `parent[]` array.
+- Can reconstruct **all shortest paths**.
+- Useful for DFS/DP on shortest paths.
+- Clean separation of concerns.
 
 ---
 
-# Pattern Recognition
+## 3. Counting Shortest Paths
 
-If problem says:
+There are two common approaches.
 
-- Minimum time
-- Cheapest flight
-- Minimum distance
-- Network delay
-- Transmission time
-- Lowest cost
-- Weighted graph
+### A. During Dijkstra (Standard)
 
-Think:
+Maintain a `ways[]` array.
 
-**Dijkstra**
+If a shorter path is found,
+
+```cpp
+ways[v] = ways[u];
+```
+
+If another shortest path is found,
+
+```cpp
+ways[v] += ways[u];
+```
+
+Apply modulo if required.
+
+This computes distances and path counts simultaneously.
 
 ---
 
-# Memory Trick
+### B. After Dijkstra (Distance + DP)
 
-Dijkstra =
+Once `dist[]` is known, every edge satisfying
 
-"Always expand the currently cheapest possible node."
+```cpp
+dist[u] + weight(u, v) == dist[v]
+```
 
-Everything else follows from this single greedy rule.
+belongs to the **Shortest Path DAG**.
+
+Now define
+
+```text
+ways(v) = Σ ways(u)
+
+for every predecessor u satisfying
+
+dist[u] + w == dist[v]
+```
+
+Base case:
+
+```cpp
+ways(source) = 1;
+```
+
+Use DFS + Memoization (or DP) to compute the answer.
+
+This approach naturally extends to:
+- Counting shortest paths.
+- Enumerating all shortest paths.
+- Performing DP over shortest paths.
+
+---
+
+### Mental Model
+
+```text
+Weighted Graph
+       │
+       ▼
+Run Dijkstra
+       │
+       ▼
+Shortest Distance Array (dist[])
+       │
+       ▼
+Implicit Shortest Path DAG
+       │
+       ├── Reconstruct one path
+       ├── Reconstruct all shortest paths
+       ├── Count shortest paths
+       └── DP on shortest paths
+```
+
+> **Key Insight:** Dijkstra only computes the shortest distance to every node. The `dist[]` array itself contains enough information to identify every edge that belongs to a shortest path.

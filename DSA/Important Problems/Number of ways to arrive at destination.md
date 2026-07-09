@@ -43,7 +43,7 @@ Explanation: There is only one way to go from intersection 0 to intersection 1, 
 
 
 ### Approach
-The problem is pretty straight forward, we first need to find the shortest distance and then backtrack to find the number of ways. 
+The problem is pretty straight forward, we first need to find the shortest distance using [[Dijkstra Algorithm]] and then backtrack to find the number of ways. 
 There is just one issue that the standard `backtracking` will fail as it may have a lot of branches.
 And if we see that the normal recursion is giving us TLE then we move to `DP`. That's it, just also make sure to use `long long` instead of `int` to avoid overflow.
 
