@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Graph/Bellman Ford.md",
+                "file": "DSA/Graph/Dijkstra Algorithm.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bellman Ford"
+              "title": "Dijkstra Algorithm"
             }
           }
         ]
@@ -183,9 +183,9 @@
   },
   "active": "6a8953e2630390d4",
   "lastOpenFiles": [
+    "DSA/Graph/Bellman Ford.md",
     "DSA/Graph/Dijkstra Algorithm.md",
     "DSA/Graph/Floyd Warshall.md",
-    "DSA/Graph/Bellman Ford.md",
     "DSA/Important Problems/Number of ways to arrive at destination.md",
     "2026-07-09.md",
     "Untitled 1.canvas",

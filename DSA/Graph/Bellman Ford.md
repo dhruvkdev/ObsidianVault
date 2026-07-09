@@ -1,196 +1,87 @@
+# Bellman-Ford Algorithm
+
 ## Core Idea
 
-Find the **shortest distance from a single source to all vertices** in a weighted graph.
+Find the **shortest distance from a single source** in a weighted graph with **negative edge weights**.
 
-Unlike Dijkstra, **Bellman-Ford supports negative edge weights**.
+Unlike [[Dijkstra Algorithm]], Bellman-Ford also **detects negative weight cycles**.
 
-It is based on the idea of repeatedly **relaxing every edge** until no shorter paths can be found.
-
-Time Complexity:
-- **O(V × E)**
-
-Space Complexity:
-- **O(V)**
+**Time:** `O(VE)`  
+**Space:** `O(V)`
 
 ---
 
-# When to Use
+## When to Use
 
-Use Bellman-Ford when:
+- Negative edge weights
+- Single source shortest path
+- Detect negative weight cycles
 
-- Graph has **negative edge weights**.
-- Need **single source shortest paths**.
-- Need to **detect negative weight cycles**.
-- Edge weights can be both positive and negative.
+Typical keywords:
 
-Typical interview keywords:
-
-- Negative edges
-- Currency exchange
+- Negative weights
 - Arbitrage
-- Detect negative cycle
+- Currency exchange
 - Wormholes
 - Time travel
-- Profit/Loss graph
 
 ---
 
-# When NOT to Use
+## Key Observation
 
-❌ Graph has only non-negative weights and efficiency matters.
+A shortest path contains **at most `(V-1)` edges**.
 
-Prefer:
+So,
 
-- [[Dijkstra Algorithm]]
-
----
-
-# Key Observation
-
-A shortest path can contain **at most (V - 1) edges**.
-
-Therefore,
-
-if we relax **every edge** exactly **V - 1** times,
-
-all shortest distances will be computed.
+- Relax **all edges** exactly **`V-1` times**.
+- Run **one extra iteration**.
+- If any edge still relaxes → **Negative Weight Cycle**.
 
 ---
 
-# Relaxation
-
-For every edge
-
-```
-u ----wt----> v
-```
-
-If
+## Relaxation
 
 ```cpp
-dist[u] + wt < dist[v]
+if(dist[u] != INF && dist[u] + wt < dist[v])
+    dist[v] = dist[u] + wt;
 ```
 
-then
-
-```cpp
-dist[v] = dist[u] + wt;
-```
+Always check `dist[u] != INF` to avoid relaxing unreachable nodes.
 
 ---
 
-# Algorithm
-
-Initialize
-
-```cpp
-dist[source] = 0;
-```
-
-All others
-
-```cpp
-INF
-```
-
-Repeat
-
-```
-(V - 1) times
-```
-
-For every edge,
-
-perform relaxation.
-
-Finally,
-
-perform **one extra iteration**.
-
-If any distance still decreases,
-
-a **negative weight cycle** exists.
-
----
-
-# Why (V - 1) Iterations?
-
-The longest possible shortest path contains
-
-```
-V - 1
-```
-
-edges.
-
-Each iteration guarantees shortest paths using one more edge.
-
-Example
-
-```
-Iteration 1
-Shortest paths using 1 edge
-
-Iteration 2
-Shortest paths using 2 edges
-
-...
-
-Iteration (V-1)
-Shortest paths using at most (V-1) edges
-```
-
----
-
-# Why One Extra Iteration?
-
-If a shortest path is already finalized,
-
-no edge should relax anymore.
-
-If relaxation still happens,
-
-the distance keeps decreasing forever.
-
-That is only possible when a **negative weight cycle** is reachable from the source.
-
----
-
-# Standard Template (C++)
+## Standard Template
 
 ```cpp
 vector<long long> bellmanFord(
     int V,
     vector<vector<int>>& edges,
     int src
-) {
+){
     const long long INF = 1e18;
 
     vector<long long> dist(V, INF);
     dist[src] = 0;
 
-    for (int i = 0; i < V - 1; i++) {
+    for(int i = 0; i < V - 1; i++){
 
         bool updated = false;
 
-        for (auto &e : edges) {
+        for(auto &e : edges){
 
             int u = e[0];
             int v = e[1];
             int wt = e[2];
 
-            if (dist[u] == INF)
-                continue;
+            if(dist[u] == INF) continue;
 
-            if (dist[u] + wt < dist[v]) {
-
+            if(dist[u] + wt < dist[v]){
                 dist[v] = dist[u] + wt;
                 updated = true;
             }
         }
 
-        if (!updated)
-            break;
+        if(!updated) break;
     }
 
     return dist;
@@ -199,7 +90,7 @@ vector<long long> bellmanFord(
 
 ---
 
-# Detecting a Negative Cycle
+## Detecting Negative Cycle
 
 Run one more relaxation.
 
@@ -213,295 +104,62 @@ for(auto &e : edges){
     if(dist[u] != INF &&
        dist[u] + wt < dist[v]){
 
-        // Negative cycle exists
+        // Negative Weight Cycle
     }
 }
 ```
 
 ---
 
-# Why Check `dist[u] != INF`?
+## Graph Representation
 
-Suppose
-
-```
-Source ----> Component A
-
-Component B (Disconnected)
-```
-
-A negative cycle inside a disconnected component
-
-should **not** be detected,
-
-because it is unreachable from the source.
-
-Hence,
-
-```cpp
-dist[u] != INF
-```
-
----
-
-# Early Termination
-
-If during an iteration,
-
-no edge is relaxed,
-
-the algorithm can stop early.
-
-```cpp
-if(!updated)
-    break;
-```
-
-This significantly improves performance on many practical graphs.
-
----
-
-# Edge List Representation
-
-Bellman-Ford works most naturally with an **edge list**.
+Uses an **Edge List**.
 
 ```cpp
 vector<vector<int>> edges;
+
+// {u, v, weight}
 ```
 
-Each edge stores
-
-```text
-[u, v, weight]
-```
-
-Example
-
-```cpp
-edges.push_back({0,1,5});
-edges.push_back({1,2,-3});
-edges.push_back({2,3,4});
-```
-
-Unlike Dijkstra,
-
-an adjacency list is **not required**.
+Unlike Dijkstra, an adjacency list isn't necessary.
 
 ---
 
-# Directed Graph
+## Common Mistakes
 
-Simply add
-
-```cpp
-edges.push_back({u,v,wt});
-```
-
----
-
-# Undirected Graph
-
-Store both directions.
-
-```cpp
-edges.push_back({u,v,wt});
-edges.push_back({v,u,wt});
-```
+- Forgetting `dist[u] != INF`
+- Running fewer than `V-1` iterations
+- Forgetting the extra iteration for cycle detection
+- Using `int` instead of `long long`
 
 ---
 
-# Complexity
+## Bellman-Ford vs Dijkstra
 
-Iterations
-
-```
-V - 1
-```
-
-Each iteration processes
-
-```
-E
-```
-
-edges.
-
-Overall
-
-```
-O(V × E)
-```
-
-Space
-
-```
-O(V)
-```
+| Bellman-Ford | Dijkstra |
+|--------------|----------|
+| Negative edges ✅ | Negative edges ❌ |
+| Detects negative cycles ✅ | Doesn't ❌ |
+| `O(VE)` | `O((V+E) log V)` |
 
 ---
 
-# Common Variations
+## Pattern Recognition
 
-## 1. Shortest Distance
+If the problem says:
 
-Standard Bellman-Ford.
-
----
-
-## 2. Detect Negative Cycle
-
-Run one additional relaxation.
-
-If any distance improves,
-
-a negative cycle exists.
-
----
-
-## 3. Find Nodes Affected by a Negative Cycle
-
-After detecting a relaxing edge,
-
-perform DFS/BFS from that node.
-
-Every reachable node has an undefined shortest distance.
-
----
-
-## 4. Arbitrage Problems
-
-Convert exchange rates
-
-```
-rate
-```
-
-into
-
-```
--weight = -log(rate)
-```
-
-Then detecting a negative cycle
-
-becomes equivalent to detecting arbitrage.
-
----
-
-# Recognizing Bellman-Ford
-
-Ask:
-
-Graph has negative edges?
-
-↓
-
-Need shortest path?
-
-↓
-
-Need negative cycle detection?
-
-↓
-
-Use Bellman-Ford.
-
----
-
-# Common Mistakes
-
-❌ Forgetting
-
-```cpp
-dist[u] != INF
-```
-
-before relaxation.
-
----
-
-❌ Running only one iteration.
-
-Need
-
-```
-V - 1
-```
-
-iterations.
-
----
-
-❌ Forgetting the extra iteration for negative cycle detection.
-
----
-
-❌ Using Dijkstra on negative edges.
-
----
-
-❌ Integer overflow.
-
-Prefer
-
-```cpp
-long long
-```
-
-for distances.
-
----
-
-# Bellman-Ford vs Dijkstra
-
-| Feature | Bellman-Ford | Dijkstra |
-|----------|--------------|-----------|
-| Negative edges | ✅ | ❌ |
-| Negative cycle detection | ✅ | ❌ |
-| Greedy | ❌ | ✅ |
-| Uses Priority Queue | ❌ | ✅ |
-| Time Complexity | O(VE) | O((V+E) log V) |
-
----
-
-# Interview Checklist
-
-Before coding:
-
-- Single source?
-- Any negative edge?
-- Need shortest distance?
-- Need to detect a negative cycle?
-- Directed or undirected?
-- Use `long long`?
-- Store graph as an edge list?
-
----
-
-# Pattern Recognition
-
-If the problem mentions:
-
-- Negative weights
-- Arbitrage
-- Wormholes
-- Profit/Loss
-- Time travel
+- Negative edges
 - Detect negative cycle
-- Currency conversion
+- Arbitrage
+- Currency exchange
+- Wormholes
 
-Think:
-
-**Bellman-Ford**
+→ Think **Bellman-Ford**
 
 ---
 
-# Memory Trick
+## Memory Trick
 
-> **Bellman-Ford = Relax every edge repeatedly.**
-
-Each iteration allows shortest paths with one more edge.
-
-After **V - 1** iterations, all shortest paths are known.
-
-If another relaxation is still possible, a **negative weight cycle** exists.
+> **Relax every edge `V-1` times.**
+>
+> If relaxation is still possible on the `V`th pass, a **negative weight cycle** exists.

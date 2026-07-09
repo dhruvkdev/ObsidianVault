@@ -1,133 +1,77 @@
 ## Core Idea
 
-Find the **shortest distance from one source to all vertices** in a graph with **non-negative edge weights**.
+Find the **shortest distance from a single source** in a graph with **non-negative edge weights**.
 
-It is a greedy algorithm.
+Greedy Algorithm.
 
-Time Complexity:
-- Priority Queue (Binary Heap): **O((V + E) log V)**
-- Dense Graph (Matrix): **O(V²)**
+**Time**
+- PQ (Binary Heap): `O((V + E) log V)`
+- Dense Graph: `O(V²)`
 
-Space:
-- **O(V + E)**
+**Space:** `O(V + E)`
 
 ---
 
-# When to Use
+## When to Use
 
-Use Dijkstra when:
-
-- Graph has **weighted edges**
-- Need **minimum distance**
-- Edge weights are **non-negative**
+- Weighted graph
+- Non-negative edge weights
 - Single source shortest path
 
-Typical interview keywords:
+Typical keywords:
 
 - Minimum cost
-- Shortest route
-- Cheapest path
+- Shortest path
 - Network delay
+- Cheapest route
 - Minimum effort
-- Fastest arrival
+
+Use [[Bellman Ford]] if negative edges exist.
 
 ---
 
-# When NOT to Use
+## Greedy Observation
 
-❌ Negative edge weights
+Always expand the **closest unprocessed node**.
 
-Use:
-- [[Bellman Ford]]
-- [[Floyd Warshall]]
+Once a node is popped with its minimum distance, its shortest distance is finalized.
 
 ---
 
-# Greedy Observation
+## Standard Template
 
-At every step:
+```cpp
+vector<long long> dijkstra(
+    int V,
+    vector<vector<pair<int,int>>>& adj,
+    int src
+){
+    const long long INF = 1e18;
 
-Pick the node having the **smallest known distance**.
+    vector<long long> dist(V, INF);
 
-Once it is removed from the priority queue with its minimum distance, that distance is finalized.
-
----
-
-# Algorithm
-
-Initialize
-
-dist[source] = 0
-
-All others = INF
-
-Push
-
-(source, 0)
-
-While PQ not empty:
-
-1. Pop minimum distance node
-2. Ignore if outdated
-3. Relax all neighbors
-
-Relaxation:
-
-if(dist[u] + wt < dist[v]):
-
-    dist[v] = dist[u] + wt
-    push(v, dist[v])
-
----
-
-# Relaxation
-
-The heart of Dijkstra.
-
-Current:
-
-u ----wt----> v
-
-If
-
-dist[u] + wt < dist[v]
-
-then
-
-dist[v] = dist[u] + wt
-
-Push updated value into PQ.
-
----
-
-# Standard Template (C++)
-
-```cpp[]
-vector<int> dijkstra(int V, vector<vector<pair<int,int>>>& adj, int src) {
-
-    priority_queue<pair<int,int>,
-                   vector<pair<int,int>>,
-                   greater<pair<int,int>>> pq;
-
-    vector<int> dist(V, INT_MAX);
+    priority_queue<
+        pair<long long,int>,
+        vector<pair<long long,int>>,
+        greater<pair<long long,int>>
+    > pq;
 
     dist[src] = 0;
     pq.push({0, src});
 
-    while(!pq.empty()) {
+    while(!pq.empty()){
 
-        auto [d, node] = pq.top();
+        auto [d, u] = pq.top();
         pq.pop();
 
-        if(d > dist[node])
-            continue;
+        if(d > dist[u]) continue;
 
-        for(auto [adjNode, wt] : adj[node]) {
+        for(auto &[v, wt] : adj[u]){
 
-            if(dist[node] + wt < dist[adjNode]) {
+            if(dist[u] + wt < dist[v]){
 
-                dist[adjNode] = dist[node] + wt;
-                pq.push({dist[adjNode], adjNode});
+                dist[v] = dist[u] + wt;
+                pq.push({dist[v], v});
             }
         }
     }
@@ -138,254 +82,153 @@ vector<int> dijkstra(int V, vector<vector<pair<int,int>>>& adj, int src) {
 
 ---
 
-# Why "if(d > dist[node]) continue;" ?
+## Important Notes
 
-Priority Queue does **not update keys**.
-
-Whenever a shorter path is found,
-a new entry is inserted.
-
-Old entries remain.
-
-Example
-
-```
-(10,2)
-(5,2)
-```
-
-Later,
-
-(10,2)
-
-becomes useless.
-
-So skip it.
-
-This line avoids extra processing.
-
----
-
-# Why Multiple Entries Work?
-
-Instead of decreasing key,
-
-we simply insert a better distance.
-
-Eventually,
-
-the minimum distance comes out first.
-
-Older entries become invalid.
-
----
-
-# Priority Queue Stores
-
-```
-(distance, node)
-```
-
-NOT
-
-```
-(node, distance)
-```
-
-Because PQ sorts by first element.
-
----
-
-# Graph Representation
+- PQ stores **`(distance, node)`**
+- No decrease-key → multiple entries are allowed.
+- Ignore outdated entries using
 
 ```cpp
-vector<vector<pair<int,int>>> adj(V);
+if(d > dist[node]) continue;
 ```
 
-Meaning
+- Relaxation:
 
-```
-adj[u] = {
-
-    {v, weight},
-    {v2, weight2}
-
+```cpp
+if(dist[u] + wt < dist[v]){
+    dist[v] = dist[u] + wt;
+    pq.push({dist[v], v});
 }
 ```
 
 ---
 
-# Directed Graph
+## Graph Representation
 
+```cpp
+vector<vector<pair<int,int>>> adj(V);
 ```
+
+Directed
+
+```cpp
 adj[u].push_back({v, wt});
 ```
 
----
+Undirected
 
-# Undirected Graph
-
-```
+```cpp
 adj[u].push_back({v, wt});
 adj[v].push_back({u, wt});
 ```
 
 ---
 
-# Complexity
+## Reconstructing Shortest Paths
 
-Each edge may cause one push.
+### Parent Array
 
-Push:
-O(log V)
-
-Pop:
-O(log V)
-
-Total:
-
-O((V + E) log V)
-
----
-
-# Common Variations
-
-## 1. Shortest Distance
-
-Normal Dijkstra.
-
----
-
-## 2. Reconstructing Shortest Paths
-
-There are two common approaches.
-
-### A. Parent Array (Standard Approach)
-
-Maintain a `parent[]` array while relaxing edges.
-
-Whenever a shorter path is found,
+Store
 
 ```cpp
 parent[v] = u;
 ```
 
-After Dijkstra finishes, start from the destination and keep following the parent until the source is reached.
-
-**Pros**
-- Simple to implement.
-- Efficient.
-- Reconstructs one shortest path.
-
-**Cons**
-- Cannot recover all shortest paths.
-- Stores only one predecessor for each node.
+Reconstruct one shortest path by backtracking.
 
 ---
 
-### B. Using Only the Distance Array (Preferred)
+### Distance Array (Preferred)
 
-The `dist[]` array implicitly defines the **Shortest Path DAG**.
+The distance array forms an implicit **Shortest Path DAG**.
 
-For any node `v`, every neighbor `u` satisfying
+A predecessor `u` of `v` satisfies
 
 ```cpp
-dist[u] + weight(u, v) == dist[v]
+dist[u] + wt == dist[v]
 ```
 
-is a valid predecessor of `v` on **some shortest path**.
+This allows:
 
-Instead of storing parents during Dijkstra, we can reconstruct paths afterwards by traversing only these valid predecessor edges.
+- Reconstruct one shortest path
+- Enumerate all shortest paths
+- Count shortest paths
+- DP on shortest-path DAG
 
-This keeps Dijkstra focused on computing shortest distances, while all path-related operations are handled separately.
-
-**Pros**
-- No extra `parent[]` array.
-- Can reconstruct **all shortest paths**.
-- Useful for DFS/DP on shortest paths.
-- Clean separation of concerns.
+No `parent[]` is required.
 
 ---
 
-## 3. Counting Shortest Paths
+## Counting Shortest Paths
 
-There are two common approaches.
+### During Dijkstra
 
-### A. During Dijkstra (Standard)
-
-Maintain a `ways[]` array.
-
-If a shorter path is found,
+Maintain `ways[]`.
 
 ```cpp
-ways[v] = ways[u];
+if(newDist < dist[v])
+    ways[v] = ways[u];
+
+else if(newDist == dist[v])
+    ways[v] += ways[u];
 ```
-
-If another shortest path is found,
-
-```cpp
-ways[v] += ways[u];
-```
-
-Apply modulo if required.
-
-This computes distances and path counts simultaneously.
 
 ---
 
-### B. After Dijkstra (Distance + DP)
+### After Dijkstra (Preferred)
 
-Once `dist[]` is known, every edge satisfying
+DFS + Memoization on the Shortest Path DAG.
+
+Transition
 
 ```cpp
-dist[u] + weight(u, v) == dist[v]
+ways(v) =
+Σ ways(u)
+
+where
+
+dist[u] + wt == dist[v]
 ```
 
-belongs to the **Shortest Path DAG**.
-
-Now define
-
-```text
-ways(v) = Σ ways(u)
-
-for every predecessor u satisfying
-
-dist[u] + w == dist[v]
-```
-
-Base case:
+Base case
 
 ```cpp
 ways(source) = 1;
 ```
 
-Use DFS + Memoization (or DP) to compute the answer.
+---
 
-This approach naturally extends to:
-- Counting shortest paths.
-- Enumerating all shortest paths.
-- Performing DP over shortest paths.
+## Common Mistakes
+
+- Using BFS on weighted graphs.
+- Using Dijkstra with negative edges.
+- Forgetting
+
+```cpp
+if(d > dist[node]) continue;
+```
+
+- Storing `(node, distance)` instead of `(distance, node)`.
+- Using `int` when `long long` is needed.
 
 ---
 
-### Mental Model
+## Pattern Recognition
 
-```text
-Weighted Graph
-       │
-       ▼
-Run Dijkstra
-       │
-       ▼
-Shortest Distance Array (dist[])
-       │
-       ▼
-Implicit Shortest Path DAG
-       │
-       ├── Reconstruct one path
-       ├── Reconstruct all shortest paths
-       ├── Count shortest paths
-       └── DP on shortest paths
-```
+If the problem says:
 
-> **Key Insight:** Dijkstra only computes the shortest distance to every node. The `dist[]` array itself contains enough information to identify every edge that belongs to a shortest path.
+- Minimum cost
+- Shortest distance
+- Cheapest route
+- Network delay
+- Minimum effort
+
+→ Think **Dijkstra**
+
+---
+
+## Memory Trick
+
+> **Expand the currently cheapest node.**
+>
+> The resulting `dist[]` defines the **Shortest Path DAG**, from which paths, counts, and DP can all be derived.
