@@ -6,7 +6,7 @@ Given an integer array `nums`, return _an integer array_ `counts` _where_ `
 Using Merge Sort idea to sort in decreasing fashion.
 In merge Sort, let's say we have two blocks, before merging, they will maintain the order(left one will be in the left part, and right one on the other.)
 eg: 
-						{5,2,,6,1}
+						{5,2,6,1}
 						/            \
 					{5, 2}          {6,1}
 					/   \             /     \
@@ -18,7 +18,7 @@ Here, before merging, 5 is in the leftmost, and so on, now, on merging if the le
 ## Code: 
 
 Standard Merge Sort Algorithm.
-```
+```cpp[]
 class Solution {
     void merge(vector<pair<int, int>>& nums, vector<int>& ans, int l, int m, int r){
         vector<pair<int, int>>tmp(r-l+1);

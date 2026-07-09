@@ -1,4 +1,4 @@
-## Type 1 : [Find the minimum in the rotated sorted array].
+## Type 1 : Find the minimum in the rotated sorted array.
 7, 7, 7, 7, 7, 7, 0=> return index of 0.
 # IDEA: Reject the left half if it is sorted, and right half if it is sorted. 
 nums => 7 7 7 7 7 7 0
