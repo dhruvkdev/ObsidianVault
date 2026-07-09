@@ -39,7 +39,7 @@ Typical interview keywords:
 
 Use:
 - [[Bellman Ford]]
-- [[Floyd Warshall (all pairs)]]
+- [[Floyd Warshall]]
 
 ---
 
