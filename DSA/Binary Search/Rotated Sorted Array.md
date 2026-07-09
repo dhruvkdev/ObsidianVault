@@ -35,10 +35,10 @@ int findMin(vector<int>& nums){
 
 ## Type 2: Search in Rotated Sorted Array (With Duplicates).
 
-NOTE: The approach that find the minimum and break the array in two halves and apply BS separately fails as the min. does not gurantee a pivot in duplicates.
+NOTE: The approach that find the minimum and break the array in two halves and apply BS separately fails as the min. does not gurantee a pivot in case of duplicates.
 
 ## Wrong Approach:
-```
+```cpp[]
 class Solution {
     int findMin(vector<int>& nums){
         int low = 0, high = nums.size()-1;
@@ -75,7 +75,7 @@ public:
 
 ## Correct Idea: Search in decreasing space and increasing space accordingly.
 
-```
+```cpp[]
 class Solution {
 public:
     bool search(vector<int>& nums, int target) {

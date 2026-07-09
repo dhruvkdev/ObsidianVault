@@ -17,9 +17,9 @@ Construct a **deep copy** of the linked list where,
 - **random_index**: index of the node (0 - n-1) that the random pointer points to, otherwise -1. 
 
 ## Initial Idea/ Instinct
-Use a HashMap to store every adrress with its copied address, and use that in future usecase.
+Use a HashMap to store every adrress with its copied address, and use that in future use case.
 
-```
+```cpp[]
 /*
 // Definition for a Node.
 class Node {
@@ -78,7 +78,7 @@ Traverse the list to create a copy of each node and place it immediately after t
 
 ## CODE
 
-```
+```cpp[]
 #include <bits/stdc++.h>
 using namespace std;
 

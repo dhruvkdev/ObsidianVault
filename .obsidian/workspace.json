@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Binary Search/Rotated Sorted Array.md",
+                "file": "DSA/Linked List/Clone a LL with random and next pointer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rotated Sorted Array"
+              "title": "Clone a LL with random and next pointer"
             }
           }
         ]
@@ -183,6 +183,7 @@
   },
   "active": "1361a1aeaab273f2",
   "lastOpenFiles": [
+    "DSA/Binary Search/Rotated Sorted Array.md",
     "DSA/Binary Search/Matrix Median.md",
     "DSA/Binary Search/Count of Smaller Numbers After Self.md",
     "Hardest Bug Fix/Dijkstra Bug.md",
@@ -197,7 +198,6 @@
     "DSA/Important Problems/Alien Dictionary.md",
     "DSA/Graph/Detection of Cycle in DAG.md",
     "DSA/Graph/Topological Sort.md",
-    "DSA/Binary Search/Rotated Sorted Array.md",
     "Interesting Algorithms.md",
     "DSA/Graph/Bipartite Graph.md",
     "DSA/Graph",
