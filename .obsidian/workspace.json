@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Graph/Kosaraju's Algorithm.md",
-                "mode": "preview",
+                "file": "DSA/Graph/Tarjan's Algorithm.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Kosaraju's Algorithm"
+              "title": "Tarjan's Algorithm"
             }
           }
         ]
@@ -183,10 +183,11 @@
   },
   "active": "684fd2f9d8dea180",
   "lastOpenFiles": [
+    "DSA/Graph/Kosaraju's Algorithm.md",
+    "DSA/Graph/Tarjan's Algorithm.md",
     "Pasted image 20260710222317.png",
     "Pasted image 20260710220937.png",
     "DSA/Important Problems/Most stones removed with same row or column.md",
-    "DSA/Graph/Kosaraju's Algorithm.md",
     "DSA/Important Problems/Number of islands II.md",
     "DSA/Graph/Dijkstra Algorithm.md",
     "DSA/Graph/Bellman Ford.md",
@@ -229,7 +230,6 @@
     "Pasted image 20260602154746.png",
     "Pasted image 20260602153203.png",
     "Pasted image 20260529165547.png",
-    "Pasted image 20260525214705.png",
-    "Pasted image 20260522134656.png"
+    "Pasted image 20260525214705.png"
   ]
 }
