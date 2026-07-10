@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Most stones removed with same row or column.md",
+                "file": "DSA/Graph/Kosaraju's Algorithm.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Most stones removed with same row or column"
+              "title": "Kosaraju's Algorithm"
             }
           }
         ]
@@ -183,8 +183,10 @@
   },
   "active": "684fd2f9d8dea180",
   "lastOpenFiles": [
-    "DSA/Important Problems/Number of islands II.md",
+    "Pasted image 20260710220937.png",
     "DSA/Important Problems/Most stones removed with same row or column.md",
+    "DSA/Graph/Kosaraju's Algorithm.md",
+    "DSA/Important Problems/Number of islands II.md",
     "DSA/Graph/Dijkstra Algorithm.md",
     "DSA/Graph/Bellman Ford.md",
     "DSA/Graph/Floyd Warshall.md",
@@ -209,9 +211,7 @@
     "DSA/Graph/Detection of Cycle in DAG.md",
     "DSA/Graph/Topological Sort.md",
     "Interesting Algorithms.md",
-    "DSA/Graph/Bipartite Graph.md",
     "DSA/Graph",
-    "CP Techniques/Sum of all unique k pair-sum..md",
     "CP Techniques",
     "Untitled.canvas",
     "Hackathons",
