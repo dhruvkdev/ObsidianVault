@@ -86,4 +86,55 @@ public:
 };
 ```
 
-Here, as you can see, I had written this complicated maneuver of the robots in the case when one robot is on the last row but other is not, but _this will never happen, as both of the robot_ 
+Here, as you can see, I had written this complicated maneuver of the robots in the case when one robot is on the last row but other is not, but _this will never happen, as both of the robots must be on the same row since they are starting form top row and every time their row is getting incremented by 1._ Hence, we can optimize the code to remove redundant states and edge-cases.
+
+### Key Observation
+Both robots always stay on the **same row**, since every move increases the row by exactly **1**.
+
+---
+
+### Common Mistakes
+- Double-counting cherries when `c1 == c2`.
+- Forgetting boundary checks for new columns. 
+- Using unnecessary **4D DP**.
+---
+
+### Optimal Code
+```cpp[]
+class Solution {
+    int n, m;
+    vector<pair<int, int>> dirs = {{1, -1}, {1, 0}, {1, 1}};
+    bool is(int x, int y){
+        return x >= 0 && y >= 0 && x < n && y < m;
+    }
+    int sol(int i1, int j1, int j2, vector<vector<int>>& matrix, vector<vector<vector<int>>>& dp){
+        if(dp[i1][j1][j2] != -1)return dp[i1][j1][j2];
+        int i2 = i1;
+        int curr = matrix[i1][j1] + matrix[i2][j2];
+        if(i1 == i2 && j1 == j2){
+            curr = matrix[i1][j1];           
+        }
+        int ans = 0;
+        for(auto& [dx1, dy1]: dirs){
+            int x1 = i1 + dx1;
+            int y1 = j1 + dy1;
+            if(!is(x1, y1))continue;
+            for(auto& [dx2, dy2]: dirs){
+                int x2 = i2 + dx2;
+                int y2 = j2 + dy2;
+                if(!is(x2, y2))continue;
+                ans = max(ans, sol(x1, y1, y2, matrix, dp));
+            }
+        }
+        return dp[i1][j1][j2] = ans + curr;
+    }
+public:
+    int cherryPickup(vector<vector<int>>& matrix) {
+        n = matrix.size();
+        m = matrix[0].size();
+        vector<vector<vector<int>>> dp(n+1, vector<vector<int>>(m+1, vector<int>(m+1, -1)));
+        return sol(0, 0, m-1, matrix, dp);
+    }
+};
+```
+
