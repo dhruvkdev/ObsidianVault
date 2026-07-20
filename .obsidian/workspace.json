@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Alien Dictionary.md",
+                "file": "DSA/Important Problems/Binary Subarrays With Sum.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Alien Dictionary"
+              "title": "Binary Subarrays With Sum"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "Fenwick Tree"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,11 +209,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "fdc4ca222b408df8",
+  "active": "30a482b60829148f",
   "lastOpenFiles": [
     "DSA/Important Problems/Alien Dictionary.md",
-    "DSA/Important Problems/Next Greater Element IV.md",
     "DSA/Graph/Topological Sort.md",
+    "DSA/Important Problems/Next Greater Element IV.md",
     "DSA/Graph/Tarjan's Algorithm (Bridges OR Critical Connections).md",
     "DSA/Graph/Kosaraju's Algorithm.md",
     "DSA/Graph/Floyd Warshall.md",
