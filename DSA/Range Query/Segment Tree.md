@@ -39,7 +39,7 @@ With 1-indexing, conveniently the left child of a vertex at index  $i$  is
 
 We need to make the array of size $4n$.
 
-```
+```cpp[]
 class SegTree{
     int n;
     vector<int>t;
@@ -102,7 +102,7 @@ To make the addition query efficient, we store at each vertex in the Segment Tre
 
 If now there comes a query that asks the current value of a particular array entry, it is enough to go down the tree and add up all values found along the way.
 
-```
+```cpp[]
 class SegTree{
     int n;
     vector<int> t;
@@ -179,7 +179,7 @@ public:
 
 We can use C++ objects for making complex segment trees while keeping the original traversal ideas same and only changing how the data is represented in the vector.
 
-```
+```cpp[]
 class Node{
 public:
     int v = 0; //1. can be anything, It is the unit element of our Segment Tree

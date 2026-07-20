@@ -1,4 +1,5 @@
-### Tags: #graphs #toposort
+### Tags: 
+#graphs #toposort
 
 The topological sorting of a directed acyclic graph is nothing but the linear ordering of vertices such that if there is an edge between node u and v(u -> v), node u appears before v in that ordering.
 

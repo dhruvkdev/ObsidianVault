@@ -4,24 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "6f510e8e1844d90e",
+        "id": "e5e76072a9587b8d",
         "type": "tabs",
         "children": [
           {
-            "id": "684fd2f9d8dea180",
+            "id": "30a482b60829148f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Cherry Pickup II.md",
+                "file": "DSA/Important Problems/Alien Dictionary.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cherry Pickup II"
+              "title": "Alien Dictionary"
+            }
+          },
+          {
+            "id": "fdc4ca222b408df8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Graph/Topological Sort.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Topological Sort"
+            }
+          },
+          {
+            "id": "21a1b8028248c271",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Range Query/Fenwick Tree.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fenwick Tree"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -181,38 +210,40 @@
       "bases:Create new base": false
     }
   },
-  "active": "684fd2f9d8dea180",
+  "active": "fdc4ca222b408df8",
   "lastOpenFiles": [
+    "DSA/Important Problems/Alien Dictionary.md",
+    "DSA/Important Problems/Next Greater Element IV.md",
+    "DSA/Graph/Topological Sort.md",
     "DSA/Graph/Tarjan's Algorithm (Bridges OR Critical Connections).md",
-    "DSA/Important Problems/Cherry Pickup II.md",
     "DSA/Graph/Kosaraju's Algorithm.md",
+    "DSA/Graph/Floyd Warshall.md",
+    "DSA/Graph/Dijkstra Algorithm.md",
+    "DSA/Range Query/Segment Tree.md",
+    "DSA/Range Query/Fenwick Tree.md",
+    "DSA/Binary Search Tree.md",
+    "Binary Tree.md",
+    "DSA/Graph/Bellman Ford.md",
+    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
+    "DSA/Binary Search/Matrix Median.md",
+    "Supervised ML.md",
+    "Unsupervised ML.md",
+    "MLAI/Intro.md",
+    "Electronics/ELectronics.md",
+    "DSA/Binary Search/Rotated Sorted Array.md",
+    "Electronics",
+    "CP Problems/C. 0mar and Alternating Sums.md",
+    "DSA/Important Problems/Partition a set into two subsets with minimum absolute sum difference.md",
+    "CP Problems",
+    "DSA/Important Problems/Cherry Pickup II.md",
     "Pasted image 20260710222317.png",
     "Pasted image 20260710220937.png",
     "DSA/Important Problems/Most stones removed with same row or column.md",
     "DSA/Important Problems/Number of islands II.md",
-    "DSA/Graph/Dijkstra Algorithm.md",
-    "DSA/Graph/Bellman Ford.md",
-    "DSA/Graph/Floyd Warshall.md",
     "DSA/Important Problems/Number of ways to arrive at destination.md",
     "2026-07-09.md",
     "Untitled 1.canvas",
-    "DSA/Important Problems/Untitled.md",
-    "DSA/Linked List/Clone a LL with random and next pointer.md",
-    "DSA/Binary Search/Rotated Sorted Array.md",
-    "DSA/Binary Search/Matrix Median.md",
-    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
-    "Hardest Bug Fix/Dijkstra Bug.md",
-    "DSA/Important Problems/Shortest Path in DAG.md",
     "Hardest Bug Fix",
-    "DSA/Morris Traversal.md",
-    "DSA/Merge k Sorted Arrays Using Min Heap.md",
-    "DSA/Heap.md",
-    "DSA/Co-ordinate Compression..md",
-    "DSA/BST iterator.md",
-    "DSA/Binary Search Tree.md",
-    "DSA/Important Problems/Alien Dictionary.md",
-    "DSA/Graph/Detection of Cycle in DAG.md",
-    "DSA/Graph/Topological Sort.md",
     "DSA/Graph",
     "CP Techniques",
     "Untitled.canvas",
@@ -222,8 +253,6 @@
     "Untitled 4.base",
     "Untitled 3.base",
     "Untitled 2.base",
-    "Untitled 1.base",
-    "Youtube",
     "Pasted image 20260602163530.png",
     "Pasted image 20260602163449.png",
     "Pasted image 20260602160347.png",
