@@ -32,7 +32,7 @@ This can be arguably used, but the same can be implemented beautifully decouplin
 
 We greedily take the smallest digit in the range of remaining `k` from the current index we are filling (start from 1st position) and swap it all the way left to the current index. We make sure that we have the right updated cost to take a digit by using BIT to store how many digits have been taken to the left of that digit. The actual cost of taking that digit to the current index is its position subtracted by how many digits have been taken to the left of this digit.
 
-The remaining digts not taken is then put to the back of the answer string.
+The remaining digits not taken is then put to the back of the answer string.
 
 # Explanation of getting the actual cost of taking a digit and swapping it all the way to the current index:
 
@@ -50,7 +50,7 @@ The last sorting using `resort` empties out the priority queues since they are
 
 ## CODE
 
-```
+```cpp[]
 class FenwickTree{
     int n;
     vector<int>bits;

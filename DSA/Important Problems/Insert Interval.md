@@ -2,7 +2,7 @@
 
 This is the standard [[Greedy]] Problem.
 
-Given a 2D array Intervals, where Intervals[i] = [start[i], end[i]] represents the start and end of the ith interval, the array represents non-overlapping intervals sorted in ascending order by start[i]. 
+Given a 2D array Intervals, where Intervals[i] = [start[i], end[i]] represents the start and end of the i-th interval, the array represents non-overlapping intervals sorted in ascending order by start[i]. 
 
 Given another array newInterval, where newInterval = [start, end] represents the start and end of another interval, merge newInterval into Intervals such that Intervals remain non-overlapping and sorted in ascending order by start[i].
 
@@ -15,7 +15,7 @@ The idea is fairly simple, there will be 3 segments left part of the merge, the 
 ### The actual Solution idea:
 I could update the newInterval array itself with its latest boundaries itself and then push that to the ans array.
 
-```
+```cpp[]
 class Solution {
 public:
 

@@ -26,7 +26,7 @@ To implement these leftGreater and rightGreater, we'll use two Fenwick Trees.
 ## Code [[Fenwick Tree]]
 
 
-```
+```cpp[]
 class FenwickTree{
     int n;
     vector<int> bits;

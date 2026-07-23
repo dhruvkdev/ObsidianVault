@@ -13,11 +13,11 @@ Notice that you can not jump outside of the array at any time.
 
 ## Idea: 
 The standard BFS right??
-Actually yes, this is the standard BFS, but with only one INSANE issue and optimisation. For normal BFS, I'll make the map for storing indexes and eventually add themin queue, right.
+Actually yes, this is the standard BFS, but with only one INSANE issue and optimization. For normal BFS, I'll make the map for storing indexes and eventually add them in queue, right.
 
 Normie Solution:
 
-```
+```cpp[]
 class Solution {
 public:
     int minJumps(vector<int>& arr) {
@@ -74,7 +74,7 @@ Imagine an array where all elements are the same: `[7, 7, 7, 7, ..., 7, 11]`.
 
 OG Code:
 
-```
+```cpp[]
 class Solution {
 public:
     int minJumps(vector<int>& arr) {

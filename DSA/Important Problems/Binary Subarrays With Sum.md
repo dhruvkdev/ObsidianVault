@@ -18,11 +18,11 @@ Example 1
 Here, the idea is to use two-pointers approach to optimize the solution. So, basically instead of finding the count of substrings which have sum exactly equal to goal, try to find out count of subarrays whose sum is less than or equal to goal and the count of subarrays whose sum is less than or equal to goal-1. The difference of both the counts will provide the required result in linear time.
 
 #### **Main CRUX of this approach**
-If a subarray has sum <= goal, then all the subarray from that length will form a subarray with sum <= goal.
+If a subarray has sum <=,   goal, then all the subarray from that length will form a subarray with sum <= goal.
 That is why whenever we find any subarray with sum <= goal, we can increment $r$ being sure that all the internal subarrays will be counted.
 
 ### Code
-```
+```cpp[]
 class Solution {
 public:
     int numSubarraysWithSum(vector<int>& nums, int goal) {

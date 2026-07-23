@@ -3,14 +3,14 @@
 A line of **N** kids is standing there. The rating values listed in the integer array **ratings** are assigned to each kid.
 These kids are receiving candy, according to the following criteria:
 - There must be at least one candy for every child.
-- Kids whose scores are higher than their neighbours receive more candies than their neighbours.
+- Kids whose scores are higher than their neighbors receive more candies than their neighbors.
 Return the **minimum** number of candies needed to distribute among children.
 
 
 ### Brute Force
 First, scan the children from left to right, giving more candies to those with higher ratings than the child before them. Then, scan from right to left, ensuring children with higher ratings than the children after them also get more candies. The total number of candies needed is the sum of the maximum number of candies assigned from both directions for each child.
 
-```
+```cpp[]
 class Solution {
 public:
     int candy(vector<int>& ratings) {
@@ -43,7 +43,7 @@ Instead of iterating over the rating array three times, the Greedy Approach opti
 - Compare the candy counts from the increasing and decreasing trends. If the decreasing trend exceeds the peak from the increasing trend, adjust the total number of candies to ensure children with higher ratings get more candies than their neighbors.
 - After processing all children, return the total number of candies distributed.
 
-```
+```cpp[]
 class Solution {
 public:
     int candy(vector<int>& ratings) {

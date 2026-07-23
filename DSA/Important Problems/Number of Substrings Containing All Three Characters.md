@@ -1,7 +1,7 @@
 [LeetCode](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/)[TUF+ Solution](https://takeuforward.org/plus/dsa/problems/number-of-substrings-containing-all-three-characters?subject=dsa&approach=optimal&tab=editorial)
 
 [[Sliding Window]]
-Given a string s , consisting only of characters 'a' , 'b' , 'c'.Find the **number** of substrings that contain at least **one** occurrence of all these characters 'a' , 'b' , 'c'.
+Given a string s , consisting only of characters 'a' , 'b' , 'c'. Find the **number** of substrings that contain at least **one** occurrence of all these characters 'a' , 'b' , 'c'.
 
 Example 1
 
@@ -20,7 +20,7 @@ The idea here is to use a for loop to iterate through the array, as moving forwa
 - Add the calculated count to count. After iterating through all characters in string, return count.
 
 ### **Code**
-```
+```cpp[]
 class Solution {
 public:
     int numberOfSubstrings(string s) {

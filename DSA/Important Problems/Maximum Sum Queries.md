@@ -14,7 +14,7 @@ The main idea is to firstly find the `dominator points` which are the points whi
 
 Once the `dominator points` are found, by using monotonically decreasing stacks. We can build an array such that the x-values are in sorted order and vice versa for y-values. We can then proceed to find the index of the search region using binary search and then finally use [[Segment Tree]] for finding the max answer in that region.
 
-```
+```cpp[]
 class SegTree{
 public:
     int n;

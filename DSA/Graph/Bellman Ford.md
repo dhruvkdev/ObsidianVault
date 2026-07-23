@@ -1,5 +1,3 @@
-# Bellman-Ford Algorithm
-
 ## Core Idea
 
 Find the **shortest distance from a single source** in a weighted graph with **negative edge weights**.
@@ -124,7 +122,6 @@ vector<vector<int>> edges;
 Unlike Dijkstra, an adjacency list isn't necessary.
 
 ---
-
 ## Common Mistakes
 
 - Forgetting `dist[u] != INF`
@@ -136,11 +133,11 @@ Unlike Dijkstra, an adjacency list isn't necessary.
 
 ## Bellman-Ford vs Dijkstra
 
-| Bellman-Ford | Dijkstra |
-|--------------|----------|
-| Negative edges ✅ | Negative edges ❌ |
-| Detects negative cycles ✅ | Doesn't ❌ |
-| `O(VE)` | `O((V+E) log V)` |
+| Bellman-Ford              | Dijkstra         |
+| ------------------------- | ---------------- |
+| Negative edges ✅          | Negative edges ❌ |
+| Detects negative cycles ✅ | Doesn't ❌        |
+| `O(VE)`                   | `O((V+E) log V)` |
 
 ---
 

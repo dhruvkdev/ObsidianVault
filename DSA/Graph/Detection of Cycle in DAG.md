@@ -1,6 +1,7 @@
-## Tags: #graphs #toposort 
+## Tags
+#graphs #toposort 
 
-Given a **directed** graph with V vertices labeled from 0 to V-1. The graph is represented using an adjacency list where adj[i] lists all nodes connected to node. Determine if the graph contains any **cycles**.
+Given a **directed** graph with V vertices labeled from 0 to V-1. The graph is represented using an adjacency list where adj[i] lists all nodes connected to node. Determine if the+ graph contains any **cycles**.
 
 ## Solution using DFS
 In cycle detection using DFS as in Acyclic graphs, we can move to-and-fro of any node, but the movement is restricted in Cyclic graphs, so to have the cycle in DAG(Directed Acyclic Graphs), the same node must be reached from the same path, implies that while backtracking, we need to reset the visited array.

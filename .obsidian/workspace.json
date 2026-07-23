@@ -13,43 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Important Problems/Binary Subarrays With Sum.md",
+                "file": "2026-07-22.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Binary Subarrays With Sum"
+              "title": "2026-07-22"
             }
           },
           {
-            "id": "fdc4ca222b408df8",
+            "id": "b8cbefe70c530fc7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Graph/Topological Sort.md",
+                "file": "DSA/Important Problems/Coin change II.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topological Sort"
-            }
-          },
-          {
-            "id": "21a1b8028248c271",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DSA/Range Query/Fenwick Tree.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Fenwick Tree"
+              "title": "Coin change II"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -209,55 +196,55 @@
       "bases:Create new base": false
     }
   },
-  "active": "30a482b60829148f",
+  "active": "b8cbefe70c530fc7",
   "lastOpenFiles": [
-    "DSA/Important Problems/Alien Dictionary.md",
-    "DSA/Graph/Topological Sort.md",
+    "DSA/Important Problems/Find lexicographically smallest string on cyclic shifts..md",
+    "DSA/Important Problems/Coin change II.md",
+    "Gradient Descent Summary.md",
+    "2026-07-22.md",
+    "MLAI/Regression Model/Gradient Descent.md",
+    "Pasted image 20260722224212.png",
+    "Pasted image 20260722222357.png",
+    "Pasted image 20260722221844.png",
+    "Pasted image 20260722221552.png",
+    "MLAI/Regression Model/Linear Regression.md",
+    "Pasted image 20260722013143.png",
+    "Pasted image 20260722011618.png",
+    "Pasted image 20260722005141.png",
+    "Pasted image 20260722004624.png",
+    "MLAI/Regression Model",
+    "DSA/Important Problems/Number of ways to arrive at destination.md",
+    "DSA/Important Problems/Number of Substrings Containing All Three Characters.md",
+    "DSA/Important Problems/Number of islands II.md",
+    "DSA/Important Problems/Number of distinct islands.md",
     "DSA/Important Problems/Next Greater Element IV.md",
-    "DSA/Graph/Tarjan's Algorithm (Bridges OR Critical Connections).md",
-    "DSA/Graph/Kosaraju's Algorithm.md",
-    "DSA/Graph/Floyd Warshall.md",
-    "DSA/Graph/Dijkstra Algorithm.md",
-    "DSA/Range Query/Segment Tree.md",
-    "DSA/Range Query/Fenwick Tree.md",
-    "DSA/Binary Search Tree.md",
-    "Binary Tree.md",
-    "DSA/Graph/Bellman Ford.md",
-    "DSA/Binary Search/Count of Smaller Numbers After Self.md",
-    "DSA/Binary Search/Matrix Median.md",
-    "Supervised ML.md",
-    "Unsupervised ML.md",
-    "MLAI/Intro.md",
-    "Electronics/ELectronics.md",
-    "DSA/Binary Search/Rotated Sorted Array.md",
-    "Electronics",
-    "CP Problems/C. 0mar and Alternating Sums.md",
-    "DSA/Important Problems/Partition a set into two subsets with minimum absolute sum difference.md",
-    "CP Problems",
+    "DSA/Important Problems/Most stones removed with same row or column.md",
+    "DSA/Important Problems/Minimum Possible Integer After at Most K Adjacent Swaps On Digits.md",
+    "DSA/Important Problems/Minimum number of platforms required for a railway.md",
+    "DSA/Important Problems/Maximum Total Subarray Value II.md",
+    "DSA/Important Problems/Maximum Sum Queries.md",
+    "DSA/Important Problems/Maximum Rectangles.md",
+    "DSA/Important Problems/Majority Elements.md",
+    "DSA/Important Problems/LRU Cache.md",
+    "DSA/Important Problems/Longest Substring with At Least K Repeating Characters.md",
+    "DSA/Important Problems/Jump Game IV.md",
+    "DSA/Important Problems/Insert Interval.md",
+    "DSA/Important Problems/Implementing length of LIS for each index with Fenwick Tree.md",
+    "DSA/Important Problems/Count Number of Teams.md",
+    "DSA/Important Problems/Correct BST with two nodes swapped.md",
     "DSA/Important Problems/Cherry Pickup II.md",
+    "Electronics",
+    "CP Problems",
     "Pasted image 20260710222317.png",
     "Pasted image 20260710220937.png",
-    "DSA/Important Problems/Most stones removed with same row or column.md",
-    "DSA/Important Problems/Number of islands II.md",
-    "DSA/Important Problems/Number of ways to arrive at destination.md",
-    "2026-07-09.md",
     "Untitled 1.canvas",
     "Hardest Bug Fix",
     "DSA/Graph",
     "CP Techniques",
     "Untitled.canvas",
     "Hackathons",
-    "Pasted image 20260623181722.png",
     "Untitled.base",
     "Untitled 4.base",
-    "Untitled 3.base",
-    "Untitled 2.base",
-    "Pasted image 20260602163530.png",
-    "Pasted image 20260602163449.png",
-    "Pasted image 20260602160347.png",
-    "Pasted image 20260602154746.png",
-    "Pasted image 20260602153203.png",
-    "Pasted image 20260529165547.png",
-    "Pasted image 20260525214705.png"
+    "Untitled 3.base"
   ]
 }

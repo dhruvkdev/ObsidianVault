@@ -29,11 +29,11 @@ Clearly, problem wants us to find the Longest Decreasing Subsequence for each in
 
 ## Fenwick Tree Idea
 
-We can maintain a [[Fenwick Tree]] for finding max in range, and instead of how many numbers are less than a particular value, we'll store the maxing length of increasing subsequence upto that value in the bit array, that should pretty much solve our probem.
+We can maintain a [[Fenwick Tree]] for finding max in range, and instead of how many numbers are less than a particular value, we'll store the maxing length of increasing subsequence up to that value in the bit array, that should pretty much solve our problem.
 
 
 ## CODE
-```
+```cpp[]
 class FenwickTree{
     int n;
     vector<int> bits;
