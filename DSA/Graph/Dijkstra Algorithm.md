@@ -47,15 +47,13 @@ vector<long long> dijkstra(
     int src
 ){
     const long long INF = 1e18;
-
     vector<long long> dist(V, INF);
-
     priority_queue<
         pair<long long,int>,
         vector<pair<long long,int>>,
         greater<pair<long long,int>>
     > pq;
-
+    
     dist[src] = 0;
     pq.push({0, src});
 
