@@ -7,6 +7,10 @@
 
 > OS is always in main memory (loaded by bootloader at the start of computer) but that does not mean that it is always running.
 
-For example: `printf()` cannot be executed without 
+For example: `printf()` cannot be executed without interference of operating system (Using the system call we can do this.)
 
-  
+
+ We run the compiled program with `./a.out`, which is supposed to stop running shell and execute this command instead.
+1) Create space for `a.out`
+2) Load `a.out` in main memory.
+
