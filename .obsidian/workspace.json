@@ -13,15 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Graph/Bipartite Graph.md",
+                "file": "CP Problems/Maximum Win Rate with Minimum K Wins.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Maximum Win Rate with Minimum K Wins"
+            }
+          },
+          {
+            "id": "eef6f23f1b037adf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bipartite Graph"
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "5a24fd9be5be139b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "---.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "---"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -183,8 +212,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "21faec0da878b187",
+  "active": "5a24fd9be5be139b",
   "lastOpenFiles": [
+    "---.md",
+    "Untitled 1.md",
+    "CP Problems/Maximum Win Rate with Minimum K Wins.md",
+    "DSA/Graph/Bipartite Graph.md",
     "CP Techniques/Sum of all unique k pair-sum..md",
     "CP Problems/Good Pair Queries.md",
     "Operating System/Process Control Block.md",
@@ -202,7 +235,6 @@
     "MLAI/Checking for convergence in Gradient Descent.md",
     "MLAI/Numpy/Random Values and Arrays.md",
     "DSA/Graph/Detection of Cycle in DAG.md",
-    "DSA/Graph/Bipartite Graph.md",
     "Untitled.md",
     "Random.md",
     "Pasted image 20260811131112.png",
@@ -213,9 +245,6 @@
     "Development/Personal Website.md",
     "Development/AIM.md",
     "Development/Code Editor in Rust.md",
-    "Development/Go.md",
-    "MLAI/Intro.md",
-    "Development/Rust.md",
     "Development",
     "Pasted image 20260808182243.png",
     "Pasted image 20260808181212.png",
