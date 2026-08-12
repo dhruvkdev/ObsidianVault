@@ -89,4 +89,46 @@ FROM registrations;
 
 Here, query counts only rows where email is NOT NULL.
 
-COUNT(column) skips NULL values, this helps measure how many users actually provided a value
+COUNT(column) skips NULL values, this helps measure how many users actually provided a value.
+
+
+**Scenario 3: COUNT(DISTINCT column)**
+
+Often, we want to know how many unique users exist, not how many rows.
+```mysql
+SELECT COUNT(DISTINCT user_name) AS unique_users
+FROM registrations;
+```
+
+**Scenario 4: COUNT with GROUP BY**
+
+To analyze data per event, we group the rows first.
+```mysql
+SELECT event, COUNT(*) AS registrations
+FROM registrations
+GROUP BY event;
+```
+How this works:
+
+1. Rows are grouped by event
+2. `COUNT(*)` runs separately for each group
+
+**Scenario 5: COUNT(DISTINCT) with GROUP BY**
+
+Now let’s count unique users per event.
+```mysql
+SELECT event, COUNT(DISTINCT user_name) AS unique_users
+FROM registrations
+GROUP BY event;
+```
+
+**Scenario 6: HAVING with COUNT**
+
+In this scenario, registrations are first grouped by event. After that, HAVING is used to keep only those events that have more than three registrations.
+```cpp
+SELECT event, COUNT(*) AS registrations
+FROM registrations
+GROUP BY event
+HAVING COUNT(*) > 3;
+```
+
