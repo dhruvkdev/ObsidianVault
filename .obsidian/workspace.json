@@ -11,10 +11,14 @@
             "id": "21faec0da878b187",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Rust/Introduction.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Introduction"
             }
           }
         ]
@@ -181,6 +185,8 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "Rust/Introduction.md",
+    "Rust",
     "Operating System/Process Control Block.md",
     "CP Problems/Good Pair Queries.md",
     "MLAI/Linear Regression.md",
@@ -214,7 +220,6 @@
     "Pasted image 20260808182243.png",
     "Pasted image 20260808181212.png",
     "Pasted image 20260808181140.png",
-    "MLAI/Regression Model/Multiple Linear Regression Implementation.md",
     "Pasted image 20260808174242.png",
     "Pasted image 20260808012812.png",
     "Pasted image 20260808012430.png",
@@ -227,7 +232,6 @@
     "CP Problems",
     "Untitled 1.canvas",
     "Hardest Bug Fix",
-    "DSA/Graph",
     "Untitled.canvas"
   ]
 }
