@@ -14,3 +14,34 @@ For example: `printf()` cannot be executed without interference of operating sys
 1) Create space for `a.out`
 2) Load `a.out` in main memory.
 
+### Process
+- Informally, program in execution
+	- This is informal because, after loading, it is not necessary that you will get chance to immediately run it. Some authors say if it runs at least one time then it is called process. 
+- A process contests for resources
+- Context of a process
+- Multiple processes at same time
+
+##### Context
+OS needs to keep track of everything about the process. It is done using a special data structure called struct.
+
+```c
+struct pcb{
+	pid_t pid; // Process identifier
+	long state; // state of the process
+	unsigned int time_slice; // scheduling information
+	struct task struct* parent; // this process's parent
+	struct list head children; // this process's children
+	...
+};
+```
+
+#### Process Control Block (PCB)
+It is the data structure which keeps track of this context information.
+
+It contains information about:
+- Program State
+- Program Counter
+- CPU Registers
+- Scheduling Information
+- Memory management
+- and so on...

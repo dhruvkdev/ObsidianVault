@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "97a777b9f8546975",
+        "id": "e78bf06f55a1b91a",
         "type": "tabs",
         "children": [
           {
-            "id": "3f3470782fee716f",
+            "id": "21faec0da878b187",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CP Problems/Good Pair Queries.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Good Pair Queries"
+              "title": "New tab"
             }
           }
         ]
@@ -183,7 +179,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "3f3470782fee716f",
+  "active": "21faec0da878b187",
   "lastOpenFiles": [
     "Operating System/Process Control Block.md",
     "CP Problems/Good Pair Queries.md",
