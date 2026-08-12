@@ -11,7 +11,6 @@ difficulty: Hard
 link: https://atcoder.jp/contests/abc469/tasks/abc469_e
 ---
 
-## 📝 Problem Statement
 Given a string $S$ of length $N$ consisting of `o` (wins) and `x` (losses), find the **maximum possible win rate** in a contiguous subsegment of games, subject to the constraint that the chosen subsegment must contain **at least $K$ wins**.
 
 **Constraints:**
@@ -19,31 +18,28 @@ Given a string $S$ of length $N$ consisting of `o` (wins) and `x` (losses), find
 
 ---
 
-## ⚠️ Pitfall: Why Finding the Shortest K-Win Segment Fails
-A very common initial intuition is to find the **shortest possible subsegment** that contains exactly $K$ wins. 
+### Why Finding the Shortest K-Win Segment Fails
+A very common initial intuition is to find the **shortest possible subsegment** that contains exactly $K$ wins (e.g., using a sliding window of exactly $K$ wins). 
 
 The logic seems sound at first: Win rate is calculated as $\frac{\text{wins}}{\text{length}}$. If we fix the numerator (wins = $K$), we should minimize the denominator (length) to maximize the fraction, right?
 
-**Wrong.** The problem states the segment must have *at least* $K$ wins, not *exactly* $K$ wins. By restricting ourselves to the shortest segment of $K$ wins, we ignore the possibility that extending the segment might allow us to absorb a highly concentrated streak of wins later on, which would drag our overall average up.
+**Wrong.** The problem states the segment must have *at least* $K$ wins. By restricting ourselves to the shortest segment of $K$ wins, we might cut off a dense cluster of wins just outside our window. A longer segment can sometimes dilute a loss better than a shorter one.
 
 ### Counterexample
-Let $K = 2$ and the string $S = $ `o x o o o`.
+Let $K = 3$ and the string , S  =   `o o x o o`.
 
-If we look for the shortest segment with at least 2 wins:
-*   The shortest valid segment is `o x o` (indices 0 to 2).
-*   **Length:** 3
-*   **Wins:** 2
-*   **Win Rate:** $2/3 \approx 66.6\%$
+If we look for the shortest valid segments (which will contain exactly 3 wins):
+*   `o o x o` (indices 0 to 3) $\rightarrow$ Length 4, Wins 3 $\rightarrow$ **Rate: 75%**
+*   `o x o o` (indices 1 to 4) $\rightarrow$ Length 4, Wins 3 $\rightarrow$ **Rate: 75%**
 
-But look what happens if we extend the segment to include the rest of the string:
-*   **Extend by 1:** `o x o o` $\rightarrow$ 3 wins / length 4 $\rightarrow$ **$75\%$**
-*   **Extend by 2:** `o x o o o` $\rightarrow$ 4 wins / length 5 $\rightarrow$ **$80\%$**
+But look what happens if we extend the segment to include the whole string:
+*   `o o x o o` (indices 0 to 4) $\rightarrow$ Length 5, Wins 4 $\rightarrow$ **Rate: 80%**
 
-By expanding our window past the minimum required $K$ wins, we absorbed a pure streak of `o`s. The density of wins *outside* our initial small window was higher than the density *inside* it, so adding them improved the overall average. This is why we must evaluate all valid segments, which binary search on the answer handles elegantly.
+The larger segment has 4 wins and only 1 loss, yielding a higher density than the smaller 3-win segments. This is why we cannot simply check windows of exactly $K$ wins, and why the Binary Search on Answer approach is necessary to evaluate all valid subsegments efficiently.
 
 ---
 
-## 💡 Key Insight & Mathematical Transformation
+### Mathematical Transformation
 The beauty of this problem lies in transforming a difficult fractional maximization problem into a linear inequality that can be checked linearly.
 
 Instead of directly finding the maximum win rate, we use **Binary Search on the Answer**. We guess a win rate $x$ and check if it's possible to achieve a win rate of $\ge x$ in a valid subsegment.
@@ -64,7 +60,7 @@ $$ pf[r] - x \cdot r \ge pf[l] - x \cdot l $$
 
 ---
 
-## ⚙️ Algorithmic Approach
+## Algorithmic Approach
 1. **Binary Search:** Set bounds for the win rate: `low = 0.0`, `high = 1.0`. Iterate for a fixed number of steps (e.g., 60 iterations) for high precision.
 2. **Predicate Function `sol(x)`:** 
    - Iterate a right pointer $r$ from 1 to $N$.
@@ -76,7 +72,7 @@ $$ pf[r] - x \cdot r \ge pf[l] - x \cdot l $$
 
 ---
 
-## 💻 C++ Implementation
+## C++ Implementation
 
 ```cpp
 #include <bits/stdc++.h>
@@ -142,3 +138,4 @@ int32_t main() {
     solve();
     return 0;
 }
+```
