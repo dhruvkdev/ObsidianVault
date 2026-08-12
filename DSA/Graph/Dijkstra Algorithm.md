@@ -1,4 +1,4 @@
-## Core Idea
++-## Core Idea
 
 Find the **shortest distance from a single source** in a graph with **non-negative edge weights**.
 
