@@ -27,3 +27,66 @@ SQL queries are written in a top-down manner, SQL is a declarative language. Thi
 5. **HAVING** (filter groups after aggregation)
 6. **SELECT** (final projection)
 7. **ORDER BY** (final sort)
+
+ #### 2. MIN & Max
+ 
+`MIN()` returns the smallest value in a column. `MAX()` returns the greatest value in a column.
+Ex: Minimum and maximum experience per project
+```mysql
+SELECT project,
+       MIN(years_experience) AS min_experience,
+       MAX(years_experience) AS max_experience
+FROM employees
+GROUP BY project;
+```
+
+#### 3. SUM & AVG
+
+`SUM()` returns the total of all numeric values in a column. `AVG()` computes the average (mean) of a numeric column.
+Ex: Total hours logged & average experience per project
+```mysql
+SELECT project,
+       SUM(hours_logged) AS total_hours,
+       AVG(years_experience) AS avg_experience
+FROM employees
+GROUP BY project;
+```
+
+#### 4. HAVING
+
+HAVING filters groups after aggregation, similar to how WHERE filters individual rows before aggregation. You use HAVING when your condition depends on an aggregated value.
+
+Ex: Projects with total hours greater than 300
+```mysql
+SELECT project,
+       SUM(hours_logged) AS total_hours
+FROM employees
+GROUP BY project
+HAVING SUM(hours_logged) > 300;
+```
+This query first groups rows by project and calculates their total logged hours. Then, HAVING filters out only the groups where total hours logged > 300
+
+1. WHERE filters rows before grouping
+2. HAVING filters aggregated results after grouping
+
+#### COUNT() in SQL
+**Scenario 1: COUNT(*)**
+
+When you use COUNT(*), SQL counts every row, regardless of NULL values.
+```mysql
+SELECT COUNT(*) AS total_registrations
+FROM registrations;
+```
+Every row is counted, even if `user_name`, email, or referrer is `NULL`.
+
+**Scenario 2: COUNT(column)**
+
+Counting a specific column behaves differently.
+```mysql
+SELECT COUNT(email) AS emails_provided
+FROM registrations;
+```
+
+Here, query counts only rows where email is NOT NULL.
+
+COUNT(column) skips NULL values, this helps measure how many users actually provided a value
