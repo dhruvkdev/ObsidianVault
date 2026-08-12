@@ -4,24 +4,53 @@
     "type": "split",
     "children": [
       {
-        "id": "24f4cafaa65bd032",
+        "id": "97a777b9f8546975",
         "type": "tabs",
         "children": [
           {
-            "id": "b00b77ed1ada0d05",
+            "id": "70d5e08b79a35e4b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Development/Personal Website.md",
+                "file": "Operating System/Introduction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Personal Website"
+              "title": "Introduction"
+            }
+          },
+          {
+            "id": "3f3470782fee716f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Graph/Dijkstra Algorithm.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dijkstra Algorithm"
+            }
+          },
+          {
+            "id": "463b6e456037284b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SQL/Query fundamentals.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Query fundamentals"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -183,20 +212,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "b00b77ed1ada0d05",
+  "active": "463b6e456037284b",
   "lastOpenFiles": [
+    "SQL/Introduction.md",
+    "SQL/Database and Table Basics.md",
+    "MLAI/Linear Regression.md",
+    "MLAI/Feature Scaling.md",
+    "MLAI/Feature Engineering.md",
+    "MLAI/Checking for convergence in Gradient Descent.md",
+    "MLAI/Numpy/Random Values and Arrays.md",
+    "Operating System/Introduction.md",
+    "CP Problems/Good Pair Queries.md",
+    "DSA/Graph/Detection of Cycle in DAG.md",
+    "DSA/Graph/Bipartite Graph.md",
+    "Untitled.md",
+    "DSA/Graph/Dijkstra Algorithm.md",
+    "Random.md",
+    "Pasted image 20260811131112.png",
+    "Pasted image 20260811123813.png",
+    "Operating System/Syllabus.md",
+    "Pasted image 20260811122028.png",
+    "Operating System",
+    "SQL/Query fundamentals.md",
+    "Development/Personal Website.md",
     "Development/AIM.md",
     "Development/Code Editor in Rust.md",
     "Development/Go.md",
     "MLAI/Intro.md",
-    "Development/Personal Website.md",
     "Development/Rust.md",
     "Development",
     "2026-08-09.md",
-    "MLAI/Feature Engineering.md",
-    "MLAI/Checking for convergence in Gradient Descent.md",
     "Pasted image 20260808182243.png",
-    "MLAI/Feature Scaling.md",
     "Pasted image 20260808181212.png",
     "Pasted image 20260808181140.png",
     "MLAI/Regression Model/Multiple Linear Regression Implementation.md",
@@ -204,34 +250,17 @@
     "Pasted image 20260808174242.png",
     "Pasted image 20260808012812.png",
     "Pasted image 20260808012430.png",
-    "MLAI/Linear Regression.md",
     "MLAI/Regression Model/Linear Regression.md",
-    "MLAI/Regression Model/Gradient Descent.md",
-    "MLAI/Numpy/Random Values and Arrays.md",
     "Pasted image 20260806042143.png",
-    "DSA/Important Problems/Shortest Path in DAG.md",
-    "DSA/Important Problems/Jump Game IV.md",
-    "DSA/Important Problems/Insert Interval.md",
-    "DSA/Important Problems/Find lexicographically smallest string on cyclic shifts..md",
-    "DSA/Important Problems/Coin change II.md",
-    "DSA/Important Problems/Cherry Pickup II.md",
-    "DSA/Important Problems/Alien Dictionary.md",
-    "DSA/Important Problems/Number of ZigZag Arrays I.md",
-    "Graph Interview/Check for Contradictions in Equations.md",
-    "DSA/Graph/Detection of Cycle in DAG.md",
     "Graph Interview",
-    "Pasted image 20260730113828.png",
     "SQL",
     "Untitled",
-    "Pasted image 20260722224212.png",
-    "Pasted image 20260722222357.png",
     "MLAI/Regression Model",
     "Electronics",
     "CP Problems",
     "Untitled 1.canvas",
     "Hardest Bug Fix",
     "DSA/Graph",
-    "CP Techniques",
     "Untitled.canvas"
   ]
 }
