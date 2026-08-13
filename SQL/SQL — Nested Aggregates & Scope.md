@@ -3,6 +3,7 @@ tags:
   - sql
   - aggregate_fnctions
 link: https://takeuforward.org/plus/sql-data-engineering-foundations/aggregation-and-analysis/highest-order-placing-customer?subject=sql-data-engineering-foundations
+topics: "[[Aggregation and Analysis]]"
 ---
 
 

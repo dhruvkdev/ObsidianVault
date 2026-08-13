@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SQL/SQL — Nested Aggregates & Scope.md",
+                "file": "SQL/Functions (Math and Conditionals).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SQL — Nested Aggregates & Scope"
+              "title": "Functions (Math and Conditionals)"
             }
           }
         ]
@@ -96,17 +96,17 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Deployment/Cloud Run.md",
+                "file": "SQL/Functions (Math and Conditionals).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
-                "backlinkCollapsed": false,
+                "backlinkCollapsed": true,
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Cloud Run"
+              "title": "Backlinks"
             }
           },
           {
@@ -185,9 +185,11 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "SQL/SQL — Nested Aggregates & Scope.md",
+    "SQL/Functions (Math and Conditionals).md",
+    "SQL/Aggregation and Analysis.md",
     "Pasted image 20260813104613.png",
     "CP Problems/Maximum Win Rate with Minimum K Wins.md",
-    "SQL/SQL — Nested Aggregates & Scope.md",
     "CP Problems/Good Pair Queries.md",
     "CP Problems/C. 0mar and Alternating Sums.md",
     "Untitled.md",
@@ -204,7 +206,6 @@
     "Rust",
     "MLAI/Linear Regression.md",
     "Operating System/Introduction.md",
-    "SQL/Aggregation and Analysis.md",
     "SQL/Database and Table Basics.md",
     "SQL/Introduction.md",
     "SQL/Query fundamentals.md",
@@ -224,7 +225,6 @@
     "Pasted image 20260808174242.png",
     "Pasted image 20260808012812.png",
     "Pasted image 20260808012430.png",
-    "Pasted image 20260806042143.png",
     "Graph Interview",
     "SQL",
     "Untitled",
