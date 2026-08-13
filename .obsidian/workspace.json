@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Maximum Win Rate with Minimum K Wins.md",
+                "file": "SQL/SQL — Nested Aggregates & Scope.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Maximum Win Rate with Minimum K Wins"
+              "title": "SQL — Nested Aggregates & Scope"
             }
           }
         ]
@@ -185,12 +185,14 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "Pasted image 20260813104613.png",
+    "CP Problems/Maximum Win Rate with Minimum K Wins.md",
+    "SQL/SQL — Nested Aggregates & Scope.md",
     "CP Problems/Good Pair Queries.md",
     "CP Problems/C. 0mar and Alternating Sums.md",
     "Untitled.md",
     "Untitled 1.canvas",
     "www.wikipedia.com.md",
-    "CP Problems/Maximum Win Rate with Minimum K Wins.md",
     "www.wikipidea.com.md",
     "Untitled 2.md",
     "Untitled 1.md",
@@ -211,8 +213,6 @@
     "MLAI/Feature Engineering.md",
     "MLAI/Checking for convergence in Gradient Descent.md",
     "MLAI/Numpy/Random Values and Arrays.md",
-    "DSA/Graph/Detection of Cycle in DAG.md",
-    "Random.md",
     "Pasted image 20260811131112.png",
     "Pasted image 20260811123813.png",
     "Pasted image 20260811122028.png",
