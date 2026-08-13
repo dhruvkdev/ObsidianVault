@@ -132,3 +132,22 @@ FROM coalesce_demo;
 
 **Scenario 3:**  
 COALESCE with NULLIF and TRIM
+```mysql
+SELECT id, 
+       COALESCE(NULLIF(TRIM(primary_email),''), work_email, personal_email) AS contact_email
+FROM coalesce_demo;
+```
+1. TRIM(primary_email) removes any leading/trailing spaces.
+2. NULLIF(..., '') converts empty strings to NULL, so COALESCE can skip them.
+3. This ensures id = 5 correctly ignores the empty primary_email and uses personal_email.
+4. If all emails are NULL (like id = 4), the result is NULL.
+
+#### IS NULL vs. IS NOT NULL vs. IFNULL() vs. COALESCE()
+
+|Concept|Definition|Used in|MySQL Syntax|PostgreSQL Syntax|
+|---|---|---|---|---|
+|**IS NULL**|Checks whether a column value is actually NULL (missing)|WHERE (to filter rows)|col IS NULL|col IS NULL|
+|**IS NOT NULL**|Checks whether a column value is present (not NULL)|WHERE (to filter rows)|col IS NOT NULL|col IS NOT NULL|
+|**IFNULL()**|Replaces NULL with a given value (does not filter rows)|SELECT (to clean output)|IFNULL(col, value)|✖ Not available|
+|**COALESCE()**|PostgreSQL equivalent of IFNULL (returns first non-NULL)|SELECT (to clean output)|COALESCE(col, value)|COALESCE(col, value)|
+|**Common mistake**|= NULL does not work because NULL is not a normal value|-|✖ col = NULL|✖ col = NULL|
