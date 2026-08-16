@@ -45,3 +45,14 @@ It contains information about:
 - Scheduling Information
 - Memory management
 - and so on...
+
+### Creating a new process: fork() system call
+Creates the exact same replica of the calling process.
+![[Pasted image 20260816165610.png]]
+
+After executing the fork(), we now have two processes in the main memory. Which one is going to run first depends on the scheduling.
+
+##### fork()
+1) Creates the exact same copy.
+2) Parent and the Child both will start executing after the line which had the line fork().
+3) fork() will return some integers to both processes.
