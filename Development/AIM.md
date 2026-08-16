@@ -1,5 +1,5 @@
 - [ ] Make a [[Personal Website]] 
 - [ ] Learn [[Rust]] Basics
-- [ ] Learn [[Intro]] Machine Learning
+- [ ] Learn [[MLAI/Intro]] Machine Learning
 - [ ] Learn [[Go]]
 - [ ] Make [[Code Editor in Rust]] with basic code-completions with local LLM. 

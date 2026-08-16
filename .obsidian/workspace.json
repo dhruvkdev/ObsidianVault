@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Techniques/Adjacent Swaps & Inversions.md",
+                "file": "MLAI/Classification Model/Logistic Regression.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Adjacent Swaps & Inversions"
+              "title": "Logistic Regression"
             }
           }
         ]
@@ -185,8 +185,13 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
-    "SQL/Functions (Math and Conditionals).md",
+    "Pasted image 20260816160127.png",
+    "MLAI/Classification Model/Intro.md",
+    "MLAI/Classification Model/Logistic Regression.md",
+    "Pasted image 20260816155504.png",
     "CP Techniques/Adjacent Swaps & Inversions.md",
+    "MLAI/Classification Model",
+    "SQL/Functions (Math and Conditionals).md",
     "SQL/SQL — Nested Aggregates & Scope.md",
     "SQL/Aggregation and Analysis.md",
     "Pasted image 20260813104613.png",
@@ -211,9 +216,6 @@
     "SQL/Introduction.md",
     "SQL/Query fundamentals.md",
     "DSA/Graph/Dijkstra Algorithm.md",
-    "MLAI/Feature Scaling.md",
-    "MLAI/Feature Engineering.md",
-    "MLAI/Checking for convergence in Gradient Descent.md",
     "Pasted image 20260811131112.png",
     "Pasted image 20260811123813.png",
     "Pasted image 20260811122028.png",
@@ -224,14 +226,12 @@
     "Pasted image 20260808181140.png",
     "Pasted image 20260808174242.png",
     "Pasted image 20260808012812.png",
-    "Pasted image 20260808012430.png",
     "Graph Interview",
     "SQL",
     "Untitled",
     "MLAI/Regression Model",
     "Electronics",
     "CP Problems",
-    "Hardest Bug Fix",
     "Untitled.canvas"
   ]
 }
