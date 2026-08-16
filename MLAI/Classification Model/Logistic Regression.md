@@ -77,3 +77,7 @@ $$
 \Rightarrow \hat{y}=0  
 $$
 
+![[Pasted image 20260816162705.png]]
+
+![[Pasted image 20260816162835.png]]
+
