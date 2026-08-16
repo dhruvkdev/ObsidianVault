@@ -67,3 +67,24 @@ The address of any local or global variable is also copied exactly, meaning both
 *fork() returns 0 to child and non-zero (process id) to parent.*
 ![[Pasted image 20260816173000.png]]
 
+```cpp
+int main(){
+	printf("GATE\n");
+	int pid = fork();
+	if(pid == 0){
+		printf("GATEOverflow\n");
+	}else{
+		printf("Go Classes\n");
+	}
+	printf("IISc\n");
+}
+```
+In this program, 
+`GATE` is going to get printed 1 time.
+`GATEOverflow` will be printed 1 time.
+`Go Classes` will be printed 1 time.
+`IISc` will be printed 2  times.
+
+Because, when the process is created with fork, it will be executed after the fork() calling line. (Execution line also gets copied)
+
+Let us say
