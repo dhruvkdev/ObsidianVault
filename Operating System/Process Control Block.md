@@ -87,4 +87,11 @@ In this program,
 
 Because, when the process is created with fork, it will be executed after the fork() calling line. (Execution line also gets copied)
 
-Let us say
+Let us say, that a = 50 in the beginning, and we run this code.
+![[Pasted image 20260816174804.png]]
+
+So, you might think that since the logical addresses are same so which process is executed first makes the effect for the change in value of a. If child is executed first a changes like (50 -> 55 -> 50), if parent is executed first a changes like (50 -> 45 -> 50).
+But, even though both the process have the same logical address for the variable `a`, the physical address still differs, and hence, the order of execution does not matter at all. The parent will always print 45, and the child will always print 55.
+
+**In fork(), one execution does not impact the other execution.**
+
