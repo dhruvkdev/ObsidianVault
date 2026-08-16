@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MLAI/Classification Model/Logistic Regression.md",
+                "file": "Operating System/Process Control Block.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Logistic Regression"
+              "title": "Process Control Block"
             }
           }
         ]
@@ -185,13 +185,13 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "MLAI/Classification Model/Logistic Regression.md",
     "Pasted image 20260816162835.png",
     "Pasted image 20260816162705.png",
     "Pasted image 20260816161210.png",
     "Pasted image 20260816160256.png",
     "Pasted image 20260816160127.png",
     "MLAI/Classification Model/Intro.md",
-    "MLAI/Classification Model/Logistic Regression.md",
     "Pasted image 20260816155504.png",
     "CP Techniques/Adjacent Swaps & Inversions.md",
     "MLAI/Classification Model",
@@ -225,7 +225,6 @@
     "Pasted image 20260811122028.png",
     "Operating System",
     "Development",
-    "Pasted image 20260808182243.png",
     "Graph Interview",
     "SQL",
     "Untitled",
