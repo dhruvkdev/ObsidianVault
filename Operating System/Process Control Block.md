@@ -56,3 +56,11 @@ After executing the fork(), we now have two processes in the main memory. Which 
 1) Creates the exact same copy.
 2) Parent and the Child both will start executing after the line which had the line fork().
 3) fork() will return some integers to both processes.
+
+![[Pasted image 20260816170612.png]]
+
+Whenever we print the address of any variable, we always print the logical address of that variable.
+
+The address of any local or global variable is also copied exactly, meaning both the function if is changing the value of that variable, they are going to change that variable, no deep copy is created.
+![[Pasted image 20260816171416.png]]
+
