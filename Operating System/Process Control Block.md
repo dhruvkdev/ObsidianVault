@@ -95,3 +95,12 @@ But, even though both the process have the same logical address for the variable
 
 **In fork(), one execution does not impact the other execution.**
 
+>[!summary]
+>fork() creates exact same copies so the logical address is same, but physically they (both process) are  completely different and independent.
+
+![[Pasted image 20260816180623.png]]
+
+![[Pasted image 20260816180815.png]]
+
+![[Pasted image 20260816181348.png]]![[Pasted image 20260816181505.png]]
+
