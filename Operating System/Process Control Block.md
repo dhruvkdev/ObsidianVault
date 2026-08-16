@@ -64,3 +64,6 @@ Whenever we print the address of any variable, we always print the logical addre
 The address of any local or global variable is also copied exactly, meaning both the function if is changing the value of that variable, they are going to change that variable, no deep copy is created.
 ![[Pasted image 20260816171416.png]]
 
+*fork() returns 0 to child and non-zero (process id) to parent.*
+![[Pasted image 20260816173000.png]]
+
