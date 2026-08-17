@@ -82,4 +82,22 @@ $$
 ![[Pasted image 20260816162835.png]]
 
 ## Cost Function
-We cannot use the same cost function as in [[MLAI/Regression Model/Linear Regression|Linear Regression]] because 
+We cannot use the same cost function as in [[MLAI/Regression Model/Linear Regression|Linear Regression]] because then the cost function would turn out to be non-convex.
+![[Pasted image 20260817191804.png]]
+
+Let's call this internal of the Cost function to be equal to Loss Function.
+$$L = \frac{1}{2} \cdot (f_{\vec{w}, b} (\vec{x})^i - y^i)^2$$
+$$=> J = \frac{1}{m} \cdot \sum L$$
+
+By changing the definition of the Loss Function to:
+![[Pasted image 20260817192351.png]]
+
+![[Pasted image 20260817192451.png]]
+
+![[Pasted image 20260817192641.png]]
+
+![[Pasted image 20260817193519.png]]
+
+
+![[Pasted image 20260817193915.png]]
+
