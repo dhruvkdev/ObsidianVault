@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Operating System/Process Control Block.md",
+                "file": "CP Problems/Whiplash.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Process Control Block"
+              "title": "Whiplash"
             }
           }
         ]
@@ -185,6 +185,12 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "SQL/Problems/Call Count Between Pairs.md",
+    "CP Problems/Whiplash.md",
+    "SQL/Functions (Math and Conditionals).md",
+    "SQL/Aggregation and Analysis.md",
+    "SQL/Problems",
+    "Operating System/Process Control Block.md",
     "Pasted image 20260816181505.png",
     "Pasted image 20260816181348.png",
     "Pasted image 20260816180815.png",
@@ -196,13 +202,10 @@
     "Pasted image 20260816165610.png",
     "MLAI/Classification Model/Logistic Regression.md",
     "Pasted image 20260816162835.png",
-    "Pasted image 20260816162705.png",
     "MLAI/Classification Model/Intro.md",
     "CP Techniques/Adjacent Swaps & Inversions.md",
     "MLAI/Classification Model",
-    "SQL/Functions (Math and Conditionals).md",
     "SQL/SQL — Nested Aggregates & Scope.md",
-    "SQL/Aggregation and Analysis.md",
     "CP Problems/Maximum Win Rate with Minimum K Wins.md",
     "CP Problems/Good Pair Queries.md",
     "CP Problems/C. 0mar and Alternating Sums.md",
@@ -215,7 +218,6 @@
     "Untitled54.md",
     "DSA/Graph/Bipartite Graph.md",
     "CP Techniques/Sum of all unique k pair-sum..md",
-    "Operating System/Process Control Block.md",
     "Rust/Introduction.md",
     "Rust",
     "MLAI/Linear Regression.md",
@@ -223,7 +225,6 @@
     "SQL/Database and Table Basics.md",
     "SQL/Introduction.md",
     "SQL/Query fundamentals.md",
-    "DSA/Graph/Dijkstra Algorithm.md",
     "Operating System",
     "Development",
     "Graph Interview",
@@ -231,7 +232,6 @@
     "Untitled",
     "MLAI/Regression Model",
     "Electronics",
-    "CP Problems",
     "Untitled.canvas"
   ]
 }
