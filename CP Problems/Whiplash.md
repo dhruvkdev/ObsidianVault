@@ -4,73 +4,7 @@ tags:
   - greedy
 problem link: https://codeforces.com/contest/2254/problem/F
 ---
-Yousef has given you an **even** integer `n` and two arrays `a` and `b`, both consisting of `n` non-negative integers.
-
-### Operation
-
-You can perform the following operation on array `a` any number of times, possibly zero:
-
-1. Choose an index `i` (`1 ≤ i ≤ n`).
-    
-2. For every `j` such that `1 ≤ j ≤ n` and `j ≠ i`, replace:
-    
-    `a[j] = a[j] ⊕ a[i]`
-    
-    where `⊕` denotes the **bitwise XOR** operation.
-    
-3. The element `a[i]` remains unchanged.
-    
-
-### Task
-
-Determine whether it is possible to transform array `a` into array `b` using a finite number of operations.
-
-### Input
-
-The first line contains an integer `t` (`1 ≤ t ≤ 10⁴`) — the number of test cases.
-
-The description of the test cases follows.
-
-For each test case:
-
-#### First line
-
-An **even** integer `n` (`2 ≤ n ≤ 2 × 10⁵`) — the length of the arrays.
-
-#### Second line
-
-`n` integers:
-
-`a₁, a₂, …, aₙ`
-
-where:
-
-`0 ≤ aᵢ < 2³⁰`
-
-##### Third line
-
-`n` integers:
-
-`b₁, b₂, …, bₙ`
-
-where:
-
-`0 ≤ bᵢ < 2³⁰`
-
-It is guaranteed that the sum of `n` over all test cases does not exceed `2 × 10⁵`.
-
-#### Output
-
-For each test case, output:
-
-- `YES` if array `a` can be transformed into array `b` using a finite number of operations.
-    
-- `NO` otherwise.
-    
-
-The answer can be printed in any case. For example, `yEs`, `yes`, `Yes`, and `YES` are all accepted.
-
-
+![[Pasted image 20260817125003.png]]
 ## Observation
 When we are given any array $$a_1, a_2, a_3, a_4$$
 If we choose index 2 and perform the operation, then we get $$(a_1 \oplus a_2), a_2, (a_3 \oplus a_2), (a_4 \oplus a_2)$$
@@ -402,55 +336,45 @@ This proves both directions.
 # 8. Algorithm
 
 ```cpp
-// Compute XOR sums
-int Sa = 0, Sb = 0;
-
-for (int v : a) Sa ^= v;
-for (int v : b) Sb ^= v;
-
-// Case 1: already equal as multisets
-vector<int> sorted_a = a;
-vector<int> sorted_b = b;
-
-sort(sorted_a.begin(), sorted_a.end());
-sort(sorted_b.begin(), sorted_b.end());
-
-if (sorted_a == sorted_b) {
-    cout << "YES\n";
-    continue;
-}
-
-// Required effective operation value
-int x = Sa ^ Sb;
-
-// x must exist in original a
-bool found = false;
-
-for (int v : a) {
-    if (v == x) {
-        found = true;
-        break;
+void solve() {
+    int n;
+    cin>>n;
+    vector<int> a(n), b(n);
+    int sa = 0, sb = 0;
+    unordered_map<int, int>mp;
+    for(int i=0; i<n; i++){
+        cin>>a[i];
+        sa ^= a[i];
+        mp[a[i]] = i;
+    }
+    for(int i=0; i<n; i++){
+        cin>>b[i];
+        sb ^= b[i];
+    }
+    auto is = [&](){
+        vector<int>tmp1 = a;
+        vector<int>tmp2 = b;
+        sort(all(tmp1));
+        sort(all(tmp2));
+        return tmp1 == tmp2;
+    };
+    if(is()){
+        cout<<"YES\n";
+    }else{
+        int num = sa^sb;
+        if(mp.find(num) == mp.end()){
+            cout<<"NO\n";
+        }else{
+            for(int i=0; i<n; i++){
+                if(i == mp[num])continue;
+                a[i] ^= num;
+            }
+            if(is()){
+                cout<<"YES\n";
+            }else cout<<"NO\n";
+        }
     }
 }
-
-if (!found) {
-    cout << "NO\n";
-    continue;
-}
-
-// Perform operation using x
-vector<int> result = a;
-
-for (int i = 0; i < n; i++) {
-    if (result[i] != x) {
-        result[i] ^= x;
-    }
-}
-
-// Compare multisets
-sort(result.begin(), result.end());
-
-cout << (result == sorted_b ? "YES\n" : "NO\n");
 ```
 
 > [!note]  
@@ -459,34 +383,7 @@ cout << (result == sorted_b ? "YES\n" : "NO\n");
 
 ---
 
-# 9. Complexity
-
-For each test case:
-
-|Operation|Complexity|
-|---|--:|
-|XOR sums|`O(n)`|
-|Find `x`|`O(n)`|
-|Simulate operation|`O(n)`|
-|Sort|`O(n log n)`|
-
-Overall:
-
-```text
-O(n log n)
-```
-
-With:
-
-```text
-Σn ≤ 2 × 10^5
-```
-
-this is easily fast enough.
-
----
-
-# 10. Mental Model
+# 9. Mental Model
 
 > [!tip] Remember this  
 > For **even `n`**, operations are essentially:
