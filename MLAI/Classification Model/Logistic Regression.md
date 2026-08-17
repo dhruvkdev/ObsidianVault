@@ -101,3 +101,9 @@ By changing the definition of the Loss Function to:
 
 ![[Pasted image 20260817193915.png]]
 
+### Gradient Descent
+![[Pasted image 20260817195920.png]]
+
+![[Pasted image 20260817200025.png]]
+
+Also the feature scaling can be used here in the logistic regression as well.
