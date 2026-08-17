@@ -81,3 +81,5 @@ $$
 
 ![[Pasted image 20260816162835.png]]
 
+## Cost Function
+We cannot use the same cost function as in [[MLAI/Regression Model/Linear Regression|Linear Regression]] because 

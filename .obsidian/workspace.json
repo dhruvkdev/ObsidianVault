@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Whiplash.md",
+                "file": "MLAI/Classification Model/Logistic Regression.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Whiplash"
+              "title": "Logistic Regression"
             }
           }
         ]
@@ -185,9 +185,9 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "CP Problems/Whiplash.md",
     "Pasted image 20260817125003.png",
     "SQL/Problems/Call Count Between Pairs.md",
-    "CP Problems/Whiplash.md",
     "SQL/Functions (Math and Conditionals).md",
     "SQL/Aggregation and Analysis.md",
     "SQL/Problems",
@@ -202,7 +202,6 @@
     "Pasted image 20260816170612.png",
     "Pasted image 20260816165610.png",
     "MLAI/Classification Model/Logistic Regression.md",
-    "Pasted image 20260816162835.png",
     "MLAI/Classification Model/Intro.md",
     "CP Techniques/Adjacent Swaps & Inversions.md",
     "MLAI/Classification Model",
