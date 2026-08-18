@@ -31,4 +31,29 @@ int main(){
 }
 ```
 
-Ans) 
+#### Count
+
+```text
+Start              → 1
+1st fork()         → 2
+2nd fork()         → 4
+3rd fork()         → 8
+
+if (pid == 0):
+  Only 4 children → fork() → +4
+                     Total → 12
+
+Final fork()       → 24
+```
+
+#### Answer
+
+**Total processes = 24**
+
+**New child processes = 23**
+
+> `2^5 = 32` is **not** correct because the `fork()` inside `if (pid == 0)` is executed by only half of the processes.
+
+
+Q) ![[Pasted image 20260818111526.png]]
+

@@ -104,5 +104,8 @@ But, even though both the process have the same logical address for the variable
 
 >[!summary]
 >After *n* fork calls, we will have $2^n$ total processes.
+>Out of these, $2^{n-1}$ processes are parent processes and $2^{n-1}$ are child processes.
+
+
 
 
