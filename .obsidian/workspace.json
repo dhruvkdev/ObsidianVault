@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SQL/Conditionals in SQL.md",
+                "file": "Operating System/Process Control Block.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Conditionals in SQL"
+              "title": "Process Control Block"
             }
           }
         ]
@@ -185,8 +185,8 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
-    "MLAI/Classification Model/Logistic Regression.md",
     "SQL/Conditionals in SQL.md",
+    "MLAI/Classification Model/Logistic Regression.md",
     "Pasted image 20260817200025.png",
     "Pasted image 20260817195920.png",
     "Pasted image 20260817193915.png",
