@@ -57,3 +57,6 @@ Final fork()       → 24
 
 Q) ![[Pasted image 20260818111526.png]]
 
+Sol.)
+![[Pasted image 20260818111754.png]]
+
