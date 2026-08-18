@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Operating System/Process Control Block.md",
+                "file": "Operating System/Fork Problems.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Process Control Block"
+              "title": "Fork Problems"
             }
           }
         ]
@@ -185,6 +185,9 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "Operating System/Process Control Block.md",
+    "Operating System/Fork Problems.md",
+    "Pasted image 20260818104851.png",
     "SQL/Conditionals in SQL.md",
     "MLAI/Classification Model/Logistic Regression.md",
     "Pasted image 20260817200025.png",
@@ -201,8 +204,6 @@
     "SQL/Functions (Math and Conditionals).md",
     "SQL/Aggregation and Analysis.md",
     "SQL/Problems",
-    "Operating System/Process Control Block.md",
-    "Pasted image 20260816181505.png",
     "MLAI/Classification Model/Intro.md",
     "CP Techniques/Adjacent Swaps & Inversions.md",
     "MLAI/Classification Model",
@@ -224,7 +225,6 @@
     "MLAI/Linear Regression.md",
     "Operating System/Introduction.md",
     "SQL/Database and Table Basics.md",
-    "SQL/Introduction.md",
     "Operating System",
     "Development",
     "Graph Interview",
