@@ -16,3 +16,5 @@
 >If $\lambda$ is very small (near 0) the model would overfit, and if the $\lambda$ is very large, the model would underfit.
 
 ![[Pasted image 20260821194337.png]]
+
+![[Pasted image 20260821194825.png]]![[Pasted image 20260821194916.png]]

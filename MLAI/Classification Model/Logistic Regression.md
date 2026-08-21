@@ -107,3 +107,5 @@ By changing the definition of the Loss Function to:
 ![[Pasted image 20260817200025.png]]
 
 Also the feature scaling can be used here in the logistic regression as well.
+
+![[Pasted image 20260821194825.png]]![[Pasted image 20260821194916.png]]

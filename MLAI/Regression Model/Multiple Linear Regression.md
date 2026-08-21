@@ -64,3 +64,5 @@ where:
 
 > **Key idea:**  
 > With multiple features, $\mathbf{w}$ and $\mathbf{x}$ are vectors rather than single numbers. The model computes their dot product and then adds the bias $b$.
+
+![[Pasted image 20260821194337.png]]

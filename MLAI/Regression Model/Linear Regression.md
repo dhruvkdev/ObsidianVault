@@ -51,3 +51,4 @@ Where:
 
 The cost function curve with $w$ and $b$ as variables:
 ![[Pasted image 20260722013143.png]]
+
