@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Operating System/Fork Problems.md",
+                "file": "MLAI/Overfitting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fork Problems"
+              "title": "Overfitting"
             }
           }
         ]
@@ -185,10 +185,12 @@
   },
   "active": "21faec0da878b187",
   "lastOpenFiles": [
+    "Pasted image 20260821191552.png",
+    "Operating System/Fork Problems.md",
+    "MLAI/Overfitting.md",
     "Pasted image 20260818111754.png",
     "Pasted image 20260818111526.png",
     "Operating System/Process Control Block.md",
-    "Operating System/Fork Problems.md",
     "Pasted image 20260818104851.png",
     "SQL/Conditionals in SQL.md",
     "MLAI/Classification Model/Logistic Regression.md",
@@ -199,7 +201,6 @@
     "Pasted image 20260817192641.png",
     "Pasted image 20260817192451.png",
     "Pasted image 20260817192351.png",
-    "Pasted image 20260817191804.png",
     "CP Problems/Whiplash.md",
     "SQL/Problems/Call Count Between Pairs.md",
     "SQL/Functions (Math and Conditionals).md",
@@ -224,7 +225,6 @@
     "Rust/Introduction.md",
     "Rust",
     "MLAI/Linear Regression.md",
-    "Operating System/Introduction.md",
     "Operating System",
     "Development",
     "Graph Interview",
