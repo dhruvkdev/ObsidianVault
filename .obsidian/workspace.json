@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SQL/Problems/Call Count Between Pairs.md",
+                "file": "CP Problems/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Call Count Between Pairs"
+              "title": "Untitled"
             }
           }
         ]
@@ -185,6 +185,8 @@
   },
   "active": "e470a6ae2201f2f2",
   "lastOpenFiles": [
+    "SQL/Problems/Call Count Between Pairs.md",
+    "CP Problems/Untitled.md",
     "SQL/Functions (Math and Conditionals).md",
     "SQL/Database and Table Basics.md",
     "SQL/Conditionals in SQL.md",
@@ -211,7 +213,6 @@
     "Operating System/Fork Problems.md",
     "Operating System/Process Control Block.md",
     "CP Problems/Whiplash.md",
-    "SQL/Problems/Call Count Between Pairs.md",
     "SQL/Problems",
     "MLAI/Classification Model/Intro.md",
     "CP Techniques/Adjacent Swaps & Inversions.md",
@@ -224,7 +225,6 @@
     "Untitled 1.canvas",
     "www.wikipedia.com.md",
     "www.wikipidea.com.md",
-    "Untitled 2.md",
     "Rust",
     "Operating System",
     "Development",
