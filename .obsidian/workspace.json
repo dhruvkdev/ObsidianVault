@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MLAI/Neural Network/Untitled.md",
+                "file": "MLAI/Neural Network/Intro.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Intro"
             }
           }
         ]
@@ -185,7 +185,9 @@
   },
   "active": "1574d04cfacc3316",
   "lastOpenFiles": [
-    "MLAI/Neural Network/Untitled.md",
+    "Pasted image 20260826191108.png",
+    "Pasted image 20260826190832.png",
+    "MLAI/Neural Network/Intro.md",
     "MLAI/Neural Network",
     "CP Problems/A Ribbon for Tomorrow.md",
     "SQL/Problems/Call Count Between Pairs.md",
@@ -211,7 +213,6 @@
     "Pasted image 20260821193712.png",
     "Pasted image 20260821193648.png",
     "Pasted image 20260821192317.png",
-    "Pasted image 20260821192203.png",
     "Operating System/Fork Problems.md",
     "Operating System/Process Control Block.md",
     "CP Problems/Whiplash.md",
@@ -225,7 +226,6 @@
     "CP Problems/C. 0mar and Alternating Sums.md",
     "Untitled.md",
     "Untitled 1.canvas",
-    "www.wikipedia.com.md",
     "Rust",
     "Operating System",
     "Development",
