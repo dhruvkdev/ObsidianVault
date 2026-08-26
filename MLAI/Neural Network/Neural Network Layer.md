@@ -39,3 +39,5 @@ $$a_j^{[l]} = g(\vec{w}_j^{[l]} \cdot \vec{a}^{[l-1]} + b_j^{[l]})$$
 ![[Pasted image 20260826193845.png]]
 
 ![[Pasted image 20260826194443.png]]
+
+![[Pasted image 20260826194811.png]]
