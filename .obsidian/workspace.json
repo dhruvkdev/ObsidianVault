@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Tree Queries.md",
+                "file": "CP Problems/G2. Passable Paths (hard version).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tree Queries"
+              "title": "G2. Passable Paths (hard version)"
             }
           }
         ]
@@ -185,13 +185,14 @@
   },
   "active": "1d703dcc171dc909",
   "lastOpenFiles": [
+    "CP Problems/Tree Queries.md",
+    "CP Problems/G2. Passable Paths (hard version).md",
     "CP Problems/Maximum Win Rate with Minimum K Wins.md",
     "MLAI/Neural Network/Tensorflow.md",
     "Pasted image 20260827123707.png",
     "Pasted image 20260827123404.png",
     "Pasted image 20260827122950.png",
     "Pasted image 20260827122537.png",
-    "CP Problems/Tree Queries.md",
     "DSA/Binary Lifting.md",
     "Pasted image 20260827020416.png",
     "MLAI/Neural Network/Neural Network Layer.md",
