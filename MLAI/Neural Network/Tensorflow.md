@@ -18,3 +18,11 @@ else yhat = 0
 ![[Pasted image 20260827122950.png]]
 
 By representing the data in terms of matrices is computationally efficient for Tensorflow.
+
+![[Pasted image 20260827123404.png]]
+
+
+### Simpler way to build a neural network in Tensorflow
+
+![[Pasted image 20260827123707.png]]
+
