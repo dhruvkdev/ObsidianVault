@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Tree Queries.md",
+                "file": "MLAI/Neural Network/Tensorflow.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tree Queries"
+              "title": "Tensorflow"
             }
           }
         ]
@@ -185,8 +185,11 @@
   },
   "active": "1574d04cfacc3316",
   "lastOpenFiles": [
-    "DSA/Binary Lifting.md",
+    "Pasted image 20260827122950.png",
+    "Pasted image 20260827122537.png",
     "CP Problems/Tree Queries.md",
+    "MLAI/Neural Network/Tensorflow.md",
+    "DSA/Binary Lifting.md",
     "Pasted image 20260827020416.png",
     "MLAI/Neural Network/Neural Network Layer.md",
     "Pasted image 20260826194811.png",
@@ -198,7 +201,6 @@
     "Pasted image 20260826192500.png",
     "Pasted image 20260826192103.png",
     "Pasted image 20260826191910.png",
-    "Pasted image 20260826191108.png",
     "MLAI/Neural Network",
     "CP Problems/A Ribbon for Tomorrow.md",
     "SQL/Problems/Call Count Between Pairs.md",
@@ -223,7 +225,6 @@
     "MLAI/Classification Model",
     "SQL/SQL — Nested Aggregates & Scope.md",
     "CP Problems/Maximum Win Rate with Minimum K Wins.md",
-    "CP Problems/Good Pair Queries.md",
     "Untitled 1.canvas",
     "Rust",
     "Operating System",
