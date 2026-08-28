@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Euler's Tour.md",
+                "file": "DSA/Euler's Tour Technique.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Euler's Tour"
+              "title": "Euler's Tour Technique"
             }
           }
         ]
@@ -185,10 +185,11 @@
   },
   "active": "1d703dcc171dc909",
   "lastOpenFiles": [
+    "Pasted image 20260829010459.png",
     "Pasted image 20260829010009.png",
     "Pasted image 20260829005747.png",
     "CP Problems/Count paths with common edge in Tree.md",
-    "DSA/Euler's Tour.md",
+    "DSA/Euler's Tour Technique.md",
     "20260828_233504.jpg",
     "CP Problems/Misha Grisha and the Underground.md",
     "DSA/Binary Lifting.md",
@@ -204,7 +205,6 @@
     "Pasted image 20260827020416.png",
     "MLAI/Neural Network/Neural Network Layer.md",
     "Pasted image 20260826194811.png",
-    "Pasted image 20260826194443.png",
     "MLAI/Neural Network/Intro.md",
     "MLAI/Neural Network",
     "CP Problems/A Ribbon for Tomorrow.md",
