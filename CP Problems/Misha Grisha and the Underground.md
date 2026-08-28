@@ -1,30 +1,27 @@
-**Tags:** #codeforces #trees #lca #binary-lifting
-**Link:**  [Codeforces 832D](https://codeforces.com/problemset/problem/832/D)
+![[Pasted image 20260828144913.png]]
+[[Binary Lifting]]
+## Problem Idea
+
+We are given a tree and three vertices `a, b, c`.
+
+We need to assign them to:
+
+- `s` = Misha's starting station
+- `f` = common destination
+- `t` = Grisha's starting station
+
+Misha travels along the shortest path `s → f`.
+
+Grisha travels along the shortest path `t → f`.
+
+We want to **maximize the number of vertices that belong to both paths**.
+
+Since the graph is a tree, there is exactly one path between any two vertices.
 
 ---
-
-## Problem Statement
-
-Misha and Grisha are funny boys, so they like to use new underground. The underground has $n$ stations connected with $n-1$ routes so that each route connects two stations, and it is possible to reach every station from any other.
-
-The boys decided to have fun and came up with a plan. Namely, in some day in the morning Misha will ride the underground from station $s$ to station $f$ by the shortest path, and will draw with aerosol an ugly text "Misha was here" on every station he will pass through (including $s$ and $f$). After that on the same day at evening Grisha will ride from station $t$ to station $f$ by the shortest path and will count stations with Misha's text. After that at night the underground workers will wash the texts out, because the underground should be clean.
-
-The boys have already chosen three stations $a$, $b$ and $c$ for each of several following days, one of them should be station $s$ on that day, another should be station $f$, and the remaining should be station $t$. They became interested how they should choose these stations $s$, $f$, $t$ so that the number Grisha will count is as large as possible. They asked you for help.
-
-**Input**
-The first line contains two integers $n$ and $q$ ($2 \le n \le 10^5, 1 \le q \le 10^5$) — the number of stations and the number of days.
-The second line contains $n-1$ integers $p_2, p_3, \dots, p_n$ ($1 \le p_i \le n$). The integer $p_i$ means that there is a route between stations $p_i$ and $i$. It is guaranteed that it's possible to reach every station from any other.
-The next $q$ lines contains three integers $a$, $b$ and $c$ each ($1 \le a, b, c \le n$) — the ids of stations chosen by boys for some day. Note that some of these ids could be same.
-
-**Output**
-Print $q$ lines. In the $i$-th of these lines print the maximum possible number Grisha can get counting when the stations $s$, $t$ and $f$ are chosen optimally from the three stations on the $i$-th day.
-
----
-
-## My Solution
-
+## Code
 ```cpp
-/* Author: dhrv */
+/* Author: lolzxii */
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -73,7 +70,6 @@ void solve() {
     }
     vector<vector<int>> up(n+1, vector<int> (21, 0));
     vector<int> d(n+1, 0);
-    
     auto dfs = [&](const auto& self, int u, int p) -> void{
         d[u] = d[p] + 1;
         up[u][0] = p;
@@ -83,14 +79,12 @@ void solve() {
         }
     };
     dfs(dfs, 1, 0);
-    
     for(int j = 1; j < 21; j++){
         for(int i = 1; i <= n; i++){
             if(up[i][j-1] == 0)continue;
             up[i][j] = up[up[i][j-1]][j-1];
         }
     }
-    
     auto lca = [&](int a, int b)->int{
         if(d[a] > d[b]){
             int diff = d[a] - d[b];
@@ -118,7 +112,6 @@ void solve() {
         }
         return (a == b ? a : up[a][0]);
     };
-    
     auto clca = [&](int r, int a, int b) -> int{
         int x = lca(a, r);
         int y = lca(b, r);
@@ -135,12 +128,10 @@ void solve() {
             return tmp[0];
         }
     };
-    
     auto dis = [&](int a, int b){
         int x = lca(a, b);
         return abs(d[x] - d[a]) + abs(d[x] - d[b]);
     };
-    
     while(m--){
         int a, b, c;
         cin>>a>>b>>c;
@@ -166,75 +157,703 @@ int32_t main() {
 }
 ```
 
-## The Core Intuition: Dynamic Rooting
+---
 
-The problem asks us to find the maximum overlapping path for two people starting at nodes $s$ and $t$ and walking to a common destination $f$.
+# 1. First Observation: What Does Grisha Actually Count?
 
-### 1. Translating Overlap to LCA
+Suppose we fix:
 
-If two people start at $s$ and $t$ and walk to $f$, their paths will eventually merge at a specific junction and then continue together to $f$. The common overlap is exactly the path from this **meeting point** to $f$.
+```text
+s → f
+t → f
+```
 
-**The Insight:** If you imagine picking up the tree and dangling it by node $f$ (treating $f$ as the new root), the point where $s$ and $t$'s paths merge is exactly the **Lowest Common Ancestor of $s$ and $t$** in this new $f$-rooted tree.
+Misha paints every vertex on `s → f`.
 
-Let's call this $\text{LCA}_f(s, t)$.
+Grisha visits every vertex on `t → f`.
 
-### 2. Finding $\text{LCA}_r(a, b)$ with a Fixed Root (The `clca` observation)
+Therefore, Grisha counts exactly the number of vertices in:
 
-We precomputed binary lifting for a fixed root (node 1). We cannot afford to run DFS to re-root the tree for every query. We need a way to find $\text{LCA}_r(a, b)$ using only our standard 1-rooted `lca()` function.
+```text
+path(s, f) ∩ path(t, f)
+```
 
-**The Observation:**
+So the problem becomes:
 
-Think about the geometry of the paths from $a \to 1$, $b \to 1$, and $r \to 1$.
+> For the three given vertices, choose which one is `f` such that the two paths ending at `f` have the largest intersection.
 
-The meeting point of $a$, $b$, and $r$ (which is exactly $\text{LCA}_r(a, b)$) acts as the central "hub" connecting these three nodes.
+There are only **3 choices for `f`**.
 
-If we calculate the standard 1-rooted LCAs for all three pairs:
+For example:
 
-1. $x = \text{LCA}_1(a, r)$
-    
-2. $y = \text{LCA}_1(b, r)$
-    
-3. $z = \text{LCA}_1(a, b)$
-    
+```text
+f = a
+s = b
+t = c
+```
 
-Due to how trees branch, exactly two of these values will always be the same node, and the third will be deeper (further from root 1). **The central hub connecting $a, b,$ and $r$ is ALWAYS the deepest of these three LCAs.**
+Then we need the intersection of:
 
-In my `clca` function, I initially handled the edge cases explicitly:
+```text
+path(b, a)
+path(c, a)
+```
 
-- `if (x == r && y == r)`: If $r$ is an ancestor of both $a$ and $b$ (in the 1-rooted tree), then rooting at $r$ doesn't change their relative structures. The answer is just $\text{LCA}_1(a, b)$.
-    
-- `else if (x == r || y == r)`: If $r$ is on the path between $a$ and root, or $b$ and root, then $r$ itself is the junction point.
-    
+---
 
-But the final `else` block captures the universal mathematical truth: by pushing $x$, $y$, and $\text{LCA}_1(a, b)$ into an array and sorting by depth (`d[a] > d[b]`), we find the exact meeting point. This deepest-node logic actually handles _all_ cases universally.
+# 2. Key Observation: The Common Part Is a Path Ending at `f`
 
-_(Note for future revision: Because exactly two of the three LCAs are always identical, this central hub can be found in $O(1)$ without sorting using bitwise XOR: `return lca(a,b) ^ lca(a,r) ^ lca(b,r);`)_
+Consider:
 
-### 3. Answering the Query
+```text
+		a
+		|
+		...
+		|
+        x
+       / \
+      ... ...
+     /       \
+    b         c
+     \       /
+       ...
+```
 
-Since we are given $a, b, c$ but don't know which one should be the destination $f$ to maximize the overlap, we simply try all three possibilities:
+The two paths
 
-1. Assume $a$ is the root/destination. Find $\text{LCA}_a(b, c)$. The overlap is `dist(LCA, a) + 1`.
-    
-2. Assume $b$ is the root/destination. Find $\text{LCA}_b(a, c)$. The overlap is `dist(LCA, b) + 1`.
-    
-3. Assume $c$ is the root/destination. Find $\text{LCA}_c(a, b)$. The overlap is `dist(LCA, c) + 1`.
-    
+```text
+b → a
+c → a
+```
 
-The maximum of these three values is the answer.
+eventually merge at some vertex `x`.
 
-## Editorial Solution
+After reaching `x`, both paths are forced to follow the exact same route:
 
-Let vertex $1$ be the root of the tree. For each vertex $i$ we calculate value $h_i$ — the distance to the root.
+```text
+x → ... → a
+```
 
-Now we can represent path $v_1 \to v_2$ as two paths: $v_1 \to \text{lca}(v_1, v_2)$ and $\text{lca}(v_1, v_2) \to v_2$.
+Therefore:
 
-Note that the number of edges in the intersection of two such paths $v_1 \to v_2$ and $u_1 \to u_2$ (where $h_{v_1} \le h_{v_2}$ and $h_{u_1} \le h_{u_2}$) is:
+> The intersection of `path(b,a)` and `path(c,a)` is exactly `path(x,a)`.
 
-$\max(0, h_{\text{lca}(u_2, v_2)} - \max(h_{v_1}, h_{u_1}))$
+So the number of common vertices is:
 
-We can calculate the LCA in $O(\log n)$ using binary lifting, or in $O(1)$ using RMQ.
+```text
+dist(x, a) + 1
+```
 
-Using the formula, we can easily calculate the answer for fixed $s$, $f$ and $t$. To answer the query, we consider all possible permutations of $a$, $b$ and $c$; there are only $3! = 6$ permutations.
+The `+1` is because we are counting **vertices**, while `dist` counts edges.
 
-Final asymptotics is $O(n \log n + q \log n)$ or $O(n + q)$, depending on the LCA search algorithm used.
+The only question is:
+
+> How do we find this merging vertex `x`?
+
+---
+
+# 3. Observation: `x` Is an LCA — But With `f` as the Root
+
+If we temporarily consider `a` to be the root, then:
+
+```text
+b
+ \
+  ...
+   \
+    x
+   /
+  ...
+ /
+c
+```
+
+The first common vertex encountered when moving from `b` and `c` towards `a` is precisely:
+
+```text
+LCA(b, c)   [when the tree is rooted at a]
+```
+
+So:
+
+```text
+x = LCA_a(b, c)
+```
+
+where the subscript means:
+
+> LCA of `b` and `c` assuming `a` is the root.
+
+This is the important conceptual reason we need **CLCA**.
+
+I think of it as:
+
+```text
+CLCA(root, u, v)
+    = LCA(u, v) if the tree were rooted at `root`
+```
+
+Thus, if `f = a`:
+
+```text
+common vertices
+    = dist(CLCA(a, b, c), a) + 1
+```
+
+Similarly:
+
+```text
+f = b:
+    dist(CLCA(b, a, c), b) + 1
+
+f = c:
+    dist(CLCA(c, a, b), c) + 1
+```
+
+Take the maximum of the three.
+
+---
+
+# 4. But How Do We Find LCA With an Arbitrary Root?
+
+This is the second important observation.
+
+We don't actually want to reroot the tree for every query.
+
+The tree can be rooted **once**, say at vertex `1`.
+
+Then we preprocess normal LCA:
+
+```text
+LCA(u, v)
+```
+
+with respect to root `1`.
+
+Now we need to simulate:
+
+```text
+LCA(u, v) assuming r is the root
+```
+
+using only LCAs from the original root `1`.
+
+---
+
+# 5. CLCA Observation
+
+Let:
+
+```text
+x = LCA(u, r)       // normal LCA, root = 1
+y = LCA(v, r)
+z = LCA(u, v)
+```
+
+There are only a few possibilities.
+
+The rerooted LCA of `u` and `v` with root `r` must be one of:
+
+```text
+LCA(u, v)
+LCA(u, r)
+LCA(v, r)
+```
+
+So:
+
+```text
+CLCA(r, u, v)
+    = deepest among { LCA(u,v), LCA(u,r), LCA(v,r) }
+```
+
+with the appropriate special case when `r` itself is involved.
+
+A convenient way to understand this is geometrically.
+
+The three vertices:
+
+```text
+u, v, r
+```
+
+form a Y-shaped structure in the tree.
+
+There is one central branching point. Depending on which vertex is chosen as the root, the LCA of the other two becomes one of the three important vertices around this Y.
+
+Therefore, the rerooted LCA must be among:
+
+```text
+LCA(u,v)
+LCA(u,r)
+LCA(v,r)
+```
+
+---
+
+# 6. Why "Deepest"?
+
+We rooted the original tree at `1`.
+
+For vertices on the same ancestor chain, the one with the larger depth is the one farther away from root `1`.
+
+The relevant rerooted LCA is the vertex closest to `u` and `v` in the original rooted representation, which corresponds to the deepest candidate among the three candidates above.
+
+So conceptually:
+
+```text
+CLCA(r,u,v)
+= deepest(
+      LCA(u,v),
+      LCA(u,r),
+      LCA(v,r)
+  )
+```
+
+This is the standard **rerooted LCA trick**.
+
+---
+
+# 7. Understanding the `clca` Code
+
+The code computes:
+
+```cpp
+int x = lca(a, r);
+int y = lca(b, r);
+```
+
+and also uses:
+
+```cpp
+lca(a, b)
+```
+
+So the three candidates are:
+
+```text
+x = LCA(a, r)
+y = LCA(b, r)
+z = LCA(a, b)
+```
+
+There are three situations.
+
+### Case 1: Both `a` and `b` are below `r`
+
+If:
+
+```cpp
+x == r && y == r
+```
+
+then neither `a` nor `b` lies in the same ancestor branch through some node below `r`.
+
+The common ancestor of `a` and `b` is simply:
+
+```cpp
+LCA(a, b)
+```
+
+So:
+
+```cpp
+return lca(a, b);
+```
+
+---
+
+### Case 2: Exactly one reaches `r`
+
+If:
+
+```cpp
+x == r || y == r
+```
+
+then when the tree is rooted at `r`, the path from one vertex to the other passes through `r`.
+
+Therefore their LCA under root `r` is:
+
+```cpp
+r
+```
+
+So:
+
+```cpp
+return r;
+```
+
+---
+
+### Case 3: Neither reaches `r`
+
+Then the answer is one of:
+
+```text
+LCA(a,r)
+LCA(b,r)
+LCA(a,b)
+```
+
+and we choose the deepest one.
+
+The code does exactly that:
+
+```cpp
+vector<int> tmp = {x, y};
+tmp.pb(lca(a, b));
+
+sort(tmp, [&](const int& a, const int& b){
+    return d[a] > d[b];
+});
+
+return tmp[0];
+```
+
+So the entire `clca` idea is:
+
+> **Rerooting changes the LCA, but the new LCA can only be one of the three ordinary LCAs formed by the three relevant vertices. Pick the deepest candidate.**
+
+---
+
+# 8. How Do We Calculate Distance?
+
+Once we know the common endpoint `x`, we need:
+
+```text
+dist(x, f)
+```
+
+We already have depths from the fixed root `1`.
+
+For any two vertices `u, v`:
+
+```text
+L = LCA(u,v)
+```
+
+Then:
+
+```text
+dist(u,v)
+    = depth[u] + depth[v] - 2*depth[L]
+```
+
+In the code this is written as:
+
+```cpp
+int x = lca(a, b);
+return abs(d[x] - d[a]) + abs(d[x] - d[b]);
+```
+
+Since `x` is an ancestor of both `a` and `b`, this is equivalent to:
+
+```text
+(depth[a] - depth[x]) + (depth[b] - depth[x])
+```
+
+---
+
+# 9. Putting the Query Together
+
+For every query `(a,b,c)`, there are only three meaningful choices for the final station `f`.
+
+### Choice 1
+
+```text
+f = a
+s = b
+t = c
+```
+
+The common path is:
+
+```text
+CLCA(a,b,c) → a
+```
+
+Number of common vertices:
+
+```text
+dist(CLCA(a,b,c), a) + 1
+```
+
+### Choice 2
+
+```text
+f = b
+s = a
+t = c
+```
+
+Answer:
+
+```text
+dist(CLCA(b,a,c), b) + 1
+```
+
+### Choice 3
+
+```text
+f = c
+s = a
+t = b
+```
+
+Answer:
+
+```text
+dist(CLCA(c,a,b), c) + 1
+```
+
+Take the maximum.
+
+This is exactly what the code does:
+
+```cpp
+int l1 = clca(a, b, c);
+int l2 = clca(b, a, c);
+int l3 = clca(c, a, b);
+
+chmax(ans, dis(l1, a)+1);
+chmax(ans, dis(l2, b)+1);
+chmax(ans, dis(l3, c)+1);
+```
+
+---
+
+# 10. Why Only 3 Cases Instead of 6 Permutations?
+
+At first glance there are:
+
+```text
+3! = 6
+```
+
+ways to assign `(a,b,c)` to `(s,f,t)`.
+
+But `s` and `t` are symmetric.
+
+For example:
+
+```text
+s = a, f = b, t = c
+```
+
+and
+
+```text
+s = c, f = b, t = a
+```
+
+produce the same two paths:
+
+```text
+path(a,b)
+path(c,b)
+```
+
+Their intersection is identical.
+
+So we only need to choose the destination `f`.
+
+There are exactly:
+
+```text
+3 choices for f
+```
+
+and the other two vertices automatically become `s` and `t`.
+
+---
+
+# 11. Binary Lifting / Normal LCA
+
+We root the tree at `1`.
+
+For every vertex `u` store:
+
+```text
+depth[u]
+up[u][j]
+```
+
+where:
+
+```text
+up[u][j] = 2^j-th ancestor of u
+```
+
+We preprocess these values with:
+
+```text
+up[u][0] = parent[u]
+
+up[u][j] = up[ up[u][j-1] ][j-1]
+```
+
+Then `LCA(u,v)` works in `O(log n)`:
+
+1. Bring the deeper vertex up until both have the same depth.
+2. Starting from the largest jump, move both vertices upward whenever their `2^j`-th ancestors are different.
+3. Once they are directly below their LCA, return their parent.
+
+Therefore:
+
+```text
+LCA = O(log n)
+```
+
+and consequently:
+
+```text
+CLCA = O(log n)
+distance = O(log n)
+```
+
+---
+
+# 12. Editorial's Alternative View: Intersection of Two Paths
+
+The editorial gives a slightly more general way to look at the same problem.
+
+Root the tree at `1` and define:
+
+```text
+h[v] = depth[v] = distance from root to v
+```
+
+Any path:
+
+```text
+v1 → v2
+```
+
+can be represented as:
+
+```text
+v1 → LCA(v1,v2) → v2
+```
+
+Now consider two paths:
+
+```text
+v1 → v2
+u1 → u2
+```
+
+where:
+
+```text
+h[v1] ≤ h[v2]
+h[u1] ≤ h[u2]
+```
+
+The number of **edges** in their intersection is:
+
+```text
+max(
+    0,
+    h[LCA(u2,v2)] - max(h[v1], h[u1])
+)
+```
+
+Therefore the number of **vertices** in the intersection is:
+
+```text
+max(
+    0,
+    h[LCA(u2,v2)] - max(h[v1],h[u1]) + 1
+)
+```
+
+The editorial then says we can simply try all `3! = 6` permutations of `(a,b,c)` as `(s,f,t)`.
+
+Since `s` and `t` are symmetric, the six cases effectively reduce to three unique cases, which is the approach used in this solution.
+
+---
+
+# 13. The Big Mental Model
+
+The problem initially looks like:
+
+> "Three stations, choose `s,f,t`, then calculate how many stations two paths have in common."
+
+The useful chain of observations is:
+
+```text
+Two routes
+    ↓
+Need their intersection
+    ↓
+Both routes end at f
+    ↓
+Their intersection is one continuous path ending at f
+    ↓
+Find where the two routes merge
+    ↓
+That merging point is LCA(s,t) when f is the root
+    ↓
+Need LCA with an arbitrary root
+    ↓
+Use the rerooted-LCA / CLCA trick
+    ↓
+CLCA(r,u,v) is among:
+    LCA(u,v), LCA(u,r), LCA(v,r)
+    ↓
+Choose the deepest relevant candidate
+    ↓
+Common vertices = distance(CLCA, f) + 1
+    ↓
+Try f = a, b, c
+    ↓
+Take maximum
+```
+
+This is the core intuition I would remember from the problem.
+
+---
+
+# 14. Complexity
+
+Preprocessing:
+
+```text
+DFS:              O(n)
+Binary lifting:   O(n log n)
+```
+
+Each query:
+
+```text
+3 CLCA computations
++ distance calculations
+= O(log n)
+```
+
+Therefore:
+
+```text
+Total: O(n log n + q log n)
+Memory: O(n log n)
+```
+
+With an `O(1)` LCA algorithm such as Euler Tour + RMQ, the editorial notes that this can be reduced to:
+
+```text
+O(n + q)
+```
+
+but binary lifting is simpler and easily fast enough for:
+
+```text
+n, q ≤ 10^5
+```
+
+---
+
+# 15. One-Line Takeaway
+
+> **For each possible destination `f`, the common part of the paths `s→f` and `t→f` is the path from `f` to `LCA(s,t)` when the tree is rooted at `f`; compute this rerooted LCA using the three ordinary LCAs under a fixed root.**
