@@ -7,3 +7,7 @@ When we break the edges of the path, we get the K distinct components where K is
 >[! Claim]
 >Any two nodes of each of these K components of sizes S1, S2, ..., Sk will result in an invalid path, other than these paths, all the other paths are valid paths.
 
+![[20260828_233504.jpg]]
+
+$$Total \space invalid \space pairs = \sum_{i}{ \binom{S_i}{2}}$$
+where $S_i$ is the size of each component.
