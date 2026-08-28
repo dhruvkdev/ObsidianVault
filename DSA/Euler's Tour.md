@@ -1,0 +1,2 @@
+It is used where we are storing the information about the subtree of some tree and we are having point or range update queries on the subtree of a tree.
+ We generally use Segment Tree or Fenwick Tree to deal with range updates etc. but these Data Structures only work 

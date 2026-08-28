@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Count paths with common edge in Tree.md",
+                "file": "DSA/Euler's Tour.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Count paths with common edge in Tree"
+              "title": "Euler's Tour"
             }
           }
         ]
@@ -185,9 +185,10 @@
   },
   "active": "1d703dcc171dc909",
   "lastOpenFiles": [
+    "CP Problems/Count paths with common edge in Tree.md",
+    "DSA/Euler's Tour.md",
     "20260828_233504.jpg",
     "CP Problems/Misha Grisha and the Underground.md",
-    "CP Problems/Count paths with common edge in Tree.md",
     "DSA/Binary Lifting.md",
     "Pasted image 20260828144913.png",
     "CP Problems/G2. Passable Paths (hard version).md",
@@ -203,7 +204,6 @@
     "Pasted image 20260826194811.png",
     "Pasted image 20260826194443.png",
     "Pasted image 20260826193845.png",
-    "Pasted image 20260826193626.png",
     "MLAI/Neural Network/Intro.md",
     "MLAI/Neural Network",
     "CP Problems/A Ribbon for Tomorrow.md",
