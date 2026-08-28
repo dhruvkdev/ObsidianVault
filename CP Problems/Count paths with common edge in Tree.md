@@ -11,3 +11,8 @@ When we break the edges of the path, we get the K distinct components where K is
 
 $$Total \space invalid \space pairs = \sum_{i}{ \binom{S_i}{2}}$$
 where $S_i$ is the size of each component.
+$$ = \sum \frac{S_i \cdot (S_i - 1)}{2}$$
+$$ = \frac{\sum S_i ^ 2 \space - \sum S_i}{2}$$
+$$ = \frac{\sum{S_i ^ 2} \space - N}{2}$$
+$$=> Valid = \binom{N}{2} - Invalid$$
+$$ => Valid = \frac{N^2 - \sum {S_i ^2}}{2}$$
