@@ -11,6 +11,7 @@ if a2 >= 0.5:
 	yhat = 1
 else yhat = 0
 ```
+
 ![[Pasted image 20260827122537.png]]
 
 

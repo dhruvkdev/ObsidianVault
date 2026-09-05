@@ -16,9 +16,9 @@ It works by simulating a recursion stack: we add a node's value when we enter it
 
 For every node $u$, we record two times during the DFS:
 
-- `in[u]`: The entry time (value is positive `$w[u]$`).
+- `in[u]`: The entry time (value is positive $w[u]$).
     
-- `out[u]`: The exit time (value is negative `$-w[u]$`).
+- `out[u]`: The exit time (value is negative $-w[u]$).
     
 
 **Root to Node Queries:**
