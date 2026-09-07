@@ -185,8 +185,10 @@
   },
   "active": "1d703dcc171dc909",
   "lastOpenFiles": [
-    "MLAI/Neural Network/Multi Labelled Classification.md",
+    "Graph Theory/Spanning Tree.md",
     "DSA/Virtual Tree.md",
+    "Graph Theory",
+    "MLAI/Neural Network/Multi Labelled Classification.md",
     "DSA/Untitled",
     "Pasted image 20260906165700.png",
     "Pasted image 20260906165611.png",
@@ -221,7 +223,6 @@
     "CP Techniques/Cayley's Formula Proof.md",
     "DBMS/Basics and Intro.md",
     "MLAI/Neural Network/Training a Neural Network.md",
-    "MLAI/Neural Network/Tensorflow.md",
     "DBMS",
     "MLAI/Neural Network",
     "DSA/Binary Lifting",
@@ -231,7 +232,6 @@
     "Rust",
     "Operating System",
     "Development",
-    "Graph Interview",
     "Untitled.canvas"
   ]
 }
