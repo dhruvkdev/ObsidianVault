@@ -52,3 +52,29 @@ Double line for total participation and single line for partial participation.
 A weak entity is an entity that cannot be uniquely identified by its attributes alone.
 
 - Weak entity set is represented by double rectangle.
+
+## Extended E-R Features
+- Specialization
+- Generalization
+- Higher and lower level entity sets
+- Attribute inheritance
+- Aggregation
+
+### Specialization
+The process of designating subgroupings within an entity set is called specialization.
+![[Pasted image 20260908171033.png]]
+
+This can be of 2 types:
+1) Disjoint : Entities in all the specializations will be mutually exclusive.
+2) Overlapping
+
+In the above exxample:
+person is a high level entity set.
+employee and customer are low level entity set.
+
+_Total generalization or specialization_: Each higher level entity must belong to a lower level entity set.
+_Partial generalization or specialization_: Some higher level entity may not belong to any lower level entity set.
+
+## Aggregation
+Relationship-set participating in relationship then aggregation is used.
+
