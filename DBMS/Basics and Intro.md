@@ -54,9 +54,46 @@ The functional components of database system
 2) Query processor components
 ![[Pasted image 20260904122526.png]]
 
-## Data Models
-A collection of conceptual tools for describing data, data relationships, data semantics and consistency constraints.
+# Data Models
 
-The two models in our syllabus is:
-1) The entity-relationship model (E-R Model)
-2) Relational Model
+> **Definition:**  
+> A **data model** is a collection of conceptual tools used to describe:
+> 
+> - Data and its structure
+> - Relationships between data
+> - Data semantics (meaning of the data)
+> - Consistency constraints (rules that data must follow)
+
+## Types of Data Models
+
+The two data models covered in our syllabus are:
+
+1. **Entity-Relationship (E-R) Model**
+    
+    - Represents data using **entities**, **attributes**, and **relationships**.
+    - Mainly used for **database design and conceptual modeling**.
+2. **Relational Model**
+    
+    - Represents data in the form of **relations (tables)**.
+    - Uses **rows (tuples)** and **columns (attributes)** to organize data.
+    - Forms the foundation of most **relational database management systems (RDBMS)**.
+
+## Quick Comparison
+
+|Model|Main Representation|Primary Use|
+|---|---|---|
+|**E-R Model**|Entities, attributes, relationships|Database design|
+|**Relational Model**|Tables, rows, columns|Storing and manipulating data|
+
+### Key Idea
+
+**Data Model → Describes how data is structured, related, understood, and constrained.**
+
+## Database Design
+1) Requirement Analysis
+2) Conceptual Database design
+3) Schema Refinement
+4) Logical Database design
+5) Physical Database design
+6) Security design
+
