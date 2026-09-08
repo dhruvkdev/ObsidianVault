@@ -38,3 +38,17 @@ The maximum number of relationship instances in which an entity can participate.
 3) Many to One
 4) Many to Many
 
+## Participation Constraints
+Specifies the presence of an entity when it is related to another entity in a relationship type.
+
+*2 Types:*
+1) Total Participation
+2) Partial Participation
+![[Pasted image 20260908165215.png]]
+
+Double line for total participation and single line for partial participation.
+
+## Weak vs Strong Entities
+A weak entity is an entity that cannot be uniquely identified by its attributes alone.
+
+- Weak entity set is represented by double rectangle.
