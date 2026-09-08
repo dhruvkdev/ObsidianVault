@@ -77,4 +77,35 @@ _Partial generalization or specialization_: Some higher level entity may not bel
 
 ## Aggregation
 Relationship-set participating in relationship then aggregation is used.
+![[Pasted image 20260908171823.png]]
+
+![[Pasted image 20260908171843.png]]
+This is a redundant relationship, hence this is incorrect.
+
+![[Pasted image 20260908171916.png]]
+
+## Types of Attributes:
+1) Single valued vs Multivalued Attributes
+2) Simple vs Composite Attributes
+3) Given vs Derived Attributes
+4) Prime vs Non-prime Attributes
+![[Pasted image 20260908172152.png]]
+
+
+**Simple Attributes**: cannot be further decomposed.
+**Composite Attributes**: can be decomposed to smaller other attributes.
+
+**Derived Attributes**: Can be derived from a given attribute.
+
+![[Pasted image 20260908172502.png]]
+
+
+**Prime Attribute**: Part of key.
+**Non Prime Attribute**: Not a part of key.
+
+![[Pasted image 20260908172624.png]]
+
+Prime attributes can be shown with an underline.
+
+
 

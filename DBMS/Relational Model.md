@@ -1,0 +1,1 @@
+The relational model uses a collection of tables to represent both data and the relationships among those 
