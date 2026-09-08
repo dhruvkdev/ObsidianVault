@@ -54,3 +54,9 @@ The functional components of database system
 2) Query processor components
 ![[Pasted image 20260904122526.png]]
 
+## Data Models
+A collection of conceptual tools for describing data, data relationships, data semantics and consistency constraints.
+
+The two models in our syllabus is:
+1) The entity-relationship model (E-R Model)
+2) Relational Model
