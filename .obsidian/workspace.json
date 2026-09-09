@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/Relational Model.md",
+                "file": "Segmentation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Relational Model"
+              "title": "Segmentation"
             }
           }
         ]
@@ -185,8 +185,10 @@
   },
   "active": "97ee6cadf2f6d90f",
   "lastOpenFiles": [
-    "DBMS/ER Model.md",
     "DBMS/Relational Model.md",
+    "Operating System/Fork Problems.md",
+    "Segmentation.md",
+    "DBMS/ER Model.md",
     "Pasted image 20260908172624.png",
     "Pasted image 20260908172502.png",
     "Pasted image 20260908172152.png",
@@ -221,8 +223,6 @@
     "DSA/Important Problems/Number of ways to arrive at destination.md",
     "DSA/Important Problems/Number of Substrings Containing All Three Characters.md",
     "DSA/Important Problems/Find lexicographically smallest string on cyclic shifts..md",
-    "DSA/Graph/Topological Sort.md",
-    "DSA/Graph/Floyd Warshall.md",
     "DBMS",
     "MLAI/Neural Network",
     "DSA/Binary Lifting",
