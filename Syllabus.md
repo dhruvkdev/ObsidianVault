@@ -1,0 +1,4 @@
+- physical layer
+- data link layer
+- networks - routing
+- slcc
