@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Greedy Problem Blind Spots/Valerii Against Everyone.md",
+                "file": "Greedy Problem Blind Spots/Fair Numbers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Valerii Against Everyone"
+              "title": "Fair Numbers"
             }
           }
         ]
@@ -185,8 +185,9 @@
   },
   "active": "063143d872067756",
   "lastOpenFiles": [
-    "Pasted image 20260910092631.png",
     "Greedy Problem Blind Spots/Valerii Against Everyone.md",
+    "Greedy Problem Blind Spots/Fair Numbers.md",
+    "Pasted image 20260910092631.png",
     "Greedy Problem Blind Spots",
     "Segmentation.md",
     "DBMS/Relational Model.md",
@@ -201,7 +202,6 @@
     "Pasted image 20260908171033.png",
     "Pasted image 20260908165215.png",
     "Pasted image 20260908164452.png",
-    "Pasted image 20260908164114.png",
     "DBMS/Basics and Intro.md",
     "DSA/Important Problems/Distinct Subsequences II.md",
     "Adobe Meet.md",
