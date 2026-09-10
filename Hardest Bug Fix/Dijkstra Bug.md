@@ -1,7 +1,15 @@
 This is a notoriously difficult bug, where a variable is changing it's value mid program mysteriously, even though I did not make any change to the variable. While debugging, I'm sure the issue is just that the variable's value mysteriously being changed mid program.
 
-### Earlier Code
-```cpp[]
+
+blah blah blah..
+
+```cpp
+
+```
+
+### Earlier Code:
+
+```cpp
 how on earth is currWeight getting mutated??
 
 class Solution{
@@ -114,7 +122,8 @@ auto& [currWeight, curr] = pq.top();
 pq.pop();
 ```
 
-`pq.top()` returns a **reference to the element stored inside the priority queue**.
+`pq.top()`  returns a **reference to the element stored inside the priority queue**
+
 
 By writing
 

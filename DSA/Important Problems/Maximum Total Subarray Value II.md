@@ -16,7 +16,7 @@ This problem is very interesting as we obviously cannot check for all possible p
 Using the idea used in the above algorithm, we can first take the best answer and then add the next best from that array, meaning same $i$ AND $j-1$ and then again pop the pq, and so on. 
 This will result in $O((n+k) \space log K)$ time complexity.
 
-### Detailed Explaination
+### Detailed Explanation
 Let's fix a starting index `l`.
 
 Consider all subarrays starting from `l`:
