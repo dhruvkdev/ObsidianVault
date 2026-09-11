@@ -36,7 +36,7 @@ Now, I checked the same thing for 8.
 100000000 0
 
 
-Here, we get the cycle of length 4, and the sum of numbers is 7, and hence it can never be divisible to 8. So taking 8 is the correct solution here.
+Here, we get the cycle of length 1, and the sum of numbers can be 1 or 3 or 7, and hence it can never be divisible to 8. So taking 8 is the correct solution here.
 
 ```cpp
 void solve() {
