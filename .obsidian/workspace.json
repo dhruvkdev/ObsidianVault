@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Bad Ugly Numbers.md",
+                "file": "CP Problems/Maximize XOR, Minimize Operations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bad Ugly Numbers"
+              "title": "Maximize XOR, Minimize Operations"
             }
           }
         ]
@@ -185,9 +185,11 @@
   },
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
+    "Pasted image 20260911213058.png",
+    "CP Problems/Bad Ugly Numbers.md",
+    "CP Problems/Maximize XOR, Minimize Operations.md",
     "Pasted image 20260911193727.png",
     "Greedy Problem Blind Spots/Captain Flint and a Long Voyage.md",
-    "CP Problems/Bad Ugly Numbers.md",
     "Pasted image 20260911115102.png",
     "DSA/Important Problems/Maximum Total Subarray Value II.md",
     "DSA/Important Problems/Smallest Palindromic Rearrangement II.md",
@@ -219,9 +221,7 @@
     "Pasted image 20260908171843.png",
     "Pasted image 20260908171823.png",
     "Pasted image 20260908171033.png",
-    "Pasted image 20260908165215.png",
     "DBMS/Basics and Intro.md",
-    "DSA/Important Problems/Distinct Subsequences II.md",
     "Graph Theory",
     "DSA/Untitled",
     "DBMS",
