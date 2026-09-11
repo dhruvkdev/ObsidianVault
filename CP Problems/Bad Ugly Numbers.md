@@ -1,5 +1,7 @@
 ![[Pasted image 20260911193727.png]]
 
+[Codeforces](https://codeforces.com/group/3Yfvg96Ezo/contest/314171/problem/T)
+
 ## Initial Idea:
 My initial idea was put (n - 1)'s 5's in the beginning and a 7 in the end, and it should not be divisible by 5 as the last number is 7, and I thought that it should pass. 
 BUT BUT BUT..
@@ -34,4 +36,17 @@ Now, I checked the same thing for 8.
 100000000 0
 
 
-Here, we get the cycle of length 5, and the sum of numbers is 
+Here, we get the cycle of length 4, and the sum of numbers is 7, and hence it can never be divisible to 8. So taking 8 is the correct solution here.
+
+```cpp
+void solve() {
+    int n;
+    cin>>n;
+    if(n == 1)cout<<-1<<"\n";
+    else{
+        for(int i = 0; i < n-1; i++)cout<<5;
+        cout<<8<<"\n";
+    }
+}
+```
+
