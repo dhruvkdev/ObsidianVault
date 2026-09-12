@@ -26,3 +26,4 @@ Relation_name(attribute1, attribute2, ...)
 
 Foreign key of one relation must be the primary key of another.
 Foreign key can be NULL.
+
