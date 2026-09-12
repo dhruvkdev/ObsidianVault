@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/ER Model.md",
+                "file": "DBMS/Functional Dependency.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ER Model"
+              "title": "Functional Dependency"
             }
           }
         ]
@@ -185,9 +185,11 @@
   },
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
+    "Pasted image 20260912160737.png",
+    "DBMS/Relational Model.md",
+    "DBMS/ER Model.md",
     "DBMS/Basics and Intro.md",
     "DBMS/Functional Dependency.md",
-    "DBMS/Relational Model.md",
     "CP Problems/Maximize XOR, Minimize Operations.md",
     "Pasted image 20260911213058.png",
     "CP Problems/Bad Ugly Numbers.md",
@@ -202,7 +204,6 @@
     "DSA/Important Problems/LRU Cache.md",
     "Untitled 3.md",
     "DSA/Range Query/Segment Tree.md",
-    "DBMS/ER Model.md",
     "CP Techniques/Cayley's Formula Proof.md",
     "CP Techniques/Adjacent Swaps & Inversions.md",
     "CP Problems/G2. Passable Paths (hard version).md",
@@ -215,7 +216,6 @@
     "Pasted image 20260910092631.png",
     "Greedy Problem Blind Spots",
     "Segmentation.md",
-    "Operating System/Fork Problems.md",
     "Pasted image 20260908172624.png",
     "Pasted image 20260908172502.png",
     "Pasted image 20260908172152.png",
