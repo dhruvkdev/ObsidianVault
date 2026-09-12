@@ -86,3 +86,8 @@ Some useful rules derived from the above axioms:
 
 #### Closure of a set of functional dependency
 Using given set of FDs, find all the possible FDs of the relation.
+
+![[Pasted image 20260912163428.png]]
+
+![[Pasted image 20260912163506.png]]
+
