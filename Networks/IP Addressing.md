@@ -49,3 +49,51 @@ Because these two addresses are always off-limits for individual devices, the un
 
 
 ## Classful IP Addresses Summarized
+***Class A*** : Addresses begin with bit 0. It has 8 bit network number and 24 bit host number.
+***Class B*** : Address begin with bit 10. It has 16 bit network number and 16 bit host number.
+***Class C*** : Address begin with bits 110. It has 24 bit network number and 8 bit host number.
+***Class D*** : Begins with 1110.
+***Class E*** : Begins with 1111, unused.
+
+
+#### Gateway Address
+The gateway address is the address of the router where the packet should be sent in case the destination host does not belong to the same subnet.
+
+### Subnetting
+Taking a single, large network and dividing it into multiple smaller, isolated networks by "borrowing" bits from the Host ID to use as a Network ID.
+
+![[Pasted image 20260913184003.png]]
+
+This snippet shows what happens when you take a standard network and cut it exactly in half to create two smaller `/25` subnets. To do this, the router borrows the very first bit of the 4th octet to use as a network identifier instead of a host identifier.
+
+**`192.1.2.1000 0000 => 192.1.2.128/25`**
+
+- The `1` at the beginning of the `1000 0000` sequence is the "borrowed" subnet bit. Because it is set to `1`, it indicates you are looking at the **2nd half** of the split network (the 1st half would start with a `0`.
+    
+- To find the **Network ID** (the absolute start of the range), the rules of IP addressing dictate that you turn all remaining 7 host bits to `0`.
+    
+- When you convert binary `10000000` back to a normal number, it equals exactly **128**.
+    
+
+**`192.1.2.1111 1111 => 192.1.2.255/25`**
+
+- The `1` at the beginning stays the same because you are still operating inside the 2nd subnet.
+    
+- To find the **Broadcast Address** (the absolute end of the range), you turn all remaining 7 host bits to `1`.
+    
+- When you add up all those binary bits (`128 + 64 + 32 + 16 + 8 + 4 + 2 + 1`), it equals **255**.
+    
+
+**`Subnet Mask: 255.255.255.128`**
+
+- The notation `/25` means there are exactly twenty-five `1`s in the mask: `11111111.11111111.11111111.10000000`.
+    
+- If you convert that 4th octet (`10000000`) into decimal, it is **128**. This mask tells the computer: "Look at the first 25 bits to find out what street you are on, and use the remaining 7 bits to find the specific house."
+
+### Variable Length Subnet Mask (VLSM)
+Standard subnetting divides a network into equal-sized chunks. VLSM allows you to subnet a subnet into _different_ sizes. For example, a point-to-point link between two routers only needs 2 usable IPs (a `/30` mask), while a student dorm might need 200 IPs. VLSM prevents wasting addresses on the router link.
+
+#### ***Consider same network id 192.1.2.0. The organization now say requires 3 sets of IP address having 115, 45, 60.***
+
+This snippet introduces **Variable Length Subnet Masking (VLSM)**. This is the process of taking a single network and cutting it into different-sized pieces so you don't waste IP addresses.
+
