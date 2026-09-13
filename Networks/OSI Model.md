@@ -37,11 +37,35 @@
 
 **Objective:** Provide end-to-end communication.
 
+ Flow Control:
+ Like data link layer, the transport layer is also responsible for flow control.
+ However, flow control at transport layer is performed end-to-end rather
+than on each hop.
+ Error Control:
+ Like data link layer, the transport layer also responsible for error control.
+ However, error control at transport layer is performed process-to-process
+rather than on each hop.
+ Error correction is usually achieved through retransmission.
+
 **Think:** `TCP/UDP + Ports + Reliability`
 
 ### Layer 3 — Network
 
 **Objective:** Move packets between networks.
+
+ Logical addressing:
+ The physical addressing implemented by the data link layer handles the addressing
+problem locally.
+ If packet passes the network boundary, we need another addressing system to help
+distinguish the source and destination systems.
+ The network layer adds a header to the packet coming from upper layer that includes
+the logical addresses of the sender and receiver.
+ Routing: When independent networks or links are connected to form internetwork
+(network of networks), the connecting devices (called routers or switches) routes or
+switch the packets to their final destination. The network layer ensures this
+mechanism for source-to-destination delivery.
+ Note: Data link layer adds physical address of current node and next hop in the
+header, whereas network layer adds logical address of source and destination node.
 
 **Think:** `IP + Routing`
 
@@ -80,6 +104,22 @@ transmission between two devices. (simplex, half-duplex, or duplex)
 
 
 **Think:** `Cables + Signals + Bits`
+
+
+![[Pasted image 20260913171704.png]]
+
+---
+
+Source-to-destination Delivery (Explanation of Example)
+A. Biswas
+31
+ Suppose A wants to send a packet to F.
+ The network layer at A sends packet to the network layer at B.
+ When the packet arrives at router B, the router makes a decision
+based on the final destination (F) of the packet.
+ Based on the routing table (discussed later) of B, network layer at B
+sends packet to network layer at E.
+ Finally, network layer at E sends packet to network layer at F.
 
 ---
 
