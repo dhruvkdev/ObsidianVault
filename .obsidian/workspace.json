@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Networks/Intro.md",
+                "file": "Networks/OSI Model.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Intro"
+              "title": "OSI Model"
             }
           }
         ]
@@ -185,8 +185,10 @@
   },
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
-    "DBMS/Functional Dependency.md",
+    "Networks/Models and Layering.md",
+    "Networks/OSI Model.md",
     "Networks/Intro.md",
+    "DBMS/Functional Dependency.md",
     "Networks",
     "Pasted image 20260912163506.png",
     "Pasted image 20260912163428.png",
@@ -216,10 +218,8 @@
     "Syllabus.md",
     "Hardest Bug Fix/Dijkstra Bug.md",
     "Greedy Problem Blind Spots/Fair Numbers.md",
-    "Greedy Problem Blind Spots/Valerii Against Everyone.md",
     "Pasted image 20260910092631.png",
     "Greedy Problem Blind Spots",
-    "Segmentation.md",
     "Pasted image 20260908172624.png",
     "Pasted image 20260908172502.png",
     "Pasted image 20260908172152.png",
