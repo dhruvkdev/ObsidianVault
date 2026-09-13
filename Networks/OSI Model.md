@@ -49,11 +49,35 @@
 
 **Objective:** Move frames across the local network.
 
+ Flow control: If the rate at which the data are absorbed by the receiver is
+less than the rate at which data are produced in the sender, the data link
+layer imposes a flow control mechanism to avoid overloading of receiver.
+This flow control is at frame level.
+ Error control:
+ The data link layer adds reliability to the physical layer by adding mechanism to
+detect and retransmit damaged or lost frames.
+ It also uses a mechanism to recognize duplicate frames.
+ A trailer is added to the end of frame for error control.
+ Access control: When two or more devices are connected to the same link,
+data link layer protocols determine which device has control over the link at
+any given time.
+
 **Think:** `MAC + Frames + Switches`
 
 ### Layer 1 — Physical
 
 **Objective:** Transmit raw bits.
+
+ Synchronization of bits: The physical layer ensures synchronization of
+sender and receiver at the bit level.
+ Line configuration: The physical layer is concerned with the connection
+of devices to media. (point-to-point or multipoint configuration)
+ Physical topology: The physical layer defined how devices are to be
+connected to make a network by following the physical topology.
+(mesh, star, ring, bus or hybrid topology already discussed)
+ Transmission mode: The physical layer also defines the direction of
+transmission between two devices. (simplex, half-duplex, or duplex)
+
 
 **Think:** `Cables + Signals + Bits`
 
