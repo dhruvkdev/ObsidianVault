@@ -55,7 +55,15 @@ Because these two addresses are always off-limits for individual devices, the un
 ***Class D*** : Begins with 1110.
 ***Class E*** : Begins with 1111, unused.
 
+| **Class**   | **First Octet Range (Decimal)** | **Leading Binary Pattern** | **Default Subnet Mask / CIDR** | **Total Usable Hosts (Default)** |
+| ----------- | ------------------------------- | -------------------------- | ------------------------------ | -------------------------------- |
+| **Class A** | $1 \text{ – } 126$              | `0...`                     | `255.0.0.0` (`/8`)             | $16,777,214$                     |
+| **Class B** | $128 \text{ – } 191$            | `10...`                    | `255.255.0.0` (`/16`)          | $65,534$                         |
+| **Class C** | $192 \text{ – } 223$            | `110...`                   | `255.255.255.0` (`/24`)        | $254$                            |
+| **Class D** | $224 \text{ – } 239$            | `1110...`                  | _N/A (Multicast)_              | _N/A_                            |
+| **Class E** | $240 \text{ – } 255$            | `1111...`                  | _N/A (Experimental)_           | _N/A_                            |
 
+---
 #### Gateway Address
 The gateway address is the address of the router where the packet should be sent in case the destination host does not belong to the same subnet.
 
@@ -95,5 +103,47 @@ Standard subnetting divides a network into equal-sized chunks. VLSM allows you t
 
 #### ***Consider same network id 192.1.2.0. The organization now say requires 3 sets of IP address having 115, 45, 60.***
 
+
+![[Pasted image 20260913185219.png]]
+
 This snippet introduces **Variable Length Subnet Masking (VLSM)**. This is the process of taking a single network and cutting it into different-sized pieces so you don't waste IP addresses.
+
+### 1. The Goal and the Golden Rule
+
+You have a standard Class C network (`192.1.2.0/24`), which gives you 256 total IP addresses. You need to divide it to support three different groups: **115**, **60**, and **45** hosts.
+
+The golden rule of VLSM is: **Always start by allocating the largest group first.**
+
+### 2. Sizing the Largest Block (115 Hosts)
+
+You need to provide IP addresses for 115 computers. However, remember the "minus-two" rule: you must also account for the Network Address and Broadcast Address. So, you actually need a block that can hold at least 117 addresses.
+
+Because subnet sizes must be powers of 2 (4, 8, 16, 32, 64, 128, 256), a block of 64 is too small. You are forced to use the next size up: **a block of 128 addresses**.
+
+To get a block of 128 addresses, you need 7 host bits ($2^7 = 128$). This leaves 25 bits for the network ($32 - 7 = 25$), resulting in a **`/25`** subnet mask.
+
+### 3. Explaining the Snippet
+
+When you cut your original 256-address network into blocks of 128, you get exactly two halves:
+
+- **Half 1:** `192.1.2.0` to `192.1.2.127`
+    
+- **Half 2:** `192.1.2.128` to `192.1.2.255`
+    
+
+Now the snippet makes perfect sense:
+
+- **"For set 115 either of two can be allocated."** Because both Half 1 and Half 2 provide 126 usable addresses, you could give either half to the 115-host group. They are mathematically identical in size.
+    
+- **"Say first set i.e. 192.1.2.0 to 192.1.2.127 is allocated."** The network administrator simply made a choice to assign the first half to the 115-host group.
+    
+
+### Why the 2nd Subnetwork Matters
+
+This ties directly into your previous question. Because the first half (`.0` to `.127`) was just given to the 115-host group, the **2nd subnetwork (`.128` to `.255`) is now the "leftover" space**.
+
+To satisfy the remaining requirements for the 60-host and 45-host groups, the administrator will take this leftover 2nd subnetwork and slice it in half _again_ to create smaller `/26` subnets.
+
+### Classless Addressing (CIDR)
+To fix the waste, engineers invented **Classless Inter-Domain Routing (CIDR)**. Instead of rigid classes, we now use **slash notation** to draw the line exactly where we need it. An address written as `192.168.1.5 /24` means exactly 24 bits are used for the Network ID, leaving 8 bits for the Host ID (allowing 254 usable devices).
 
