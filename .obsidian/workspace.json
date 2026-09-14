@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Networks/Guided and Unguided Media.md",
+                "file": "Networks/Error Detection and Correction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Guided and Unguided Media"
+              "title": "Error Detection and Correction"
             }
           }
         ]
@@ -185,10 +185,11 @@
   },
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
+    "Networks/Indexing.md",
+    "Networks/Error Detection and Correction.md",
+    "Networks/Guided and Unguided Media.md",
     "Pasted image 20260914203156.png",
     "Pasted image 20260914203126.png",
-    "Networks/Indexing.md",
-    "Networks/Guided and Unguided Media.md",
     "Networks/Data and Signal.md",
     "Pasted image 20260914201625.png",
     "Pasted image 20260914201554.png",
@@ -200,7 +201,6 @@
     "Pasted image 20260914194227.png",
     "Networks/Intro.md",
     "Networks/IP Addressing.md",
-    "Pasted image 20260914185141.png",
     "Networks/TCP IP Model.md",
     "Networks/OSI Model.md",
     "Networks/Models and Layering.md",

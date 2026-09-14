@@ -5,3 +5,4 @@
 5) [[IP Addressing]]
 6) [[Data and Signal]]
 7) [[Guided and Unguided Media]]
+8) [[Error Detection and Correction]]
