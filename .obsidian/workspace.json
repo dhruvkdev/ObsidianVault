@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Networks/Flow and Error Control.md",
+                "file": "Networks/Framing, Flow and Error Control.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Flow and Error Control"
+              "title": "Framing, Flow and Error Control"
             }
           }
         ]
@@ -186,7 +186,7 @@
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
     "Networks/Indexing.md",
-    "Networks/Flow and Error Control.md",
+    "Networks/Framing, Flow and Error Control.md",
     "Networks/Error Detection and Correction.md",
     "Pasted image 20260915004143.png",
     "Pasted image 20260915003849.png",
