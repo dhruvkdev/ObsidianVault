@@ -212,4 +212,57 @@ When you request a webpage, here is how the NAT router bridges the gap:
 
 This happens continuously in milliseconds, functioning much like a company receptionist receiving all mail at one public address and sorting it into internal employee mailboxes.
 
-## IPv
+## IPv4 Packet Format
+The Internet Protocol version 4 (IPv4) packet is the fundamental envelope carrying data across the internet. Every packet consists of a **Header** (routing and control instructions) and a **Payload** (the actual data).
+
+![[Pasted image 20260914183422.png]]
+
+The standard IPv4 header is a minimum of 20 bytes long and contains several critical fields:
+
+- **Version:** Always set to 4 for IPv4.
+- **Total Length:** The entire packet size (header + data) in bytes.
+- **Time to Live (TTL):** Prevents packets from looping endlessly. It drops by 1 at each router hop; if it hits 0, the packet is discarded.
+- **Protocol:** Identifies what type of transport protocol is inside the payload (e.g., 6 for TCP, 17 for UDP).
+- **Source & Destination IP Addresses:** The 32-bit addresses of the sender and the intended receiver.
+
+## IP Fragmentation
+Networks have a physical limit on how large a frame they can carry, known as the **Maximum Transmission Unit (MTU)**. Standard Ethernet networks typically have an MTU of 1500 bytes. If an application generates an IPv4 packet larger than a network link's MTU, intermediate routers must slice it into smaller pieces to pass it through.
+
+Fragmentation relies on three specific header fields to successfully reassemble the data at the destination:
+
+1. **Identification:** A unique ID given to the original packet. All fragments receive a copy of this exact ID so the destination machine knows they belong together.
+    
+2. **Flags:** A 3-bit control field. The **More Fragments (MF)** bit is set to `1` on all fragments except the very last one, signaling "keep waiting, there is more." The **Don't Fragment (DF)** bit can be set to strictly forbid routers from breaking the packet (forcing the router to drop it and send an error if it's too large).
+    
+3. **Fragment Offset:** Tells the receiving device exactly where this specific chunk of data belongs sequentially in the reassembled original payload.
+
+![[Pasted image 20260914184611.png]]
+
+The numbers **0000**, **1400**, and **2800** represent the starting byte position of the data payload in each fragment, while the division by 8 is a structural requirement of the IPv4 packet header.
+
+Here is the step-by-step breakdown of what is happening in the diagram:
+
+- **The Original Data:** The large packet on the left holds 4,000 bytes of data (indexed from byte 0000 to byte 3999). Because this packet exceeds the network's Maximum Transmission Unit (MTU), a router is slicing it into three smaller fragments.
+    
+- **The Numerators (Starting Bytes):** The network in this example can only fit 1,400 bytes of data into a single fragment.
+    
+    - **Fragment 1** carries the first 1,400 bytes (0 to 1399), so its starting byte is **0000**.
+        
+    - **Fragment 2** carries the next 1,400 bytes (1400 to 2799), so its starting byte is **1400**.
+        
+    - **Fragment 3** carries the remaining 1,200 bytes (2800 to 3999), so its starting byte is **2800**.
+        
+- **The Denominators (Divide by 8):** The "Fragment Offset" field inside an IPv4 header is only 13 bits long, meaning the highest number it can store is 8,191. Because a maximum-sized IP packet can theoretically be up to 65,535 bytes, the 13-bit field isn't large enough to count every single byte. To fix this, the IP protocol mandates that the offset field must count in blocks of 8 bytes.
+    
+
+Before the router writes the starting position into the packet's header, it divides the actual byte number by 8:
+
+- Offset 1: 0 / 8 = 0
+    
+- Offset 2: 1400 / 8 = 175
+    
+- Offset 3: 2800 / 8 = 350
+    
+
+When the destination machine receives these fragments, it simply multiplies the offset value by 8 to determine exactly where to stitch that chunk of data back into the original 4,000-byte sequence.
+
