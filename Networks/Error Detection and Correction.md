@@ -148,3 +148,95 @@ Here is how the interleaving process works to defeat burst errors:
 
 The rule of thumb for this technique is a 1:1 ratio: if you need to protect your system against a burst error of $N$ bits, you must interleave at least $N$ Hamming codewords together.
 
+
+### Cyclic Redundancy Code (CRC)
+
+Cyclic Redundancy Check (CRC) is a robust error-detecting code used heavily in networking (like Ethernet and Wi-Fi). Instead of matrix multiplications or simple parity grids, CRC treats binary data streams as mathematical polynomials.
+
+**Using Polynomials to Represent Data**
+
+In CRC, a binary string is converted into a polynomial where the bits act as coefficients (either 0 or 1), and the powers of $x$ represent the bit positions (starting with $x^0$ on the far right).
+
+For example, the 8-bit dataword `10110011` translates to:
+
+$$1 \cdot x^7 + 0 \cdot x^6 + 1 \cdot x^5 + 1 \cdot x^4 + 0 \cdot x^3 + 0 \cdot x^2 + 1 \cdot x^1 + 1 \cdot x^0$$
+
+Which simplifies to the polynomial: $x^7 + x^5 + x^4 + x + 1$.
+
+**Operations with Polynomials in Modulo-2**
+
+Because the coefficients are strictly binary (Galois Field of 2), all arithmetic is done modulo-2. This means addition and subtraction are identical, and both are executed as a simple bitwise XOR operation. There are no carries and no borrows.
+
+- **Addition:** $(x^3 + x) + (x^2 + x) = x^3 + x^2 + 2x$. Since the coefficients must be modulo-2, $2 \bmod 2 = 0$. The $x$ terms cancel out, leaving $x^3 + x^2$.
+    
+- **Multiplication:** Multiplying by a power of $x$ simply shifts the binary string to the left. Multiplying $D(x)$ by $x^3$ is mathematically identical to appending three zeros to the right of the binary string.
+    
+
+## CRC Division Using Polynomials
+
+The encoding process requires the sender and receiver to agree on a predefined Generator Polynomial, $G(x)$, of degree $r$. The original dataword is $D(x)$.
+
+1. **Shift:** Multiply the dataword $D(x)$ by $x^r$. In binary, you simply append $r$ zeros to the right end of the dataword. Let's call this shifted polynomial $S(x)$.
+    
+2. **Divide:** Perform modulo-2 polynomial long division, dividing $S(x)$ by the generator $G(x)$. Because it is modulo-2, you use XOR for all subtraction steps during the long division.
+    
+3. **Find the Remainder:** Discard the quotient entirely. The remainder of this division, $R(x)$, is the actual CRC parity data.
+    
+4. **Create Codeword:** Subtract (XOR) the remainder $R(x)$ from the shifted data $S(x)$ to form the final transmitted codeword: $C(x) = S(x) \oplus R(x)$.
+    
+
+Because the codeword is constructed this way, $C(x)$ is perfectly divisible by $G(x)$. When the receiver divides the incoming bits by $G(x)$, a remainder of exactly 0 means the data arrived intact.
+
+## Representing Two Single-Bit Errors
+
+During transmission, network noise acts as an error polynomial $E(x)$ added to the codeword: $Received(x) = C(x) + E(x)$.
+
+When the receiver divides $Received(x)$ by $G(x)$, the $C(x)$ portion divides perfectly to 0. Therefore, the receiver's division is effectively just dividing the error $E(x)$ by $G(x)$. **If $G(x)$ divides $E(x)$ evenly (remainder 0), the error goes completely undetected.**
+
+If exactly two bits flip in transit at positions $i$ and $j$ (where $i > j$), the error polynomial is:
+
+$$E(x) = x^i + x^j = x^j(x^{i-j} + 1)$$
+
+To catch this 2-bit error, the generator $G(x)$ must _not_ divide $x^j(x^{i-j} + 1)$.
+
+- $G(x)$ is designed to always have a $+ 1$ term at the end, meaning it is not divisible by $x$. Therefore, it cannot divide the $x^j$ portion.
+    
+- To prevent dividing the $(x^{i-j} + 1)$ portion, engineers carefully select a $G(x)$ that does not divide $x^k + 1$ for any value of $k$ up to the maximum expected block length. As long as the data block size respects this limit, a 2-bit error will always produce a non-zero remainder and trigger a failure.
+    
+
+## Connection to Checksums
+
+While CRC and Checksums both append redundant data to the end of a message to verify integrity, they rely on entirely different mathematical engines.
+
+- **CRC** uses polynomial division (XOR logic). It is highly structural, easily implemented in network hardware (like network interface cards), and explicitly designed to catch burst errors and complex bit-flip patterns.
+    
+- **Checksum** (like the one used in TCP/IP software headers) uses standard binary addition. It groups data into fixed-size blocks (e.g., 16-bit words) and adds them together using 1's complement arithmetic. It then takes the 1's complement of the total sum and appends it.
+    
+
+Checksums are computationally simpler and faster to execute in software without specialized hardware, but they are significantly weaker at detecting errors. For example, a checksum cannot detect if two independent 16-bit data blocks are swapped in transit, nor can it detect an error if matching bit-flips occur in the exact same column of two different data blocks (because the bits would sum to the same total, passing the check).
+![[Pasted image 20260915003700.png]]
+
+![[Pasted image 20260915003849.png]]
+
+![[Pasted image 20260915004143.png]]
+
+The calculation is based on binary representation and 1's complement arithmetic, where any overflow beyond the allowed bit size is wrapped around and added back to the base value.
+
+First, convert 36 into binary: `100100`.
+
+Because the system is restricted to 4 bits, you split this binary string into chunks starting from the right:
+
+- **Rightmost 4 bits:** `0100` (which equals 4 in decimal).
+    
+- **The extra bits (overflow):** `10` (which equals 2 in decimal).
+    
+
+The slide's instruction to wrap the "extra two bits" means taking that binary overflow value (`10`) and adding it back to the 4-bit base (`0100`).
+
+- `0100` + `0010` = `0110`
+    
+- In decimal: 4 + 2 = 6.
+    
+
+You can also calculate this entirely in decimal. A 4-bit block represents values up to 15, wrapping over at 16. If you divide 36 by 16, the remainder is 4, and the quotient (the carry/overflow) is 2. Adding the remainder and the quotient together yields the wrapped sum of 6.
+
