@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Networks/Data and Signal.md",
+                "file": "Networks/Guided and Unguided Media.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Data and Signal"
+              "title": "Guided and Unguided Media"
             }
           }
         ]
@@ -185,6 +185,11 @@
   },
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
+    "Pasted image 20260914203156.png",
+    "Pasted image 20260914203126.png",
+    "Networks/Indexing.md",
+    "Networks/Guided and Unguided Media.md",
+    "Networks/Data and Signal.md",
     "Pasted image 20260914201625.png",
     "Pasted image 20260914201554.png",
     "Pasted image 20260914195259.png",
@@ -193,13 +198,9 @@
     "Pasted image 20260914194759.png",
     "Pasted image 20260914194557.png",
     "Pasted image 20260914194227.png",
-    "Networks/Indexing.md",
     "Networks/Intro.md",
-    "Networks/Data and Signal.md",
     "Networks/IP Addressing.md",
     "Pasted image 20260914185141.png",
-    "Pasted image 20260914184611.png",
-    "Pasted image 20260914183422.png",
     "Networks/TCP IP Model.md",
     "Networks/OSI Model.md",
     "Networks/Models and Layering.md",
@@ -221,7 +222,6 @@
     "DSA/Range Query/Segment Tree.md",
     "CP Techniques/Cayley's Formula Proof.md",
     "CP Techniques/Adjacent Swaps & Inversions.md",
-    "CP Problems/G2. Passable Paths (hard version).md",
     "Greedy Problem Blind Spots",
     "Graph Theory",
     "DSA/Untitled",
