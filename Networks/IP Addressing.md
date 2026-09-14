@@ -147,3 +147,13 @@ To satisfy the remaining requirements for the 60-host and 45-host groups, the ad
 ### Classless Addressing (CIDR)
 To fix the waste, engineers invented **Classless Inter-Domain Routing (CIDR)**. Instead of rigid classes, we now use **slash notation** to draw the line exactly where we need it. An address written as `192.168.1.5 /24` means exactly 24 bits are used for the Network ID, leaving 8 bits for the Host ID (allowing 254 usable devices).
 
+![[Pasted image 20260914180512.png]]
+
+![[Pasted image 20260914180553.png]]
+
+Here, in this example, on the last line it should be 14.24.74.207/28 instead of /25.
+
+![[Pasted image 20260914180918.png]]
+
+![[Pasted image 20260914181028.png]]
+
