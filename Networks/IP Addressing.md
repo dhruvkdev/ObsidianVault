@@ -266,3 +266,63 @@ Before the router writes the starting position into the packet's header, it divi
 
 When the destination machine receives these fragments, it simply multiplies the offset value by 8 to determine exactly where to stitch that chunk of data back into the original 4,000-byte sequence.
 
+## IPv6
+IPv6 replaces IPv4 to solve the address exhaustion problem by expanding the address space from 32 bits to 128 bits, providing roughly $3.4 \times 10^{38}$ unique addresses. Because IPv6 and IPv4 are fundamentally incompatible, they operate as entirely distinct protocols with different rules for packet structure and network transit.
+
+## IPv6 Address Formatting
+
+An IPv6 address is 128 bits long and is written as eight groups of four hexadecimal digits, separated by colons.
+
+A full address looks like this: `2001:0db8:0000:0000:0000:ff00:0042:8329`
+
+To make these lengthy addresses manageable, IPv6 uses strict compression rules:
+
+- **Omit Leading Zeros:** You can drop the leading zeros in any block. `0db8` becomes `db8`, and `0042` becomes `42`.
+    
+- **Zero Compression:** You can replace a single contiguous sequence of blocks containing only zeros with a double colon `::`.
+    
+
+Applying both rules, the address above compresses to: `2001:db8::ff00:42:8329`. The `::` can only be used once per address to prevent ambiguity when the machine expands it back to 128 bits.
+
+![[Pasted image 20260914185141.png]]
+
+IPv6 completely redesigns the packet header. While the IPv4 header varies in size (20 to 60 bytes) due to optional fields, the IPv6 base header is a strictly fixed **40 bytes**. This fixed size drastically speeds up how fast hardware routers can process packets.
+
+- **Version:** A 4-bit field set to 6.
+    
+- **Traffic Class:** Handles packet priority and Quality of Service (QoS).
+    
+- **Flow Label:** A 20-bit field that keeps packets of a specific communication stream together, preventing them from being reordered by different routing paths.
+    
+- **Payload Length:** The size of the data following the 40-byte header.
+    
+- **Next Header:** Replaces IPv4's "Protocol" field. It indicates what comes immediately after the IPv6 header—either a transport layer protocol (like TCP/UDP) or an IPv6 Extension Header.
+    
+- **Hop Limit:** Replaces IPv4's Time to Live (TTL). It decrements by 1 at each router; if it hits 0, the packet is dropped.
+    
+- **Source & Destination Addresses:** 128 bits each. These two addresses consume 32 of the 40 bytes in the base header.
+    
+
+**A major change regarding fragmentation:** IPv6 routers _do not_ fragment packets. If an IPv6 packet is larger than the network's MTU, the router drops it and sends an ICMPv6 "Packet Too Big" message back to the sender. The sender's machine must then slice the data into smaller chunks and attach an "Extension Header" containing the fragmentation details.
+
+## Transition Mechanisms: Tunneling vs. Translation
+
+Because an IPv4-only router cannot read an IPv6 packet (and vice versa), network engineers use specific mechanisms to bridge the gap.
+
+**1. Tunneling (IPv6 over IPv4)** Tunneling is used when two isolated IPv6 networks need to communicate across a legacy IPv4 internet.
+
+- **The Process:** The edge router of the sending IPv6 network takes the entire IPv6 packet (header and payload) and wraps it completely inside an IPv4 packet.
+    
+- **Transit:** The IPv4 internet simply sees a standard IPv4 packet and routes it normally. The IPv6 packet is hidden inside as the payload.
+    
+- **Decapsulation:** When the packet reaches the destination edge router, the IPv4 "wrapper" is stripped off, and the original IPv6 packet continues into the local network.
+    
+
+**2. Header Translation (NAT64)** Translation is used when an IPv6-only device needs to talk directly to an IPv4-only server. Instead of hiding the packet, translation rewrites the envelope entirely.
+
+- **The Process:** A specialized router (NAT64) sits between the two networks. When it receives the IPv6 packet, it strips away the 40-byte IPv6 header and generates a completely new, valid 20-byte IPv4 header to replace it.
+    
+- **DNS64 Integration:** Because the IPv6 client cannot resolve an IPv4 address, a specialized DNS server (DNS64) intercepts the client's request. It takes the IPv4 address of the target server and synthesizes a fake IPv6 address for it. The client sends traffic to this fake IPv6 address, which routes exactly to the NAT64 translator.
+    
+- **State Tracking:** Just like standard NAT, the NAT64 router keeps a state table so that when the IPv4 server replies, the router knows how to translate the IPv4 header back into the correct IPv6 header for the client.
+
