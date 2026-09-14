@@ -157,3 +157,59 @@ Here, in this example, on the last line it should be 14.24.74.207/28 instead of 
 
 ![[Pasted image 20260914181028.png]]
 
+
+
+![[Pasted image 20260914182358.png]]
+
+The slide is demonstrating a step-by-step hierarchical aggregation. It is not combining all three networks at once in this specific calculation. Instead, it is showing the mathematical proof for combining just the two smaller `/26` networks (`.128` and `.192`) into a single `/25` supernet.
+
+Here is the exact line-by-line breakdown of the calculations on the slide:
+
+**1. "Total no of addresses in supernet=$2 \times 2^6=2^7$"**
+
+The slide focuses only on the two `/26` subnets. Combining two blocks of 64 ($2^6$) creates one block of 128 ($2^7$).
+
+**2. "First address 100.1.2.1000 0000 is divisible by $2^7$"**
+
+A strict rule of CIDR is that a block's starting IP must be perfectly divisible by its size. The proposed supernet of 128 addresses starts at `100.1.2.128`. The binary sequence `1000 0000` is 128 in decimal. Because 128 is perfectly divisible by 128, this is a valid starting point for a `/25` block.
+
+**3. Finding the Last Address using Binary Math**
+
+To prove these two subnets can be safely merged, the slide calculates the exact end of the first `/26` network to ensure it touches the start of the next one without any gaps.
+
+- **Network id = 100.1.2.1000 0000:** This is the starting IP (`.128`).
+    
+- **Complement of Mask = 0.0.0.0011 1111:** A `/26` subnet mask is `255.255.255.192` (in binary: `11111111.11111111.11111111.11000000`). The "complement" means flipping all the 1s to 0s and 0s to 1s, which yields `0.0.0.63`. This is also known as a wildcard mask, which defines the exact size of the host portion.
+    
+- **(OR) = 100.1.2.1011 1111 = 100.1.2.191:** The slide performs a bitwise OR operation. By adding the network ID (`.128`) to the wildcard mask (`.63`), it finds the broadcast address (the end of the range): `.191`.
+    
+
+**4. "First address of 2nd network is = 100.1.2.192 so they are contiguous"**
+
+Because the first `/26` block ends exactly at `.191`, and the next block begins exactly at `.192`, they are perfectly contiguous.
+
+By proving they are contiguous and the starting address is valid, the slide successfully supernets the two `/26` blocks into a new `100.1.2.128/25` block. If you were to take the final step of this hierarchical process, you would combine that new `.128/25` block with the original `100.1.2.0/25` block at the top of the slide, resulting in a single `100.1.2.0/24` supernet containing all 256 addresses.
+
+
+## Network Address Translation (NAT)
+
+Network Address Translation was developed as an emergency solution to the rapid depletion of the 4.3 billion available IPv4 addresses. Instead of giving every laptop, phone, and smart TV a unique global IP address, NAT allows an entire private home or corporate network to hide behind a single public-facing IP address.
+
+Devices inside your local network are assigned **Private IP Addresses** (like `192.168.1.5` or `10.0.0.2`). These specific ranges are intentionally non-routable on the open internet.
+
+When you request a webpage, here is how the NAT router bridges the gap:
+
+1. **Outbound:** Your laptop sends a packet to the internet. The source is your private IP, and the destination is the web server.
+    
+2. **Translation (Masquerading):** The router intercepts the packet before it leaves the building. It strips away your private IP and replaces it with the router's single **Public IP**. Because multiple devices might be browsing at once, the router also assigns a random **Source Port** number to uniquely identify this specific connection.
+    
+3. **The NAT Table:** The router records this mapping (Private IP + Original Port -> Public IP + New Port) in its internal memory.
+    
+4. **Inbound:** The web server replies, addressing the packet to the router's Public IP and that newly assigned port.
+    
+5. **Re-translation:** The router receives the reply, looks up the port in its NAT Table, swaps the destination IP back to your private IP, and forwards the packet directly to your laptop.
+    
+
+This happens continuously in milliseconds, functioning much like a company receptionist receiving all mail at one public address and sorting it into internal employee mailboxes.
+
+## IPv
