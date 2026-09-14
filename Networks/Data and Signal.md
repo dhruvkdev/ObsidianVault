@@ -82,3 +82,20 @@ Criteria for network performance is:
 - **Processing Time:** The time a router or switch spends inspecting a packet's header, checking for bit-level errors, and determining its next routing path.
     
 - **Queueing Time:** The time a packet spends waiting in a router's buffer before it can be processed and transmitted. This duration fluctuates heavily based on current network traffic and congestion.
+
+## Multiplexing
+#### 1) Frequency-Division Multiplexing (FDM):
+FDM is an analog multiplexing technique that combines analog signals.
+
+#### 2) Time-Division Multiplexing (TDM):
+A digital process that allows multiple signals to share a single channel by dividing the transmission time into discrete, recurring time slots. Instead of splitting the frequency, each user takes turns occupying the entire bandwidth of the channel for a fraction of a second. This is the foundation of digital telephone networks, such as T1 lines.
+
+![[Pasted image 20260914201625.png]]
+
+#### 3) Wavelength-Division Multiplexing (WDM):
+WDM is an analog multiplexing technique to combine optical signals.
+![[Pasted image 20260914201554.png]]
+
+#### 4) Code-Division Multiplexing (CDM):
+A digital technique where multiple transmitters send data simultaneously over a single channel, sharing both the exact same frequency and the same time slots. It prevents interference by assigning a unique, mathematically orthogonal code to each sender's signal. The receiver applies the corresponding code to extract the desired data, treating all other overlapping signals as background noise. GPS and 3G cellular networks use this method.
+
