@@ -24,3 +24,44 @@ A block code is "linear" if the bitwise XOR (modulo-2 addition) of any two valid
 ![[Pasted image 20260914235808.png]]
 
 ### Two Dimensional Parity Check Code
+A two-dimensional parity check code (also known as a matrix parity code) organizes a block of data into a matrix and applies simple one-dimensional parity checks to both the rows and the columns simultaneously. This structure allows the system not only to detect errors but to pinpoint and correct single-bit errors without needing complex matrices like the Generator or Parity-Check matrices used in Hamming codes.
+
+Here is how the encoding process works step-by-step:
+
+1. **Grid Formation:** The original data stream is divided into equal-sized segments and arranged into a 2D grid (rows and columns).
+    
+2. **Row Parity:** A parity bit is calculated for each individual row and appended to the end of that row.
+    
+3. **Column Parity:** A parity bit is calculated for each individual column and appended to the bottom of that column.
+    
+4. **Intersection Parity:** A final parity bit is calculated at the bottom-right corner. This bit represents the parity of the row parity bits (which will mathematically equal the parity of the column parity bits).
+    
+
+### Worked Example
+
+Let's encode the 16-bit data stream `1011 0100 1101 0011` using **even parity** (meaning the total number of 1s in any row or column, including the parity bit, must be an even number).
+
+|**Data Matrix**|**Col 1**|**Col 2**|**Col 3**|**Col 4**|**Row Parity**|
+|---|---|---|---|---|---|
+|**Row 1**|1|0|1|1|**1**|
+|**Row 2**|0|1|0|0|**1**|
+|**Row 3**|1|1|0|1|**1**|
+|**Row 4**|0|0|1|1|**0**|
+|**Col Parity**|**0**|**0**|**0**|**1**|**1** (Corner)|
+
+The final transmitted codeword is the entire block read out (usually row by row), including all the bolded parity bits.
+
+### Error Detection and Correction Capability
+
+The two-dimensional structure significantly improves upon a simple 1D parity check:
+
+- **Single-Bit Error Correction:** If exactly one bit flips during transmission, it will cause exactly one row parity check and one column parity check to fail. The receiver can intersect that row and column to pinpoint the exact $(i, j)$ coordinate of the corrupted bit and automatically flip it back.
+    
+- **Multi-Bit Error Detection:** It can successfully detect any combination of 2 or 3 bit errors, as they will leave a trail of invalid row or column parities.
+    
+- **The Rectangular Blind Spot:** The primary weakness of a 2D parity code is that it cannot detect 4-bit errors if the four corrupted bits form a perfect rectangle in the grid. In this specific scenario, each affected row and column has exactly two bits flipped, which perfectly cancels out the error and leaves the parity bits mathematically valid.
+    
+
+If a transmission arrives and Row 2 and Column 3 show invalid parities, the receiver instantly knows the bit at `Row 2, Col 3` flipped from a `0` to a `1`, or vice versa, and corrects it in place.
+
+### Hamming Code
