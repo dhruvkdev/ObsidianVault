@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Networks/Framing, Flow and Error Control.md",
+                "file": "CP Techniques/Cayley's Formula Proof.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Framing, Flow and Error Control"
+              "title": "Cayley's Formula Proof"
             }
           }
         ]
@@ -185,10 +185,10 @@
   },
   "active": "7f683afa3618102a",
   "lastOpenFiles": [
+    "Networks/Framing, Flow and Error Control.md",
     "Pasted image 20260915030747.png",
     "Pasted image 20260915025929.png",
     "Networks/Indexing.md",
-    "Networks/Framing, Flow and Error Control.md",
     "Networks/Error Detection and Correction.md",
     "Pasted image 20260915004143.png",
     "Pasted image 20260915003849.png",
@@ -200,7 +200,6 @@
     "Pasted image 20260914203126.png",
     "Networks/Data and Signal.md",
     "Pasted image 20260914201625.png",
-    "Pasted image 20260914201554.png",
     "Networks/Intro.md",
     "Networks/IP Addressing.md",
     "Networks/TCP IP Model.md",
