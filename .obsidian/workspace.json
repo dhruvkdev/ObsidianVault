@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "198cb972a54b2c84",
+        "id": "1531e85093298c40",
         "type": "tabs",
         "children": [
           {
-            "id": "04618e53b72a00f4",
+            "id": "9ef293214610afe4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CP Problems/Tree Coloring (Easy Version).md",
+                "file": "DBMS/Functional Dependency.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tree Coloring (Easy Version)"
+              "title": "Functional Dependency"
             }
           }
         ]
@@ -183,10 +183,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "04618e53b72a00f4",
+  "active": "9ef293214610afe4",
   "lastOpenFiles": [
-    "Pasted image 20260917112605.png",
+    "Pasted image 20260917175505.png",
     "CP Problems/Tree Coloring (Easy Version).md",
+    "Pasted image 20260917112605.png",
     "Networks/IP Addressing.md",
     "Networks/Switching.md",
     "Networks/OSI Model.md",
@@ -206,7 +207,6 @@
     "Pasted image 20260914203156.png",
     "Pasted image 20260914203126.png",
     "Networks/Data and Signal.md",
-    "Pasted image 20260914201625.png",
     "Networks/Intro.md",
     "Networks/TCP IP Model.md",
     "DBMS/Functional Dependency.md",

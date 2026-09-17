@@ -91,3 +91,9 @@ Using given set of FDs, find all the possible FDs of the relation.
 
 ![[Pasted image 20260912163506.png]]
 
+
+### Finding Keys Using FDs.
+Try to find an attribute or set of attributes, which can derive all the attributes.
+
+![[Pasted image 20260917175505.png]]
+
