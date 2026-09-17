@@ -97,3 +97,5 @@ Try to find an attribute or set of attributes, which can derive all the attribut
 
 ![[Pasted image 20260917175505.png]]
 
+#### Minimal Set:
+Smallest set of Functional dependency such that it conveys the same information as the earlier set.
