@@ -13,4 +13,8 @@ If BCNF decomposition is giving the lossy decomposition, then we do not decompos
 
 
 ### Dependency preserving Decomposition
-A decomposition D = {R1, R2, ..., Rn} of R is dependency preserving with respect to a set F of functional dependency if ${F_1 \union F_2 \union \dots $F_n$}$ = $F^+$
+A decomposition D = {R1, R2, ..., Rn} of R is dependency preserving with respect to a set F of functional dependency if $$(F_1 \cup F_2 \cup \dots \cup F_n)^+ = F^+$$
+![[Pasted image 20260917193539.png]]
+
+
+
