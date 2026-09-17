@@ -122,3 +122,11 @@ This new table isolates the partial dependency, promoting `Product_ID` to be its
 A relation R is said to be in 3NF if it is already in 2NF and there is no any non prime attribute in R which is transitively dependent on the key of R.
 ![[Pasted image 20260917190119.png]]
 
+## BCNF (Boyce Codd Normal Form)
+A relation R is said to be in BCNF if it is already in 3NF, and every functional dependency $\alpha \rightarrow \beta$, $\alpha$ should be super key in R.
+![[Pasted image 20260917191014.png]]
+
+![[Pasted image 20260917191040.png]]
+
+![[Pasted image 20260917191107.png]]
+
