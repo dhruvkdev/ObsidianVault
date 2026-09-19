@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1531e85093298c40",
+        "id": "7e2c0528612d66e5",
         "type": "tabs",
         "children": [
           {
-            "id": "9ef293214610afe4",
+            "id": "a23cca253944cae5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DBMS/Relational Algebra.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Relational Algebra"
+              "title": "New tab"
             }
           }
         ]
@@ -183,13 +179,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "9ef293214610afe4",
+  "active": "a23cca253944cae5",
   "lastOpenFiles": [
+    "CP Techniques/Maximum Subarray Sum using Segment Tree.md",
+    "DSA/Range Query/Segment Tree.md",
+    "DBMS/Relational Algebra.md",
     "Pasted image 20260918132139.png",
     "Pasted image 20260918124829.png",
     "Pasted image 20260918124628.png",
     "DBMS/Lossless and Lossy.md",
-    "DBMS/Relational Algebra.md",
     "Pasted image 20260917193539.png",
     "Pasted image 20260917192755.png",
     "Pasted image 20260917192309.png",
@@ -198,7 +196,6 @@
     "Pasted image 20260917191107.png",
     "Pasted image 20260917191040.png",
     "Pasted image 20260917191014.png",
-    "Pasted image 20260917190119.png",
     "DBMS/Functional Dependency.md",
     "CP Problems/Tree Coloring (Easy Version).md",
     "Networks/IP Addressing.md",
@@ -221,7 +218,6 @@
     "CP Problems/Bad Ugly Numbers.md",
     "Greedy Problem Blind Spots/Captain Flint and a Long Voyage.md",
     "DSA/Important Problems/Maximum Total Subarray Value II.md",
-    "DSA/Important Problems/Smallest Palindromic Rearrangement II.md",
     "Greedy Problem Blind Spots",
     "Graph Theory",
     "DSA/Untitled",
