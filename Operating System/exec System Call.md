@@ -34,12 +34,12 @@ There is no single `exec()` function in C. Instead, there is a family of functio
 
 The suffix of the function name tells you how it accepts arguments:
 
-| Suffix | Meaning | Description |
-| :--- | :--- | :--- |
-| **`l`** | **List** | Arguments are passed as a comma-separated list, terminated by a `NULL` pointer. |
-| **`v`** | **Vector** | Arguments are passed as an array of string pointers (a vector), terminated by a `NULL` pointer. |
-| **`p`** | **Path** | The OS automatically searches the `$PATH` environment variable to find the executable. You don't need an absolute path. |
-| **`e`** | **Environment** | Allows you to pass a custom array of environment variables to the new program. |
+| Suffix  | Meaning         | Description                                                                                                             |
+| :------ | :-------------- | :---------------------------------------------------------------------------------------------------------------------- |
+| **`l`** | **List**        | Arguments are passed as a comma-separated list, terminated by a `NULL` pointer.                                         |
+| **`v`** | **Vector**      | Arguments are passed as an array of string pointers (a vector), terminated by a `NULL` pointer.                         |
+| **`p`** | **Path**        | The OS automatically searches the `$PATH` environment variable to find the executable. You don't need an absolute path. |
+| **`e`** | **Environment** | Allows you to pass a custom array of environment variables to the new program.                                          |
 
 ### Common Functions:
 * `execl(path, arg0, arg1, ..., NULL)`
