@@ -1,0 +1,3 @@
+**Self Loop:** An edge having the same start and end vertex.
+**Parallel Edge:** If there are more than one edge associated with the same vertices, then it is called parallel edges.
+**Finite and Infinite Graph:** A graph with ...

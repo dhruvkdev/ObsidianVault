@@ -3,6 +3,9 @@
 **Information**: meaningful/processed data.
 **DBMS**: Used to manage large amount of data. Eliminated redundancy and inconsistency.
 
+**Relation** : 
+****
+
 ### DBMS
 A database management system is a collection of interrelated data and a set of program to access those data.
 
@@ -33,7 +36,18 @@ changes the value/instance of the database
 -> Procedural DML: requires a user to specify what data is needed and how to get that data.
 -> Non procedural (Declarative) DML: requires a user to  specify what data is required without specifying how to get that data. e.g.: SQL
 
+| **Sublanguage** | **Full Name**                    | **Purpose**                                                                                                                                     | **Key Commands**                                                            |
+| --------------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| **DDL**         | **Data Definition Language**     | Defines and modifies the **schema/structure** of database objects (tables, views, indexes). Changes auto-commit and update the Data Dictionary. | `CREATE`, `ALTER`, `DROP`, `TRUNCATE`, `RENAME`                             |
+| **DML**         | **Data Manipulation Language**   | Queries and modifies the actual **tuples (data rows)** stored inside tables.                                                                    | `SELECT` (often also grouped as DQL), `INSERT`, `UPDATE`, `DELETE`, `MERGE` |
+| **DCL**         | **Data Control Language**        | Manages **security, permissions, and access control** for database users and roles.                                                             | `GRANT`, `REVOKE`                                                           |
+| **TCL**         | **Transaction Control Language** | Manages **transactions** (logical units of DML work) to preserve ACID properties and allow recovery from errors.                                | `COMMIT`, `ROLLBACK`, `SAVEPOINT`, `SET TRANSACTION`                        |
 
+---
+Q) Why is join given more priority than others:
+Ans: `JOIN` is given top priority in a DBMS for two distinct reasons: **logically**, the database must combine normalized tables first so that columns from different tables exist in a single working set; **physically**, `JOIN` is the most computationally expensive operation in a database, making it the primary target for the **Query Optimizer**.
+
+---
 ## Database Users and Admins
 1) naive users
 2) application programmers
@@ -97,3 +111,12 @@ The two data models covered in our syllabus are:
 5) Physical Database design
 6) Security design
 
+
+### Strong and Weak Entity
+- **Strong Entity (Regular Entity):** An entity that exists **independently** of any other entity in the schema and possesses its own **Primary Key** that uniquely identifies every instance.
+    
+    - _Examples:_ `Customer`, `Employee`, `Building`, `Bank`.
+        
+- **Weak Entity:** An entity that **cannot be uniquely identified** by its own attributes alone and is **existence-dependent** on a parent strong entity (called the **Owner** or **Identifying Entity**). If the owner entity is deleted, all of its associated weak entities are automatically deleted as well.
+    
+    - _Examples:_ A `Dependent` of an `Employee` (a company only tracks a family member as long as that employee works there), a `Room` inside a `Building` (Room `101` exists in multiple buildings), or a `Loan` installment tied to a `Customer`.
