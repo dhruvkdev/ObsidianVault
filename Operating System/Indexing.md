@@ -8,4 +8,7 @@
 8) [[Deadlocks]]
 9) [[Schedulers & Scheduling Algorithms]]
 10) [[Process Synchronization]]
-11) 
+11) [[Page Table]]
+12) [[Page Replacement Policies]]
+13) [[Virtual Table]]
+14) [[Operating System/Segmentation|Segmentation]]
