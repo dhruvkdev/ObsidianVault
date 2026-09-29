@@ -40,6 +40,7 @@ Maximum degree of multiprogramming (number of processes) is limited by the numbe
 
 - Numbers of entries in page table is equal to the number of pages in the process.
 - Each entry of the page table contains frame number + some extra bits.
+
 ![[Pasted image 20260925200546.png]]
 
 Page table is also stored into the main memory in form of pages.
