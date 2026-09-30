@@ -11,10 +11,14 @@
             "id": "d9370d421906a362",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Software Engineering/Softwar.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Softwar"
             }
           }
         ]
@@ -181,6 +185,8 @@
   },
   "active": "d9370d421906a362",
   "lastOpenFiles": [
+    "Software Engineering/Softwar.md",
+    "Software Engineering",
     "Operating System/Process Synchronization.md",
     "Operating System/Page Table.md",
     "Operating System/Page Replacement Policies.md",
@@ -206,7 +212,6 @@
     "Operating System/Introduction.md",
     "Operating System/Syllabus.md",
     "DBMS/Normalization.md",
-    "DBMS/Relational Algebra.md",
     "Pasted image 20260927022616.png",
     "Pasted image 20260926210813.png",
     "Pasted image 20260926210555.png",
@@ -226,7 +231,6 @@
     "DBMS",
     "MLAI/Neural Network",
     "DSA/Binary Lifting",
-    "SQL/Problems",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
