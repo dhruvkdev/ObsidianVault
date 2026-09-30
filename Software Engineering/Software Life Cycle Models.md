@@ -18,4 +18,7 @@ Used where the requirements are defined precisely and there is no confusion abou
 
 
 #### Iterative Enhance Model
-Same as Waterfall Model, but we roll out very few modules in each iteration. 
+Same as Waterfall Model, but we roll out very few modules in each iteration. And we do multiple iterations until the requirements are satisfied.
+
+#### Rapid Application Development Model
+Participation of User is there throughout the development of the software. 
