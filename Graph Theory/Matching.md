@@ -1,6 +1,6 @@
 In graph theory, a **matching** (also called an **independent edge set**) in an undirected graph $G = (V, E)$ is a set of edges $M \subseteq E$ in which no two edges share a common vertex.
 
-Think of vertices as people and edges as compatibility: a matching pairs people up into exclusive partnerships so that no person is assigned to more than one partner. Formally, every vertex $v \in V$ is incident to at most one edge in $M$.
+	Think of vertices as people and edges as compatibility: a matching pairs people up into exclusive partnerships so that no person is assigned to more than one partner. Formally, every vertex $v \in V$ is incident to at most one edge in $M$.
 
 ## Core Terminology
 
