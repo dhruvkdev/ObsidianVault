@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Graph Theory/Matching.md",
+                "file": "CP Techniques/Cayley's Formula Proof.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Matching"
+              "title": "Cayley's Formula Proof"
             }
           }
         ]
@@ -185,6 +185,7 @@
   },
   "active": "6c78dd2fa2f0dd88",
   "lastOpenFiles": [
+    "Graph Theory/Matching.md",
     "Graph Theory/Introduction.md",
     "Software Engineering/Software Life Cycle Models.md",
     "Software Engineering",
@@ -211,7 +212,6 @@
     "Networks/Indexing.md",
     "Networks/Intro.md",
     "Operating System/Introduction.md",
-    "Operating System/Syllabus.md",
     "Pasted image 20260927022616.png",
     "Pasted image 20260926210813.png",
     "Pasted image 20260926210555.png",
