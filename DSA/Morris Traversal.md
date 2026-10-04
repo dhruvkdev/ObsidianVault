@@ -12,7 +12,7 @@ Every node will be visited twice in this traversal, so the
 - Space Complexity: $O(1)$
 
 ### Code
-```cpp[]
+```cpp
 /**
  * Definition for a binary tree node.
  * struct TreeNode {
@@ -60,7 +60,7 @@ public:
 We do the exact same thing as in inorder traversal, but we print the data a bit smartly.
 If we have no left member, we add the curr->data and move to the right, if we have left member, then while going down, we first add the curr->data, and not while coming up.
 
-```cpp[]
+```cpp
 /**
  * Definition for a binary tree node.
  * struct TreeNode {
