@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0130a0d309a5b63c",
+        "id": "0798d70302657f9d",
         "type": "tabs",
         "children": [
           {
-            "id": "6c78dd2fa2f0dd88",
+            "id": "e2dd5000dc2fde63",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CP Techniques/Cayley's Formula Proof.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Cayley's Formula Proof"
+              "title": "New tab"
             }
           }
         ]
@@ -76,7 +72,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -183,8 +180,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "6c78dd2fa2f0dd88",
+  "active": "e2dd5000dc2fde63",
   "lastOpenFiles": [
+    "DSA/Important Problems/Next Greater Element IV.md",
+    "CP Techniques/Sum of all unique k pair-sum..md",
+    "DSA/Important Problems/Find lexicographically smallest string on cyclic shifts..md",
+    "CP Techniques/Cayley's Formula Proof.md",
     "Graph Theory/Matching.md",
     "Graph Theory/Introduction.md",
     "Software Engineering/Software Life Cycle Models.md",
@@ -208,10 +209,6 @@
     "Deployment/GCP Localization.md",
     "Deployment/Cloud Run.md",
     "Deployment/CI CD Pipeline (Github).md",
-    "Networks/Models and Layering.md",
-    "Networks/Indexing.md",
-    "Networks/Intro.md",
-    "Operating System/Introduction.md",
     "Pasted image 20260927022616.png",
     "Pasted image 20260926210813.png",
     "Pasted image 20260926210555.png",
