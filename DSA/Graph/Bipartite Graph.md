@@ -13,7 +13,7 @@ To check if the graph is bipartite, it can check if the nodes can be colored alt
 3. If all the nodes can be colored with alternating colors, the graph can be classified as bipartite.
 
 ## Code:
-```cpp[]
+```cpp
 class Solution{
 public:
     bool isBipartite(int V, vector<vector<int>> edges)  {

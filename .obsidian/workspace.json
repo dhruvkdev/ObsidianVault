@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0798d70302657f9d",
+        "id": "d06f83730a97fe39",
         "type": "tabs",
         "children": [
           {
-            "id": "e2dd5000dc2fde63",
+            "id": "743ca48cd1d5d5b1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Binary Search/Matrix Median.md",
-                "mode": "source",
+                "file": "DSA/Morris Traversal.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Matrix Median"
+              "title": "Morris Traversal"
             }
           }
         ]
@@ -183,10 +183,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "e2dd5000dc2fde63",
+  "active": "743ca48cd1d5d5b1",
   "lastOpenFiles": [
-    "DSA/Binary Search/Rotated Sorted Array.md",
+    "DSA/Number Theory/Modular nCr.md",
+    "DSA/Number Theory/Modular Inverse.md",
+    "DSA/Graph/Topological Sort.md",
+    "DSA/Graph/Bipartite Graph.md",
+    "DSA/Graph/Bellman Ford.md",
+    "DSA/Graph/Floyd Warshall.md",
+    "DSA/Graph/Dijkstra Algorithm.md",
     "DSA/Binary Search/Count of Smaller Numbers After Self.md",
+    "DSA/Binary Search/Matrix Median.md",
+    "DSA/Binary Search/Rotated Sorted Array.md",
     "DSA/Important Problems/Next Greater Element IV.md",
     "CP Techniques/Sum of all unique k pair-sum..md",
     "DSA/Important Problems/Find lexicographically smallest string on cyclic shifts..md",
@@ -204,14 +212,6 @@
     "Operating System/Schedulers & Scheduling Algorithms.md",
     "Operating System/Process State Diagram.md",
     "Operating System/Process Control Block.md",
-    "Operating System/Frame Allocation.md",
-    "Operating System/Context Switching.md",
-    "Operating System/Threads.md",
-    "Operating System/Deadlocks.md",
-    "Operating System/exec System Call.md",
-    "Operating System/Fork Problems.md",
-    "Deployment/Artifact Registry.md",
-    "Deployment/GCP Localization.md",
     "Pasted image 20260927022616.png",
     "Pasted image 20260926210813.png",
     "Pasted image 20260926210555.png",

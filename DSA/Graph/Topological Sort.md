@@ -9,7 +9,7 @@ We can use DFS to solve this problem as once the DFS completes then all its chil
 - During the DFS traversal, when a node is fully processed (i.e., all nodes it points to are visited), we push it onto a stack.
 - This stack helps us reverse the order of processing, as nodes deeper in the graph (dependent nodes) are pushed onto the stack first. When we later pop from the stack, we get the nodes in the correct topological order.
 ### Code:
-```cpp[]
+```cpp
 class Solution {
 private:
 
@@ -86,7 +86,7 @@ The algorithm suggests that there will always be at least one node having in-deg
 After such nodes are added to the ordering, the edges from these nodes can be removed, updating the in-degree of other nodes and exposing more nodes having an in-degree of zero. This process can be repeated till there are nodes left in the graph to get the required linear ordering.
 
 ### Code:
-```cpp[]
+```cpp
 class Solution{
 public:
     vector<int> topoSort(int V, vector<int> adj[]){
