@@ -15,7 +15,7 @@ nums(mid) > nums(high) => low = mid+1
 low = 6, high = 6 => break;
 
 code:
-```
+```cpp
 int findMin(vector<int>& nums){
 	int low = 0, high = nums.size()-1;
 	while(low < high){
@@ -35,7 +35,7 @@ int findMin(vector<int>& nums){
 
 ## Type 2: Search in Rotated Sorted Array (With Duplicates).
 
-NOTE: The approach that find the minimum and break the array in two halves and apply BS separately fails as the min. does not gurantee a pivot in case of duplicates.
+NOTE: The approach that find the minimum and break the array in two halves and apply BS separately fails as the min. does not guarantee a pivot in case of duplicates.
 
 ## Wrong Approach:
 ```cpp[]
