@@ -171,3 +171,45 @@ logit = model(X)
 f_x = tf.nn.sigmoid(logit)
 ```
 
+## Softmax Loss Function
+
+The loss function associated with Softmax is the **cross-entropy loss**:
+
+$$L(\mathbf{a}, y) = \begin{cases} -\log(a_1), & \text{if } y = 1 \\ \vdots & \\ -\log(a_N), & \text{if } y = N \end{cases} \quad \text{(3)}$$
+
+- **Where:**
+    
+    - $y$ is the target category for the given example.
+        
+    - $\mathbf{a}$ is the output vector of the Softmax function (where all values are probabilities that sum to 1).
+        
+
+> **Course Reminder:**
+> 
+> - **Loss** applies to a single training example.
+>     
+> - **Cost** covers all training examples across the dataset.
+>     
+
+## Indicator Function
+
+In equation (3) above, only the line corresponding to the true target category contributes to the loss (all other lines evaluate to zero).
+
+To write a generalized cost equation, we use an **indicator function** that evaluates to $1$ when the index matches the target and $0$ otherwise:
+
+$$\mathbb{I}\{y = j\} = \begin{cases} 1, & \text{if } y = j \\ 0, & \text{otherwise} \end{cases}$$
+
+## Cost Function
+
+Using the indicator function and averaging across all examples, the overall cost function $J(\mathbf{w}, b)$ is defined as:
+
+$$J(\mathbf{w}, b) = -\frac{1}{m} \sum_{i=1}^{m} \sum_{j=1}^{N} \mathbb{I}\{y^{(i)} = j\} \log \left( \frac{e^{z_j^{(i)}}}{\sum_{k=1}^{N} e^{z_k^{(i)}}} \right) \quad \text{(4)}$$
+
+- **Where:**
+    
+    - $m$ = total number of training examples
+        
+    - $N$ = total number of output classes/categories
+        
+    - $z^{(i)}$ = raw model outputs (logits) for example $i$
+

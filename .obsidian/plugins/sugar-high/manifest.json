@@ -1,0 +1,10 @@
+{
+  "id": "sugar-high",
+  "name": "Sugar High",
+  "version": "1.0.1",
+  "minAppVersion": "1.13.0",
+  "description": "Highlight rendered code blocks with Sugar High's lightweight semantic syntax colours.",
+  "author": "Ankit Chouhan",
+  "authorUrl": "https://github.com/ankitchouhan1020",
+  "isDesktopOnly": false
+}

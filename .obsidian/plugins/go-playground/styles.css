@@ -1,0 +1,124 @@
+.go-playground-codeblock {
+	position: relative;
+}
+
+.go-playground-codeblock pre {
+	padding-top: 2.2em;
+}
+
+.go-playground-toolbar {
+	position: absolute;
+	top: 6px;
+	right: 8px;
+	display: flex;
+	gap: 6px;
+	z-index: 2;
+}
+
+.go-playground-toolbar.is-editor {
+	position: absolute;
+	right: 8px;
+	top: var(--go-playground-editor-toolbar-top, 2px);
+}
+
+.go-playground-button {
+	background: color-mix(in srgb, var(--text-normal) 6%, var(--background-secondary));
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 999px;
+	color: var(--text-normal);
+	font-size: 12px;
+	font-weight: 500;
+	padding: 3px 10px;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	cursor: pointer;
+	box-shadow: none !important;
+	text-shadow: none !important;
+	transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.go-playground-button:focus,
+.go-playground-button:focus-visible,
+.go-playground-button:active {
+	box-shadow: none !important;
+}
+
+.go-playground-button .svg-icon {
+	width: 14px;
+	height: 14px;
+}
+
+.go-playground-button.mod-format {
+	--go-playground-button-accent: var(--text-accent);
+}
+
+.go-playground-button.mod-run {
+	--go-playground-button-accent: var(--text-success, var(--text-accent));
+}
+
+.go-playground-button.mod-share {
+	--go-playground-button-accent: var(--text-muted);
+}
+
+.go-playground-button.mod-format,
+.go-playground-button.mod-run,
+.go-playground-button.mod-share {
+	color: var(--go-playground-button-accent, var(--text-normal));
+}
+
+.go-playground-button:hover:not(:disabled) {
+	background: var(--background-modifier-hover);
+}
+
+.go-playground-button:disabled {
+	opacity: 0.6;
+	cursor: default;
+}
+
+.go-playground-toolbar .go-playground-native-label {
+	margin-left: 6px;
+	padding: 2px 6px;
+}
+
+.go-playground-codeblock .copy-code-button.go-playground-native-copy {
+	position: absolute;
+	right: 8px;
+	top: 32px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.15s ease;
+}
+
+.go-playground-codeblock:hover .copy-code-button.go-playground-native-copy {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.go-playground-run-result {
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 8px;
+	margin-top: 8px;
+	background: var(--background-primary-alt);
+}
+
+.go-playground-run-result pre {
+	margin: 0;
+	padding: 8px 12px;
+	white-space: pre-wrap;
+}
+
+.go-playground-editor .cm-line {
+	position: relative;
+}
+
+.go-playground-input {
+	width: 100%;
+	margin-top: 8px;
+}
+
+.go-playground-modal-actions {
+	display: flex;
+	gap: 8px;
+	margin-top: 12px;
+}

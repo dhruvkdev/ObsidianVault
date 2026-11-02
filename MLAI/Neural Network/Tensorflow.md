@@ -2,7 +2,7 @@ How to write a neural network using Tensorflow.
 ```python
 x = np.array([[200.0, 17.0]])
 layer_1 = Dense(units=3, activation = 'sigmoid') # Dense means new layer, and units = 3 means that there are 3 neurons in this layer.
-a1 = layer(x)
+a1 = layer_1(x)
 
 layer_2 = Dense(units = 1, activation = 'sigmoid')
 a2 = layer_2(a1)

@@ -1,0 +1,10 @@
+{
+	"id": "go-playground",
+	"name": "Go Playground",
+	"version": "1.0.2",
+	"minAppVersion": "1.11.5",
+	"description": "Run, format, and share Golang code snippets using the Go Playground API.",
+	"author": "HuLunTunTao",
+	"authorUrl": "https://github.com/HuLunTunTao",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,128 @@
+/* Sugar High for Obsidian — palette adapted from the official Sugar High theme. */
+
+.theme-light {
+  --sh-class: #8d85ff;
+  --sh-identifier: #354150;
+  --sh-sign: #8996a3;
+  --sh-property: #4e8fdf;
+  --sh-entity: #665ac7;
+  --sh-jsxliterals: #bf7db6;
+  --sh-string: #00a99a;
+  --sh-keyword: #f47067;
+  --sh-comment: #a19595;
+  --sh-space: var(--sh-identifier);
+}
+
+.theme-dark {
+  --sh-class: #7eb5ff;
+  --sh-identifier: #d4d4d4;
+  --sh-sign: #8b949e;
+  --sh-property: #79c0ff;
+  --sh-entity: #b7adff;
+  --sh-jsxliterals: #d2a8ff;
+  --sh-string: #88bbb6;
+  --sh-keyword: #ffada8;
+  --sh-comment: #8b8b8b;
+  --sh-space: var(--sh-identifier);
+}
+
+.markdown-rendered pre.sugar-high-code-block {
+  position: relative;
+}
+
+.markdown-rendered pre.sugar-high-code-block > code.sugar-high-code {
+  display: block;
+  color: var(--sh-identifier);
+}
+
+.sugar-high-code .sh__line {
+  display: block;
+  min-height: 1.5em;
+  line-height: 1.5;
+}
+
+.sugar-high-code .sh__token--keyword,
+.sugar-high-code .sh__token--class {
+  font-weight: 600;
+}
+
+.sugar-high-code .sh__token--comment {
+  font-style: italic;
+}
+
+.sugar-high-code .sh__token--class {
+  color: var(--sh-class);
+}
+
+.sugar-high-code .sh__token--identifier,
+.sugar-high-code .sh__token--space {
+  color: var(--sh-identifier);
+}
+
+.sugar-high-code .sh__token--sign {
+  color: var(--sh-sign);
+}
+
+.sugar-high-code .sh__token--property {
+  color: var(--sh-property);
+}
+
+.sugar-high-code .sh__token--entity {
+  color: var(--sh-entity);
+}
+
+.sugar-high-code .sh__token--jsxliterals {
+  color: var(--sh-jsxliterals);
+}
+
+.sugar-high-code .sh__token--string {
+  color: var(--sh-string);
+}
+
+.sugar-high-code .sh__token--keyword {
+  color: var(--sh-keyword);
+}
+
+.sugar-high-code .sh__token--comment {
+  color: var(--sh-comment);
+}
+
+.sugar-high-language-label {
+  display: none;
+  position: absolute;
+  top: 0.55rem;
+  right: 0.75rem;
+  z-index: 1;
+  color: var(--text-faint);
+  font-family: var(--font-interface);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  pointer-events: none;
+  text-transform: uppercase;
+}
+
+.sugar-high-code-block.sugar-high-language-labels .sugar-high-language-label {
+  display: block;
+}
+
+.sugar-high-code-block.sugar-high-language-labels > code {
+  padding-top: 1.85rem;
+}
+
+.sugar-high-code-block.sugar-high-line-numbers .sugar-high-code {
+  counter-reset: sugar-high-line;
+}
+
+.sugar-high-code-block.sugar-high-line-numbers .sugar-high-code .sh__line::before {
+  display: inline-block;
+  width: 2.25rem;
+  margin-right: 1rem;
+  color: var(--text-faint);
+  content: counter(sugar-high-line);
+  counter-increment: sugar-high-line;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  user-select: none;
+}
