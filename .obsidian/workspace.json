@@ -11,10 +11,14 @@
             "id": "b3e879f74bddaa93",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "OpenWebUI and Ollama.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "OpenWebUI and Ollama"
             }
           }
         ]
@@ -182,6 +186,7 @@
   },
   "active": "b3e879f74bddaa93",
   "lastOpenFiles": [
+    "OpenWebUI and Ollama.md",
     "GO/Indexing.md",
     "CP Problems/Among US.md",
     "Discrete Differential.md",
@@ -208,7 +213,6 @@
     "PCA.md",
     "Machine Learning/Part 2.md",
     "Pasted image 20261019181424.png",
-    "Machine Learning/Part 1.md",
     "Pasted image 20261018185322.png",
     "Machine Learning",
     "Pasted image 20261011231613.png",
