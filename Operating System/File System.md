@@ -66,3 +66,48 @@ There can be only one OS per Primary Partition. There can be multiple primary pa
 ## Disc Blocks
 Disc Block is the logical representation of the smallest unit of disk.
 1 block = 1 to 2 disc sectors.
+
+**A file smaller than a block should occupy entire block. This will cause internal fragmentation.**
+
+# Free Space Management
+### 1. Free List
+Linked list of all the free blocks.
+
+### 2. Bitmap Method
+If there are n - blocks, we'll have n - bit information, each $i^{th}$ bit will store 0 if the $i^{th}$ block is free else it will store 1.
+
+- No searching in free list, but bitmap will search for the first zero.
+- Free list is faster in allocating the free block.
+- Free list size is variable while the bitmap size is constant.
+
+
+# File Allocation Methods
+
+## 1. Contiguous Allocation
+Each file occupies a set of contiguous blocks on the disk. 
+* **Directory Entry Contains:** Starting block address and length (number of blocks).
+* **Pros:** Excellent read performance (minimal seek time); supports both sequential and direct access. 
+* **Cons:**  **External Fragmentation:** Hard to find contiguous space as files grow and shrink.  (Suffers from both internal and external fragmentation.)
+* **File Growth:** Difficult to expand files if adjacent space is occupied.
+
+## 2. Linked Allocation
+Each file is a linked list of disk blocks; blocks may be scattered anywhere on the disk.
+* **Directory Entry Contains:** Pointer to the **first** block and **last** block. Each block contains a pointer to the next block.
+* **Pros:** No external fragmentation; files can grow easily.
+* **Cons:**
+	* **Slow Direct Access:** To reach block $n$, you must traverse the first $n-1$ pointers. 
+	* **Reliability/Overhead:** A corrupted pointer can lose the rest of the file; 4 bytes per block lost to pointers.
+* **File Allocation Table (FAT):** A variation where the link pointers are stored in a dedicated table at the beginning of the volume (used by MS-DOS).
+
+## 3. Indexed Allocation
+All pointers are brought together into one location: an **index block**.
+* **Directory Entry Contains:** Address of the index block.
+* **Pros:** Supports direct access without external fragmentation.
+* **Cons:** Pointer overhead for small files can waste space.
+* **Multi-Level Indexing (UNIX-style inodes):**
+  1) **Direct Blocks:** Point straight to data.
+  2) **Single Indirect:** Points to a block of pointers.
+  3) **Double / Triple Indirect:** Handles massive files efficiently.
+
+![[Pasted image 20261117022948.png]]
+
