@@ -111,3 +111,27 @@ All pointers are brought together into one location: an **index block**.
 
 ![[Pasted image 20261117022948.png]]
 
+![[Pasted image 20261117023340.png]]
+
+# Master Boot Record
+A master boot record (MBR) is a special type of boot sector at the very beginning of the partitioned computer mass storage devices.
+It contains the information regarding how and where the OS is located in the hard disk so that it can be booted in the RAM.
+
+## Important Exam Quick-Review
+
+* **Inodes (Index Nodes):** Data structure in UNIX file systems that stores all metadata about a file except its name and actual data.
+* **Mounting:** Making a file system available to the operating system by attaching it to an existing directory structure (the mount point).
+* **Consistency Checking (fsck):** Utility that compares directory structure with data block allocation to resolve inconsistencies after a system crash.
+
+![[Pasted image 20261117024030.png]]
+
+![[Pasted image 20261117024046.png]]
+
+
+
+### Cylinder
+Collection of tracks of same radius from all surfaces.
+Content in the disk is stored cylinder wise so that the seek time can be saved.
+
+
+# Disc Scheduling Algorithm
