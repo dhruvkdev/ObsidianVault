@@ -37,3 +37,32 @@ It is the smallest unit of disk which can be read/written at once.
 ![[Pasted image 20261117012713.png]]
 
 Collection of consecutive sectors is called **Clusters**.
+![[Pasted image 20261117013138.png]]
+
+
+# Disc Access Time
+### Seek Time
+Time taken by the arm to reach to the correct radius of the sector.
+
+### Rotational Time Delay
+Time taken by the sector to reach to the r/w head by rotation of the spindle.
+
+![[Pasted image 20261117013831.png]]
+
+
+# Disk Partitioning
+## 1. Low Level  (Physical)
+creating the tracks and sectors. Done by manufacturers.
+
+## 2. High Level (Logical)
+Creating C, D, E drives, user does this using OS.
+
+_There are **two** types of Logical  Partitioning_:
+1) Primary Partitioning: Used to store both OS and the user files.
+2) Extended Partitioning: Used to store only user files.
+
+There can be only one OS per Primary Partition. There can be multiple primary partition each having different OS.
+
+## Disc Blocks
+Disc Block is the logical representation of the smallest unit of disk.
+1 block = 1 to 2 disc sectors.
