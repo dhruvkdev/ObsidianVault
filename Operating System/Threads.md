@@ -35,12 +35,12 @@ All the threads in a process share heap.
 
 ## Process vs. Thread
 
-|**Feature**|**Process**|**Thread**|
-|---|---|---|
-|**Isolation**|Fully isolated; independent memory space.|Shares memory and resources with sibling threads.|
-|**Overhead**|"Heavyweight" - creation and context switching are slow and resource-intensive.|"Lightweight" - creation and context switching are fast and economical.|
-|**Communication**|Requires Inter-Process Communication (IPC) like pipes or shared memory.|Communicates natively through shared variables in the data section.|
-|**Crash Impact**|If a process crashes, it usually doesn't affect other processes.|If a thread crashes (e.g., segfault), it takes down the entire process.|
+| **Feature**       | **Process**                                                                     | **Thread**                                                              |
+| ----------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Isolation**     | Fully isolated; independent memory space.                                       | Shares memory and resources with sibling threads.                       |
+| **Overhead**      | "Heavyweight" - creation and context switching are slow and resource-intensive. | "Lightweight" - creation and context switching are fast and economical. |
+| **Communication** | Requires Inter-Process Communication (IPC) like pipes or shared memory.         | Communicates natively through shared variables in the data section.     |
+| **Crash Impact**  | If a process crashes, it usually doesn't affect other processes.                | If a thread crashes (e.g., segfault), it takes down the entire process. |
 
 ## Types of Threads
 

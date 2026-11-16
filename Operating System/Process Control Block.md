@@ -24,7 +24,7 @@ For example: `printf()` cannot be executed without interference of operating sys
 ##### Context
 OS needs to keep track of everything about the process. It is done using a special data structure called struct.
 
-```c
+```c++
 struct pcb{
 	pid_t pid; // Process identifier
 	long state; // state of the process

@@ -17,7 +17,7 @@ aliases: [exec, execve, exec-family]
 
 ## 1. The Fork-Exec Pattern
 
-In Unix-like OSs, creating a new running program is a two-step process using `[[fork()]]` and `exec()`:
+In Unix-like OS', creating a new running program is a two-step process using `[[fork()]]` and `exec()`:
 1. **Fork:** Clones the current process to create a child.
 2. **Exec:** The child process calls `exec()` to replace its cloned memory with the new program it is supposed to run.
 

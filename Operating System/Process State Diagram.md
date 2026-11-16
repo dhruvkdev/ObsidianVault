@@ -30,7 +30,7 @@ stateDiagram-v2
 
 ## 5-State Process Model
 
-This model introduces the concept of I/O waiting and process initialization, breaking the "Not Running" state into more specific categories.
+This model introduces the concept of I/O waiting and process initialisation, breaking the "Not Running" state into more specific categories.
 
 ### The States:
 
