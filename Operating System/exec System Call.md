@@ -99,7 +99,7 @@ Because a successful `exec()` call overwrites the calling program entirely, it n
 
 ## System Calls
 
-![[Pasted image 20260920201800.png]]
+![[Pasted image 20260920201800.png|700]]
 
 
 The kernel provides the system calls. Basically, they are some of the functions which can be used by the user in a program, and these functions are defined in the kernel of the Operating System. 
