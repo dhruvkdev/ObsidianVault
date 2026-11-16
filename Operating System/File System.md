@@ -135,3 +135,80 @@ Content in the disk is stored cylinder wise so that the seek time can be saved.
 
 
 # Disc Scheduling Algorithm
+
+Given a queue of I/O requests for specific disk cylinders, the OS decides the order of servicing to minimize total head movement.
+
+### 2.1 First-Come, First-Served (FCFS)
+
+- **Mechanics:** Requests are serviced in the exact order they arrive in the queue.
+    
+- **Pros:** Fairest algorithm; simple to program.
+    
+- **Cons:** Wild head movements. Does not optimize seek time and can result in high average response times.
+    
+
+> **Example:**
+> 
+> - Queue: `98, 183, 37, 122, 14, 124, 65, 67`
+>     
+> - Initial Head Position: `53`
+>     
+> - **Path:** $53 \rightarrow 98 \rightarrow 183 \rightarrow 37 \rightarrow 122 \rightarrow 14 \rightarrow 124 \rightarrow 65 \rightarrow 67$  
+>     
+> - **Total Head Movement:** $\vert{}98-53\vert{} + \vert{}183-98\vert{} + \dots + \vert{}67-65\vert{} = \text{Total cylinders moved}$  
+>     
+
+### 2.2 Shortest Seek Time First (SSTF)
+
+- **Mechanics:** Selects the request that is closest to the current head position (minimizes immediate seek time). It is a form of **Shortest Job First (SJF)** scheduling.
+    
+- **Pros:** Substantially reduces total head movement compared to FCFS; improves average throughput.
+    
+- **Cons:** **Starvation (Indefinite Blocking)** is possible if continuous requests arrive close to the head, leaving far requests unattended.
+    
+
+> **Key Exam Note:** Always calculate SSTF by looking at the _immediate_ closest neighbor from the current position, step-by-step.
+
+### 2.3 SCAN (Elevator Algorithm)
+
+- **Mechanics:** The disk arm starts at one end of the disk and moves toward the other, servicing requests along the way. When it reaches the far end, the direction is reversed, and servicing continues.
+    
+- **Pros:** Prevents starvation; uniform wait times for requests across the disk.
+    
+- **Cons:** Even if a request was just passed, the head must travel all the way to the end of the disk and back.
+    
+
+### 2.4 C-SCAN (Circular SCAN)
+
+- **Mechanics:** Designed to provide a more uniform wait time than SCAN. The head moves from one end of the disk to the other, servicing requests. **As soon as it reaches the other end, it immediately returns to the beginning of the disk without servicing any requests on the return trip.**
+    
+- **Pros:** Provides a more uniform waiting time across all cylinders compared to standard SCAN.
+    
+- **Cons:** Slightly higher average seek time because the head sweeps back empty.
+    
+
+### 2.5 LOOK Algorithm
+
+- **Mechanics:** A variation of SCAN. The arm only goes as far as the **last request** in each direction, rather than going all the way to the physical disk edge (cylinder 0 or max cylinder). It then reverses direction immediately.
+    
+- **Pros:** Saves unnecessary head movement to the physical edges when no requests are pending there.
+    
+
+### 2.6 C-LOOK Algorithm
+
+- **Mechanics:** A version of C-SCAN where the head only goes as far as the last request in each direction before jumping back to the lowest-numbered request in the opposite direction.
+    
+- **Pros:** More efficient than C-SCAN because it avoids dead zones past the final requests.
+    
+
+## 3. Comparison Summary Table
+
+|               |                                    |                                           |                      |
+| ------------- | ---------------------------------- | ----------------------------------------- | -------------------- |
+| **Algorithm** | **Strengths**                      | **Weaknesses**                            | **Starvation Risk?** |
+| **FCFS**      | Simple, fair                       | Poor performance, high seek time          | No                   |
+| **SSTF**      | Low average seek time              | High variance, potential starvation       | **Yes**              |
+| **SCAN**      | Good performance, no starvation    | Long wait times for cylinders just passed | No                   |
+| **C-SCAN**    | More uniform wait time than SCAN   | Unproductive return trip                  | No                   |
+| **LOOK**      | Better than SCAN (avoids edges)    | Requires checking request limits          | No                   |
+| **C-LOOK**    | Efficient circular variant of LOOK | Requires checking request limits          | No                   |
