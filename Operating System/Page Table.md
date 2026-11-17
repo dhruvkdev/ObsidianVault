@@ -6,8 +6,8 @@ Functions of memory management:
 
 ### Memory Management Techniques
 1) Contiguous: Entire process should be stored in the main memory in consecutive locations
-	1) Fixed Partition: Main memory is divided into fixed partition, and each partition can have at most one process. Each partition can be of different sizes.
-	2) Variable Partition
+	1) Fixed Partition: Main memory is divided into fixed partition, and each partition can have at most one process. 
+	2) Variable Partition: Each partition can be of different sizes.
 2) Non Contiguous: May not be in consecutive locations. Process is scattered in memory.
 	1) Paging: Scattered in same size of the memory areas.
 	2) Segmentation: Scattered in variable size of the memory areas.

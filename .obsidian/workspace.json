@@ -20,8 +20,37 @@
               "icon": "lucide-file",
               "title": "File System"
             }
+          },
+          {
+            "id": "1a874a1e31617f1f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Operating System/Indexing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Indexing"
+            }
+          },
+          {
+            "id": "32f2018b64079b1f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Operating System/Page Table.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Page Table"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -184,8 +213,12 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "f977fb586f8051a2",
+  "active": "32f2018b64079b1f",
   "lastOpenFiles": [
+    "Operating System/Indexing.md",
+    "Operating System/Page Table.md",
+    "Operating System/Process Synchronization.md",
+    "Operating System/File System.md",
     "Pasted image 20261117024046.png",
     "Pasted image 20261117024030.png",
     "Pasted image 20261117023340.png",
@@ -195,10 +228,6 @@
     "Pasted image 20261117013138.png",
     "Pasted image 20261117012713.png",
     "Pasted image 20261117012033.png",
-    "Operating System/Indexing.md",
-    "Operating System/File System.md",
-    "Operating System/Process Synchronization.md",
-    "Operating System/Page Table.md",
     "Operating System/Schedulers & Scheduling Algorithms.md",
     "Operating System/Deadlocks.md",
     "Operating System/exec System Call.md",
@@ -221,7 +250,6 @@
     "GO/File Handling.md",
     "GO/Defers.md",
     "Pasted image 20261019181424.png",
-    "Pasted image 20261018185322.png",
     "Machine Learning",
     "GO",
     "Software Engineering",
