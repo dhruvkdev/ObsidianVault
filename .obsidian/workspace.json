@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Graph Theory/Matching.md",
+                "file": "Graph Theory/Walk, Path and Circuits.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Matching"
+              "title": "Walk, Path and Circuits"
             }
           }
         ]
@@ -186,9 +186,10 @@
   },
   "active": "1c45538d594e39c7",
   "lastOpenFiles": [
-    "Graph Theory/Introduction.md",
-    "Graph Theory/Matching.md",
     "Graph Theory/Spanning Tree.md",
+    "Graph Theory/Walk, Path and Circuits.md",
+    "Graph Theory/Matching.md",
+    "Graph Theory/Introduction.md",
     "Operating System/Indexing.md",
     "Operating System/Page Table.md",
     "Operating System/Process Synchronization.md",
@@ -220,7 +221,6 @@
     "GO/Handling JSON Post Requests.md",
     "GO/Handling GET Requests.md",
     "GO/Arrays, Slice and Maps.md",
-    "GO/Web Requests in Golang.md",
     "Pasted image 20261019181424.png",
     "Machine Learning",
     "GO",
