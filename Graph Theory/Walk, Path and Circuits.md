@@ -86,3 +86,65 @@ A connected graph $G$ has an open **Eulerian walk** if and only if it has **exac
     
 - **($\Leftarrow$):** Suppose $u$ and $v$ are the only two vertices of odd degree in $G$. Form $G + e$ by adding an edge $e = uv$. Now $G + e$ is connected and every vertex has even degree, so by Euler's Theorem it contains an Eulerian circuit $C$. Deleting $e$ from $C$ yields an open Eulerian trail in $G$ between $u$ and $v$.
 
+## 3. Hamiltonian Graphs
+
+Hamiltonian structures focus on **vertex coverage**.
+
+- **Hamiltonian Path:** A path that visits every vertex of $G$ **exactly once**.
+    
+- **Hamiltonian Cycle (Circuit):** A cycle that visits every vertex of $G$ **exactly once** (returning to the start vertex).
+    
+- **Hamiltonian Graph:** A graph that contains a Hamiltonian cycle.
+
+Unlike Eulerian graphs, there is **no known simple necessary and sufficient condition** for a graph to be Hamiltonian—deciding whether an arbitrary graph is Hamiltonian is an **NP-complete** problem. Instead, graph theory provides strong _necessary_ conditions (to prove a graph is non-Hamiltonian) and _sufficient_ conditions (to guarantee a Hamiltonian cycle exists).
+
+### Theorem 2: Necessary Condition (Component Bound)
+
+If $G$ is a Hamiltonian graph, then for every non-empty proper subset $S \subset V(G)$, the number of connected components $c(G - S)$ satisfies:
+
+$$c(G - S) \le \vert{}S\vert{}$$
+
+**Proof:**
+
+Let $C$ be a Hamiltonian cycle of $G$. Removing any $\vert{}S\vert{}$ vertices from the cycle $C$ splits $C$ into at most $\vert{}S\vert{}$ disconnected path segments, so $c(C - S) \le \vert{}S\vert{}$. Because $C$ is a spanning subgraph of $G$, $C - S$ is a spanning subgraph of $G - S$. Adding back the remaining edges of $G - S$ can only merge components, never increase them. Therefore:
+
+$$c(G - S) \le c(C - S) \le \vert{}S\vert{} \quad \blacksquare$$
+
+_(Practical use: To prove a graph is not Hamiltonian, find a cut-set $S$ whose removal leaves strictly more than $\vert{}S\vert{}$ components. For example, any graph with a cut-vertex $v$ where $c(G - \{v\}) \ge 2$ cannot be Hamiltonian.)_
+
+### Theorem 3: Ore's Theorem (1960)
+
+Let $G$ be a simple graph with $n \ge 3$ vertices. If for every pair of **non-adjacent** vertices $u, v \in V(G)$:
+
+$$\deg(u) + \deg(v) \ge n$$
+
+then $G$ is Hamiltonian.
+
+
+### Theorem 4: Dirac's Theorem (1952)
+
+Let $G$ be a simple graph with $n \ge 3$ vertices. If every vertex $v \in V(G)$ satisfies:
+
+$$\deg(v) \ge \frac{n}{2}$$
+
+then $G$ is Hamiltonian.
+
+**Proof:**
+
+For any pair of non-adjacent vertices $u, v \in V(G)$:
+
+$$\deg(u) + \deg(v) \ge \frac{n}{2} + \frac{n}{2} = n$$
+
+By Ore's Theorem, $G$ is Hamiltonian. $\blacksquare$
+
+### Quick Comparison: Eulerian vs. Hamiltonian
+
+|**Property**|**Eulerian Graph**|**Hamiltonian Graph**|
+|---|---|---|
+|**Core Constraint**|Visits every **edge** once|Visits every **vertex** once|
+|**Characterization**|Necessary & sufficient (even degrees + connected)|Only necessary _or_ sufficient conditions known|
+|**Decision Complexity**|Polynomial time: $O(V + E)$|**NP-complete**|
+|**Classic Algorithm**|Hierholzer's / Fleury's Algorithm|Held-Karp DP ($O(n^2 2^n)$) / Backtracking|
+
+# Extra Corollaries
+1) **In a complete graph, with $n$ vertices, there are $\frac{n - 1}{2}$ edge -disjoint Hamiltonian Circuit.**   
