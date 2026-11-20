@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Deployment/Artifact Registry.md",
+                "file": "Deployment/GCP Localization.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Artifact Registry"
+              "title": "GCP Localization"
             }
           }
         ],
@@ -201,9 +201,9 @@
   },
   "active": "2e2b36f3bc2997de",
   "lastOpenFiles": [
+    "Deployment/Artifact Registry.md",
     "Deployment/Cloud Run.md",
     "Deployment/GCP Localization.md",
-    "Deployment/Artifact Registry.md",
     "Graph Theory/Walk, Path and Circuits.md",
     "Graph Theory/Spanning Tree.md",
     "Graph Theory/Matching.md",
