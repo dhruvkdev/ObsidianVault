@@ -4,35 +4,35 @@
     "type": "split",
     "children": [
       {
-        "id": "0d9637f700e9ac55",
+        "id": "b8535ebd5f5a18a9",
         "type": "tabs",
         "children": [
           {
-            "id": "1c45538d594e39c7",
+            "id": "fa1697ba816fd9c8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Deployment/Artifact Registry.md",
+                "file": "Operating System/Indexing.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Artifact Registry"
+              "title": "Indexing"
             }
           },
           {
-            "id": "2e2b36f3bc2997de",
+            "id": "8e06c2b336280598",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Deployment/GCP Localization.md",
+                "file": "Operating System/File System.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "GCP Localization"
+              "title": "File System"
             }
           }
         ],
@@ -199,16 +199,16 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "2e2b36f3bc2997de",
+  "active": "8e06c2b336280598",
   "lastOpenFiles": [
+    "Operating System/Indexing.md",
+    "Deployment/GCP Localization.md",
     "Deployment/Artifact Registry.md",
     "Deployment/Cloud Run.md",
-    "Deployment/GCP Localization.md",
     "Graph Theory/Walk, Path and Circuits.md",
     "Graph Theory/Spanning Tree.md",
     "Graph Theory/Matching.md",
     "Graph Theory/Introduction.md",
-    "Operating System/Indexing.md",
     "Operating System/Page Table.md",
     "Operating System/Process Synchronization.md",
     "Operating System/File System.md",
