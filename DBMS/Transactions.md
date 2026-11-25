@@ -85,3 +85,15 @@ Given a concurrent schedule **S**, find a serial schedule $S^{'}$, such that $S 
 
 ![[Pasted image 20261126032745.png]]
 
+## View Serializability
+3 points to remember for every data point
+1) who reads from database
+2) who reads from other's written value
+3) who writes last
+![[Pasted image 20261126033953.png]]
+
+We can make a graph as well in this case, but it is non standard and don't make the graph in the exam. It's just for ease of myself.
+
+Rules for making the graph for view serializability:
+1) If T2 reads the value written by T1, make an edge from T1 to T2, and no transaction with the write operation on the same value should be in between these two transactions.
+2) If T3 is writing the value at last, then there will be an edge from every transaction operating write operation on that value and T3. 
