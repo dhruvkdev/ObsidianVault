@@ -23,6 +23,22 @@ A collection of multiple transactions on the same database.
 - Deadlock
 - Serializability Problems
 
+### Dirty Read / Temporary Update Problem
+A **dirty read** in a DBMS ==happens when one transaction reads data that another concurrent transaction has modified but not yet committed==. If the modifying transaction later rolls back, the reading transaction ends up using invalid or non-existent data.
+
+##### How It Happens
+- A row starts with a value of `100`.
+- **Transaction T1** updates the value to `200` without committing.
+- **Transaction T2** reads the uncommitted value (`200`).
+- **Transaction T1** fails or rolls back, reverting the database value to `100`.
+- **Transaction T2** has already acted on `200`, creating a data inconsistency. 
+
+### Phantom Read Problem
+![[Pasted image 20261126005447.png]]
+
+### Unrepeatable Read Problem
+![[Pasted image 20261126005926.png]]
+
 
 
 
