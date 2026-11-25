@@ -39,6 +39,33 @@ A **dirty read** in a DBMS ==happens when one transaction reads data that anothe
 ### Unrepeatable Read Problem
 ![[Pasted image 20261126005926.png]]
 
+### Lost Update Problem
+![[Pasted image 20261126010059.png]]
+
+In the lost update problem, an update done to a data item by a transaction is lost as it is overwritten by the update done by another transaction.
+
+### Incorrect Summary Problem
+The **incorrect summary problem** (also called the **inconsistent analysis problem**) happens when a transaction calculates an aggregate value (like `SUM` or `AVG`) over data items while another transaction modifies some of those items mid-calculation. As a result, the summary mixes old and new values and produces a wrong result.
+
+Suppose accounts `A` and `B` both have a balance of **500** (total = **1000**).
+
+- **Transaction T1** starts computing the total balance: it reads `A` (**500**).
+
+- **Transaction T2** transfers **100** from `A` to `B`: it updates `A` to **400** and `B` to **600**, then commits.
+
+- **Transaction T1** continues and reads `B` (**600**).
+
+- T1 computes `500 + 600 = 1100`—an incorrect summary because `A` was read before the transfer and `B` after it.
 
 
+![[Pasted image 20261126010519.png]]
 
+
+## Good v/s Bad Schedules
+Good schedules are the schedules which provides consistent result.
+
+Serializable Schedules: A concurrent schedule which provides result as a serial schedule.
+
+![[Pasted image 20261126012818.png]]
+
+If the given concurrent schedule is e
