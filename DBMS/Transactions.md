@@ -68,4 +68,16 @@ Serializable Schedules: A concurrent schedule which provides result as a serial 
 
 ![[Pasted image 20261126012818.png]]
 
-If the given concurrent schedule is e
+If the given concurrent schedule is equivalent to any one of the possible serial schedules, then the given schedule is serializable.
+
+### Conflict
+2 databases statements are said to be conflicting if and only if
+1) Both are in different transactions.
+2) Both are accessing the same data item.
+3) Atleast one of them is write operation.
+
+![[Pasted image 20261126014401.png]]
+
+## Conflict Serializable
+Given a concurrent schedule **S**, find a serial schedule $S^{'}$, such that $S \equiv S^{'}$ , then $S^{'}$ is conflict serializable.
+
