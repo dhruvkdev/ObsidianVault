@@ -81,3 +81,7 @@ If the given concurrent schedule is equivalent to any one of the possible serial
 ## Conflict Serializable
 Given a concurrent schedule **S**, find a serial schedule $S^{'}$, such that $S \equiv S^{'}$ , then $S^{'}$ is conflict serializable.
 
+![[Pasted image 20261126032402.png]]
+
+![[Pasted image 20261126032745.png]]
+
