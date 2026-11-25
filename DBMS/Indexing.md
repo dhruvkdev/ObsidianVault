@@ -1,0 +1,11 @@
+1) [[Basics and Intro]]
+2) [[ER Model]]
+3) [[Relational Model]]
+4) [[Functional Dependency]]
+5) [[Normalization]]
+6) [[Lossless and Lossy]]
+7) [[Relational Algebra]]
+8) [[Transactions]]
+9) [[Recoverability]]
+10) [[Locking Protocols]]
+11) 
