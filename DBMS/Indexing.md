@@ -7,5 +7,6 @@
 7) [[Relational Algebra]]
 8) [[Transactions]]
 9) [[Recoverability]]
-10) [[Locking Protocols]]
-11) 
+10) [[Locks]]
+11) [[2 Phase Locking Protocols]]
+12) 
