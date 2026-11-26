@@ -9,4 +9,5 @@
 9) [[Recoverability]]
 10) [[Locks]]
 11) [[2 Phase Locking Protocols]]
-12) 
+12) [[Timestamp based Algorithms]]
+13) 
