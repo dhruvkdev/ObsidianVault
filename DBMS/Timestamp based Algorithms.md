@@ -74,6 +74,9 @@ An optimization of Basic TSO that avoids unnecessary rollbacks on obsolete write
 * **Why it works:** No younger transaction read the value $T_i$ was supposed to write, and a younger transaction has already overwritten $Q$ anyway.
 * **Trade-off:** Allows schedules that are **[[View Serializability|View Serializable]]** even if they are not Conflict Serializable, increasing concurrency.
 
+
+	![[Pasted image 20261127195930.png]]
+
 ---
 
 ## Properties & Trade-offs
