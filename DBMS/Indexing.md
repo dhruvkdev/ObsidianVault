@@ -78,6 +78,12 @@ Standard in modern RDBMS (InnoDB, PostgreSQL). Decouples routing from data point
   $$p_{\text{leaf}}(K + P_r) + P \le B$$
   - Min keys in non-root leaf: $\left\lceil \frac{p_{\text{leaf}}}{2} \right\rceil$ (or $\lfloor p_{\text{leaf}}/2 \rfloor$ depending on textbook convention).
 
+![[Pasted image 20261128043510.png]]
+
+![[Pasted image 20261128043542.png]]
+
+![[Pasted image 20261128043723.png]]
+
 ### B-Tree vs. B+ Tree
 | Feature | B-Tree | B+ Tree |
 | :--- | :--- | :--- |
