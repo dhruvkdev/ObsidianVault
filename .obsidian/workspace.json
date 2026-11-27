@@ -186,8 +186,9 @@
   },
   "active": "1c3b6d7e4d3d9645",
   "lastOpenFiles": [
-    "DBMS/Indexing.md",
+    "Operating System/File System.md",
     "DBMS/Database Record Storage on Disk.md",
+    "DBMS/Indexing.md",
     "DBMS/Dedadlock.md",
     "DBMS/Timestamp based Algorithms.md",
     "Pasted image 20261127195930.png",
@@ -206,7 +207,6 @@
     "DBMS/Transactions.md",
     "DBMS/Basics and Intro.md",
     "Operating System/Indexing.md",
-    "Operating System/File System.md",
     "Deployment/GCP Localization.md",
     "Deployment/Artifact Registry.md",
     "Deployment/Cloud Run.md",
