@@ -61,7 +61,12 @@ Every node (internal and leaf) stores **keys, block pointers, and record pointer
   - Root: $[1, p - 1]$ keys, $[2, p]$ children (unless root is a leaf).
   - Non-root internal/leaf: $\left[\lceil p/2 \rceil - 1,\ p - 1\right]$ keys, $\left[\lceil p/2 \rceil,\ p\right]$ children.
 
+![[Pasted image 20261128041752.png]]
+
 ![[Pasted image 20261128035437.png]]
+
+![[Pasted image 20261128041306.png]]
+
 
 ### B+ Tree (Order $p$ internal, $p_{\text{leaf}}$ leaf)
 Standard in modern RDBMS (InnoDB, PostgreSQL). Decouples routing from data pointers.
