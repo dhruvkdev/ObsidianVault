@@ -10,4 +10,6 @@
 10) [[Locks]]
 11) [[2 Phase Locking Protocols]]
 12) [[Timestamp based Algorithms]]
-13) 
+13) [[Dedadlock]]
+14) [[# Database Record Storage on Disk]]
+15) 
