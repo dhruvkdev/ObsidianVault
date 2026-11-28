@@ -77,4 +77,16 @@ Refining it through user feedback and repeating the process until a satisfactory
 
 **EVOLUTIONARY PROTOTYPE**
 Also known as incremental or iterative prototyping, develops a working prototype, gradually improving and refining it based on user feedback.
-Prototypes evolves into a final 
+Prototypes evolves into a final project.
+
+**THROWAWAY PROTOTYPE**
+The initial prototype is thrown away and the development is again started from scratch.
+
+
+### Spiral Model
+![[Pasted image 20261128153334.png]]
+
+- Not suitable for smaller projects.
+- It is complex and time consuming to use.
+- Risk analysis requires highly specific expertise.
+
