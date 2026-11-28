@@ -12,4 +12,18 @@ It is a 3 step process:
 
 ==**Cohesion** measures how closely elements _within_ a single module work together on one clear task, while **coupling** measures how strongly _different_ modules depend on one another==. Good software design aims for **high cohesion** and **low coupling**.
 
+#### Coupling
 
+![[Pasted image 20261128183425.png]]
+
+- Data Coupling: Modules communicate by passing data.
+- Stamp Coupling: Modules communicate by passing data structures. Address is passed instead of data.
+- Control Coupling: They communicate by using control flags.
+- External Coupling: External to the software logic. Mostly because of hardware issue, e.g: data bus, CPU, etc.
+- Common Coupling: Both works on same global data.
+- Content Coupling: When one module is part or context of another module.
+
+#### Cohesion
+We mean the measure of the functional strength of the module.
+
+The best most desirable form is Function Cohesion and the worst form is Coincidental Cohesion.
