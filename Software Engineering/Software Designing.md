@@ -10,3 +10,6 @@ It is a 3 step process:
 2) Architectural Design: We decide the major modules and how they'll share data etc. We concentrate on coupling and cohesion.
 3) Detailed Design: Specs of all internal modules, their functions, processing methods, data structure etc.
 
+==**Cohesion** measures how closely elements _within_ a single module work together on one clear task, while **coupling** measures how strongly _different_ modules depend on one another==. Good software design aims for **high cohesion** and **low coupling**.
+
+
