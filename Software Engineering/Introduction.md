@@ -68,3 +68,13 @@ Each step relies on the previous step.
 **DISADVANTAGES:**
 - Not suitable to accommodate any change or iteration once the development has begun.
 - Working version is produced at last.
+
+
+### Prototype Model
+It is an iterative approach, which involves developing an early working model of the software based on the currently known requirements with limited functionalities.
+Refining it through user feedback and repeating the process until a satisfactory result is achieved.
+![[Pasted image 20261128152755.png]]
+
+**EVOLUTIONARY PROTOTYPE**
+Also known as incremental or iterative prototyping, develops a working prototype, gradually improving and refining it based on user feedback.
+Prototypes evolves into a final 
