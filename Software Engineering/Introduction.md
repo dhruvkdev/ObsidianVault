@@ -65,3 +65,6 @@ SDLC will define the development of the software in a systematic and disciplined
 Each step relies on the previous step.
 ![[Pasted image 20261128065930.png]]
 
+**DISADVANTAGES:**
+- Not suitable to accommodate any change or iteration once the development has begun.
+- Working version is produced at last.
