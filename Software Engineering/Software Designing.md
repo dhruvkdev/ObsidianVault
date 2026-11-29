@@ -61,5 +61,15 @@ In base estimation we predict the cost and the time of the entire project based 
 It is used for large projects where decomposition of the problem into the smaller problems is done, usually it is done in two ways:
 1) Direct Estimation (White Box): Size Oriented Metrics (KLOC)
 2) Indirect Estimation (Black Box): Function Oriented Metrices (FP)
+
+
+#### Direct Estimation
+
 ![[Pasted image 20261129133703.png]]
 
+![[Pasted image 20261129165521.png]]
+
+![[Pasted image 20261129165647.png]]
+
+
+### Indirect Estimation
