@@ -73,3 +73,33 @@ It is used for large projects where decomposition of the problem into the smalle
 
 
 ### Indirect Estimation
+Here we use functional points to estimate the cost of development. It accounts for the effort of the developer better.
+![[Pasted image 20261129170147.png]]
+
+![[Pasted image 20261129170602.png]]
+
+![[Pasted image 20261129170758.png]]
+
+
+### Empirical Method (COCOMO)
+COCOMO Model (Construction Cost Model) is the most widely used estimation model.
+There are three classes of software:
+1) Organic (Application): Relatively small group work in a familiar environment to develop well understood application program, here a little innovation is required, constraints and deadlines are few and the environment is stable.
+2) Semidetached (Utility): Project teams consists of mixture of experienced and inexperienced staffs. It is of medium size and some innovation is required, constraints and deadlines are moderate and the development environment is somewhat fluid.
+3) Embedded (System): The software is highly coupled with the hardware, such as air traffic control, atm or weapon systems. The project team is large, a great deal of the innovation is required, constraints and deadlines are tight, the development environment consists of many complex interfaces, including those with h/w and with customer.
+
+Types of COCOMO:
+1) Basic COCOMO
+2) Intermediate COCOMO
+3) Detailed COCOMO
+
+
+![[Pasted image 20261129172629.png]]
+
+
+Intermediate COCOMO
+![[Pasted image 20261129172730.png]]
+
+
+
+![[Pasted image 20261129172839.png]]
