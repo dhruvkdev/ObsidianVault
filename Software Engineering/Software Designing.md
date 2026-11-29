@@ -32,7 +32,28 @@ The best most desirable form is Function Cohesion and the worst form is Coincide
 - Coincidental Cohesion: Only relationship present in the module is coincidental.
 - Logical Cohesion: Functions perform similar or slightly similar kind of operation.
 - Temporal Cohesion: Functions are related by the fact that all the task must be executed in the same time span, so there is a flow control between the functions.
-- Procedural Cohesion: Functions are related to each other through flow control i.e. they are the part of some algorithm. eg: one function checks the file access permission and other function opens the file.
+- Procedural Cohesion: Functions are related to each other through flow control i.e. they are the part of some algorithm. e.g.: one function checks the file access permission and other function opens the file.
 - Communicational Cohesion: Different functions operate on the same data structure, e.g: push and pop.
 - Sequential Cohesion: Functions are part of a sequence along with data dependency.
-- Functional Cohesion: Different functions of a module cooperate with each other, performs a single fuction.
+- Functional Cohesion: Different functions of a module cooperate with each other, performs a single function.
+
+### Design Approach
+There are two popular design approach using which design is done.
+1) Top Down: In top down approach, the problem is divided into small number of programs according to user requirements and we repeat the process until the problem becomes so easy that we can solve it directly. It is more systematic and should be used in small to medium sized projects. Disadvantage is when the problem is very large and complex, we cannot understand the problem as a whole.
+2) Bottom Up: We must solve the sub problems repeatedly up until the whole problem is solved. Disadvantage is that it has very complex architecture which makes it difficult to manage.
+
+### Estimation Model
+Here we try to estimate the time and the cost of the development.
+
+Majorly estimation can be divided into 4 types:
+1) Post Estimation
+2) Base Estimation
+3) Decomposition 
+4) Empirical Model
+
+**Post Estimation**
+In case of friendly party and known technology, we do not estimate either the time and the cost, because we know that cost will support us as in every situation.
+
+**Base Estimation**
+In base estimation we predict the cost and the time of the entire project based on the experience that we have gained from our previous projects.
+
