@@ -8,4 +8,7 @@ It is generally very difficult to completely test the software by exhaustion so 
 - Test time, resource cost is limited.
 - It is impossible to test entire input space.
 - Testing must start after a proper test plan.
-- The possibility of existence of more error in a module is directly proporti
+- The possibility of existence of more error in a module is directly proportional to the error already being found.
+- Testing must be done by a third party (at least not the developer)
+- Tester must have destructive attitude towards the code.
+- 
