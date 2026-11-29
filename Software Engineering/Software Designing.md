@@ -25,5 +25,14 @@ It is a 3 step process:
 
 #### Cohesion
 We mean the measure of the functional strength of the module.
+High cohesion is desirable.
 
 The best most desirable form is Function Cohesion and the worst form is Coincidental Cohesion.
+
+- Coincidental Cohesion: Only relationship present in the module is coincidental.
+- Logical Cohesion: Functions perform similar or slightly similar kind of operation.
+- Temporal Cohesion: Functions are related by the fact that all the task must be executed in the same time span, so there is a flow control between the functions.
+- Procedural Cohesion: Functions are related to each other through flow control i.e. they are the part of some algorithm. eg: one function checks the file access permission and other function opens the file.
+- Communicational Cohesion: Different functions operate on the same data structure, e.g: push and pop.
+- Sequential Cohesion: Functions are part of a sequence along with data dependency.
+- Functional Cohesion: Different functions of a module cooperate with each other, performs a single fuction.
