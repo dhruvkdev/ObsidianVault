@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/Functional Dependency.md",
-                "mode": "preview",
+                "file": "DBMS/Normalization.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Functional Dependency"
+              "title": "Normalization"
             }
           }
         ]
@@ -187,8 +187,9 @@
   "active": "435b7e2d65f60e7a",
   "lastOpenFiles": [
     "DBMS/Index.md",
-    "DBMS/Relational Model.md",
+    "DBMS/Normalization.md",
     "DBMS/Functional Dependency.md",
+    "DBMS/Relational Model.md",
     "DBMS/Basics and Intro.md",
     "DBMS/Indexing.md",
     "DBMS/Database Record Storage on Disk.md",
@@ -222,7 +223,6 @@
     "Deployment/Cloud Run.md",
     "Graph Theory/Walk, Path and Circuits.md",
     "Graph Theory/Spanning Tree.md",
-    "Graph Theory/Matching.md",
     "Machine Learning",
     "GO",
     "Software Engineering",
