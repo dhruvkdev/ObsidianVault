@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/2 Phase Locking Protocols.md",
+                "file": "DBMS/Query Processing.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2 Phase Locking Protocols"
+              "title": "Query Processing"
             }
           }
         ],
@@ -202,6 +202,8 @@
   "active": "e60096fa4bcbd66e",
   "lastOpenFiles": [
     "DBMS/Index.md",
+    "DBMS/Query Processing.md",
+    "DBMS/2 Phase Locking Protocols.md",
     "DBMS/Relational Algebra.md",
     "DBMS/Lossless and Lossy.md",
     "DBMS/Normalization.md",
@@ -212,7 +214,6 @@
     "DBMS/Database Record Storage on Disk.md",
     "DBMS/Dedadlock.md",
     "DBMS/Timestamp based Algorithms.md",
-    "DBMS/2 Phase Locking Protocols.md",
     "DBMS/Locks.md",
     "DBMS/Recoverability.md",
     "DBMS/Transactions.md",
@@ -237,7 +238,6 @@
     "Operating System/Indexing.md",
     "Deployment/GCP Localization.md",
     "Deployment/Artifact Registry.md",
-    "Deployment/Cloud Run.md",
     "Machine Learning",
     "GO",
     "Software Engineering",
