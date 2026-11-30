@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DBMS/Normalization.md",
-                "mode": "source",
+                "file": "DBMS/Relational Algebra.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Normalization"
+              "title": "Relational Algebra"
             }
           }
         ]
@@ -187,6 +187,7 @@
   "active": "435b7e2d65f60e7a",
   "lastOpenFiles": [
     "DBMS/Index.md",
+    "DBMS/Lossless and Lossy.md",
     "DBMS/Normalization.md",
     "DBMS/Functional Dependency.md",
     "DBMS/Relational Model.md",
@@ -222,7 +223,6 @@
     "Deployment/Artifact Registry.md",
     "Deployment/Cloud Run.md",
     "Graph Theory/Walk, Path and Circuits.md",
-    "Graph Theory/Spanning Tree.md",
     "Machine Learning",
     "GO",
     "Software Engineering",
