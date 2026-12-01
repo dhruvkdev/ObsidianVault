@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Operating System/Indexing.md",
-                "mode": "source",
+                "file": "Operating System/exec System Call.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Indexing"
+              "title": "exec System Call"
             }
           }
         ]
@@ -186,8 +186,12 @@
   },
   "active": "0f5317a2a1242278",
   "lastOpenFiles": [
-    "Operating System/Process Control Block.md",
     "Operating System/Indexing.md",
+    "Operating System/Fork Problems.md",
+    "Operating System/Process State Diagram.md",
+    "Operating System/Context Switching.md",
+    "Operating System/Threads.md",
+    "Operating System/Process Control Block.md",
     "Operating System/Introduction.md",
     "DBMS/Indexing.md",
     "DBMS/Index.md",
@@ -218,11 +222,7 @@
     "Software Engineering/Index.md",
     "Software Engineering/Testing.md",
     "Software Engineering/Software Designing.md",
-    "Software Engineering/Requirement Analysis.md",
-    "Software Engineering/Introduction.md",
     "SE",
-    "DBMS/Untitled.md",
-    "Operating System/File System.md",
     "Machine Learning",
     "GO",
     "Software Engineering",
