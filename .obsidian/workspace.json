@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Software Engineering/Testing.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -186,12 +186,13 @@
   },
   "active": "2914ee3145822f23",
   "lastOpenFiles": [
+    "Software Engineering/Software Designing.md",
+    "Software Engineering/Introduction.md",
+    "Software Engineering/Requirement Analysis.md",
+    "Software Engineering/Testing.md",
     "Pasted image 20261203012944.png",
     "Pasted image 20261203012536.png",
     "Software Engineering/Index.md",
-    "Software Engineering/Software Designing.md",
-    "Software Engineering/Requirement Analysis.md",
-    "Software Engineering/Introduction.md",
     "Operating System/File System.md",
     "Operating System/Page Table.md",
     "Operating System/Process Synchronization.md",
@@ -221,7 +222,6 @@
     "Pasted image 20261130234701.png",
     "Pasted image 20261130234623.png",
     "Pasted image 20261130234503.png",
-    "Pasted image 20261130234346.png",
     "SE",
     "Machine Learning",
     "GO",
