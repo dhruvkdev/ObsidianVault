@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Operating System/Page Table.md",
-                "mode": "source",
+                "file": "Operating System/File System.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Page Table"
+              "title": "File System"
             }
           }
         ]
@@ -186,10 +186,10 @@
   },
   "active": "0f5317a2a1242278",
   "lastOpenFiles": [
+    "Operating System/Page Table.md",
     "Operating System/File System.md",
     "Operating System/Process Synchronization.md",
     "Operating System/Indexing.md",
-    "Operating System/Page Table.md",
     "Operating System/Segmentation.md",
     "Operating System/Virtual Table.md",
     "Operating System/Page Replacement Policies.md",
