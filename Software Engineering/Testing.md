@@ -27,3 +27,38 @@ To check there is no error in parameter passing when one module interacts with o
 
 ![[Pasted image 20261203012944.png]]
 
+**Big Bang Integration Testing**: all modules are integrated simultaneously and tested as a complete system in non incremental integration approach.
+
+**Top Down Approach**: Top level are tested first and then the lower level are tested step by step after that.
+*Stub Modules* may be used to simulate the effect of lower level modules that have not yet been integrated.
+
+**Bottom Up Approach**: Lower level modules are tested first and then the higher level modules.
+*Driver Modules* may be used to simulate the effect of higher level modules that have not yet been integrated.
+
+**Sandwich / Hybrid Approach**: The combination of top down and bottom up approach is called sandwich approach.
+
+
+### System Testing
+Complete and integrated software system as a whole is tested to evaluate its compliance with the SRS.
+It may include functional testing, usability testing, performance testing, security testing and compatibility testing.
+
+### User Acceptance Testing
+Final phase of the software testing before deployment.
+
+
+
+### Regression Testing
+TO ensure that the previously developed and tested software still functions as expected after making changes such as updates or bug fixes.
+
+
+
+**Black Box Testing (Validation)**: are we making the right product. We check only the output corresponding to the input.
+
+**White Box Testing (Verification)**: are we making the product right. We check the implementation, functions, procedure etc.
+
+**Alpha Testing**: Any type of testing performed from the developer's end is called alpha testing.
+**Beta Testing**: Any type of testing performed on the customer's end is called beta testing. We work on the real world data here.
+
+**Stress Testing**: Also known as endurance testing. These are black box tests which are designed to impose a abnormal and even illegal input conditions so as to stress the capabilities of the software.
+
+
