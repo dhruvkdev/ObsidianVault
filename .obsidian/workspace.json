@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Operating System/Page Table.md",
-                "mode": "preview",
+                "file": "Operating System/Indexing.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Page Table"
+              "title": "Indexing"
             }
           }
         ]
@@ -186,7 +186,12 @@
   },
   "active": "0f5317a2a1242278",
   "lastOpenFiles": [
+    "Operating System/Page Table.md",
     "Operating System/Indexing.md",
+    "Operating System/File System.md",
+    "Operating System/Segmentation.md",
+    "Operating System/Virtual Table.md",
+    "Operating System/Page Replacement Policies.md",
     "Operating System/Process Synchronization.md",
     "Operating System/Schedulers & Scheduling Algorithms.md",
     "Operating System/Deadlocks.md",
@@ -207,7 +212,6 @@
     "DBMS/Recoverability.md",
     "DBMS/Transactions.md",
     "DBMS/Relational Algebra.md",
-    "DBMS/Query Processing.md",
     "Pasted image 20261130235220.png",
     "Pasted image 20261130235149.png",
     "Pasted image 20261130235123.png",
@@ -218,10 +222,6 @@
     "Pasted image 20261130234503.png",
     "Pasted image 20261130234346.png",
     "Pasted image 20261130234222.png",
-    "DBMS/Lossless and Lossy.md",
-    "DBMS/Normalization.md",
-    "DBMS/Functional Dependency.md",
-    "DBMS/Relational Model.md",
     "SE",
     "Machine Learning",
     "GO",
