@@ -14,6 +14,14 @@ where each edge $e_i$ is incident to $v_{i-1}$ and $v_i$. In a simple graph, a w
 | **Path**      | **Not allowed**        | **Not allowed**     | Open                            |
 | **Circuit**   | **Only** $v_0 = v_k$   | **Not allowed**     | Closed ($v_0 = v_k$, $k \ge 1$) |
 
+| Term        | Repeated vertices allowed? | Repeated edges allowed? | Start = end?        |
+| ----------- | -------------------------- | ----------------------- | ------------------- |
+| **Walk**    | Yes                        | Yes                     | Possible            |
+| **Trail**   | Yes                        | No                      | Possible            |
+| **Path**    | No*                        | No                      | Only if length is 0 |
+| **Circuit** | Yes                        | No                      | Yes                 |
+| **Cycle**   | No*, except start = end    | No                      | Yes                 |
+
 ### Fundamental Lemma: Walks Contain Paths
 
 **Theorem:** If there exists a $u$-$v$ walk in $G$, then there exists a $u$-$v$ path in $G$.

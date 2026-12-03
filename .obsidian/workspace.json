@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Graph Theory/Matching.md",
-                "mode": "preview",
+                "file": "Graph Theory/Walk, Path and Circuits.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Matching"
+              "title": "Walk, Path and Circuits"
             }
           }
         ]
@@ -186,9 +186,9 @@
   },
   "active": "2914ee3145822f23",
   "lastOpenFiles": [
+    "Graph Theory/Matching.md",
     "Graph Theory/Spanning Tree.md",
     "Graph Theory/Walk, Path and Circuits.md",
-    "Graph Theory/Matching.md",
     "Graph Theory/Introduction.md",
     "Software Engineering/Testing.md",
     "Software Engineering/Requirement Analysis.md",
