@@ -24,6 +24,16 @@ Digital signal can be transmitted using two approaches:
 ![[Pasted image 20260914194919.png]]
 
 
+Noise is an unwanted disturbance that is added to the signal. The table lists four types.
+Thermal noise is caused by the random motion of electrons in the wire, which creates an extra
+signal. Induced noise comes from motors and appliances, which act as transmitting antennas,
+while the medium acts as a receiving antenna. Crosstalk is the same effect between two wires.
+Impulse noise consists of spikes from power lines, lightning and similar sources.
+
+Thermal:  Random motion of electrons in the wire creates an extra signal
+Induced:  Motors and appliances act as transmitting antennas; the medium acts as a receiving antenna
+Crosstalk:  The same effect between two wires
+Impulse:  Spikes from power lines, lightning and so on
 ### Noiseless Channel (Nyquist bit Rate)
 Nyquist proved that if an arbitrary signal has been run through a lowpass filter of bandwidth B, the filtered signal can be completely reconstructed by making only 2B (exact) samples per second.
 
