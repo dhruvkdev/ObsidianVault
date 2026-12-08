@@ -61,3 +61,5 @@ In this approach, a logical path is established _before_ any data packets are se
 - **Pros & Cons:** Packets arrive in order, and forwarding is much faster because routers just look at the short VCI instead of calculating a route for every packet. However, if a single router on the path fails, the connection breaks, and a new virtual circuit must be set up from scratch.
     
 - **Real-world Examples:** MPLS (Multiprotocol Label Switching), ATM, and Frame Relay.
+
+
